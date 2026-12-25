@@ -41,6 +41,8 @@ The same circuit with TI's model of the OPA4991:
 
 With TI's model the step at the bus is above the 40 % that the plan allows. It settles in 3.2 µs and does not go on ringing. So the first board must show it: [test step 10](/docs/project/how-to-use/#test-a-new-board-outside-the-case-first).
 
+The hub also joins the module with [other modules](https://tzdm.zudolab.dev/docs/verification/signals/): two envelopes through MAX into tzdm-mix4 and tzdm-vcf, and two gates through MAX and MIN into tzdm-ar. **Where two slow voltages cross, MAX dips by about 18 mV:** the op amp that takes over must first move its output by 1.2 V through 22 kΩ and 47 pF.
+
 What the numbers do not cover:
 
 - Noise and drift are not simulated. All runs are at 25 °C.
