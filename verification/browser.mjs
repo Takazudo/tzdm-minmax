@@ -60,7 +60,7 @@ for (const id of variants) {
   await tampered.close();
 }
 
-const pages = ['/', '/docs/project/', '/docs/architecture/', '/docs/verification/', ...variants.flatMap((id) => [`/docs/project/${id}/`, `/docs/project/${id}/bom/`]), '/docs/project/tzdm-minmax-3u/core-bom/'];
+const pages = ['/', '/docs/project/', '/docs/project/how-to-use/', '/docs/project/next-actions/', '/docs/project/parts-stock/', '/docs/decisions/', '/docs/architecture/', '/docs/verification/', ...variants.flatMap((id) => [`/docs/project/${id}/`, `/docs/project/${id}/bom/`]), '/docs/project/tzdm-minmax-3u/core-bom/'];
 for (const [name, width, height, scheme] of [['desktop-light', 1280, 900, 'light'], ['mobile-dark', 390, 844, 'dark'], ['desktop-dark', 1280, 900, 'dark'], ['mobile-light', 390, 844, 'light']]) {
   await Promise.all(pages.map(async (path) => {
     const page = await open(path, { width, height, scheme });
