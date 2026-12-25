@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "skill": "component-hanxia-pz2-54-1x3p-tp",
+  "records": [
+    {
+      "record_id": "rec-hx-pz2-54-1x3p-tp-yq",
+      "line_id": "line-hx-pz2-54-1x3p-tp-yq",
+      "kind": "standalone",
+      "parent_record_id": null,
+      "mpn": "HX PZ2.54-1x3P TP-YQ",
+      "manufacturer": "hanxia",
+      "lcsc": "C41417360",
+      "package": "1x3 pin header, 2.54 mm, staggered SMD feet, vertical",
+      "source_ids": [
+        "src-hx-pz2-54-1x3p-tp-yq-drawing",
+        "src-hx-pz2-54-1x3p-tp-yq-jlcpcb",
+        "src-hx-pz2-54-1x3p-tp-yq-project"
+      ],
+      "fact_ids": [
+        "fact-hx-pz2-54-1x3p-tp-yq-manufacturer",
+        "fact-hx-pz2-54-1x3p-tp-yq-exact-identity",
+        "fact-hx-pz2-54-1x3p-tp-yq-ratings",
+        "fact-hx-pz2-54-1x3p-tp-yq-body",
+        "fact-hx-pz2-54-1x3p-tp-yq-land",
+        "fact-hx-pz2-54-1x3p-tp-yq-stack-height",
+        "fact-hx-pz2-54-1x3p-tp-yq-lcsc-identity",
+        "fact-hx-pz2-54-1x3p-tp-yq-application",
+        "fact-hx-pz2-54-1x3p-tp-yq-procurement",
+        "fact-hx-pz2-54-1x3p-tp-yq-mechanical-fit"
+      ],
+      "interaction_ids": [
+        "int-hx-pz2-54-1x3p-tp-yq-mated-pair"
+      ],
+      "open_domains": [
+        "exact orderable identity",
+        "package and land",
+        "electrical limits",
+        "height of the stack",
+        "project operating point",
+        "procurement",
+        "mechanical fit"
+      ]
+    }
+  ]
+}

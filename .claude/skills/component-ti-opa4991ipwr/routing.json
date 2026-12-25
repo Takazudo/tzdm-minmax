@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "routes": [
+    {
+      "route_id": "route-opa4991ipwr",
+      "record_id": "rec-opa4991ipwr",
+      "aliases": {
+        "mpn": [
+          "OPA4991IPWR"
+        ],
+        "lcsc": [
+          "C2873620"
+        ],
+        "manufacturer": [
+          "Texas Instruments"
+        ],
+        "function": [
+          "quad amplifier of the cells and outputs"
+        ]
+      },
+      "positive": [
+        "check OPA4991IPWR pinout",
+        "quad amplifier of the cells and outputs OPA4991IPWR",
+        "audit C2873620"
+      ],
+      "negative": [
+        "check unrelated part ZZ9999 pinout"
+      ]
+    }
+  ]
+}

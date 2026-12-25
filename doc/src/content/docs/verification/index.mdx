@@ -1,0 +1,78 @@
+---
+title: "Verification"
+description: "Which digital checks exist, what they prove, and the physical checks that have not been run."
+sidebar_position: 1
+---
+
+All results are checks on committed files and a simulation. There are no bench measurements and no fit results.
+
+## The simulated module meets all eleven limits
+
+`python3 hardware/shared/sim/run.py` simulates both sets with the power entry and the capacitance of the real tracks, with ngspice 42. The op amp is **a simple model fitted to the data sheet**, not a maker's model.
+
+| Check | Limit | Result |
+| --- | --- | --- |
+| DC error of MAX and MIN up to ±10 V, 100 k load, 12.0 V supply, every op amp offset at its limit | 2.0 mV | 1.76 mV, without offsets 0.10 mV |
+| Range | ±10 V at 12.0 V | ±10.9 V; at 11.4 V ±10.3 V |
+| MAX while one 5 V gate ends and the other one is high, 1 µs edges | never below 3 V | 4.15 V. If the other gate begins in that same microsecond, the ideal curve itself falls to 2.5 V: simulated 1.98 V |
+| MIN with only one 5 V gate high | never above 0.5 V | 0.11 V |
+| Step of 0.1 V at a bus | overshoot 40 % or less, settled to 1 mV in 10 µs | 37 %, 8.0 µs |
+| Every output with 0 to 10 nF of cable | no lasting oscillation | none; 45 % overshoot at 10 nF, settled in 71 µs |
+| Loop margin of each amplifier, idle and active | 30 degrees or more, 45 wanted | 43 degrees at an output, 45 in the cells |
+| One cable into a set, 5 V peak, 1 kHz, offsets included | 5 mV | 4.21 mV |
+| One output shorted to GND | others move 1 mV or less; 1 k below 0.25 W | 0.003 mV, 0.141 W |
+| ±12 V into both inputs of a set, module on and off | clamp 160 mA; op amp inputs 10 mA | clamp 2.24 mA; 2.24 mA in total per input |
+| Supply current, nothing patched | 15 mA per rail | 10.3 mA |
+
+The audio error has no limit. For two crossing signals, compared with the ideal curve below 20 kHz, MAX / MIN: −59 / −61 dB at 100 Hz, −48 / −50 dB at 1 kHz, −41 / −43 dB at 5 kHz.
+
+## TI's own model shows more overshoot
+
+The same circuit with TI's model of the OPA4991:
+
+| Case | Fitted model | TI's model |
+| --- | --- | --- |
+| DC error at ±10 V, without offsets | 0.10 mV | 0.34 mV |
+| MAX at the handover of two gates | 4.15 V | 4.06 V |
+| Step of 0.1 V at a bus | 37 % | **46 %** |
+| Output with 10 nF of cable | 45 % | 48 % |
+| One cable, 1 kHz, without offsets | | 1.24 mV |
+| Loop margin | 43 to 46 degrees | **NOT RUN:** each run took longer than 60 s |
+
+With TI's model the step at the bus is above the 40 % that the plan allows. It settles in 3.2 µs and does not go on ringing. So the first board must show it: [test step 10](/docs/project/how-to-use/#test-a-new-board-outside-the-case-first).
+
+What the numbers do not cover:
+
+- Noise and drift are not simulated. All runs are at 25 °C.
+- The diodes are fits to their data sheets.
+- The capacitance of the tracks is a calculated upper estimate, without the coupling between two tracks.
+- The amplifier model has no unpowered state. With the module off, the current through the 4.7 kΩ resistor is the upper bound for its inputs.
+
+TI does not allow its model to be redistributed. The script downloads it and checks its hash, and `--check` confirms offline that the recorded results belong to the current circuit and tracks.
+
+## All schematics and boards pass their checks
+
+`bash verification/kicad.sh` runs with KiCad 10.0.9:
+
+| Check | What it proves |
+| --- | --- |
+| Library and schematic regeneration | Committed files match their generators exactly |
+| Electrical rules | No finding on either schematic |
+| Netlist | Every signal path is traced from jack to jack by data sheet pin numbers through the connectors of both boards: loads, clamps, the direction of all 16 diodes, bus resistors, feedback, supply polarity, fuses and the switch contacts inside each set. 44 planted faults are found |
+| Board tools | Trial boards: parity, stable output, parts on both sides, conflicts reported |
+| Front and core board | Design rules with schematic parity: 0 violations, 0 unconnected. The nets on the copper match the circuit, the ground pours are filled, and a fresh build gives identical files. 12 planted faults are found |
+
+## The boards fit on paper
+
+The fit checks take positions from the saved board and panel files and add drawing tolerances. They cover jacks, washers, header, cable socket, parts, spacers, screws, connectors, panel, plugs and the neighbouring module. 50 checks pass, and 37 planted faults are found. The smallest margins are on the [module page](/docs/project/tzdm-minmax-3u/#digital-checks-pass).
+
+`bash verification/validate.sh` runs them, and also checks the simulation record, component evidence, parts lists, 3D model hashes, generated pages, links and what the site publishes. It needs no KiCad.
+
+## Physical checks: NOT RUN
+
+| Check | Reason |
+| --- | --- |
+| Accuracy, handover, stability with cables, noise, supply current | No board exists |
+| Jack terminal fit in the holes | No real jack tried yet |
+| The connector pair, spacers and screws | No part exists here |
+| Board, panel and power cable fit | No board exists |

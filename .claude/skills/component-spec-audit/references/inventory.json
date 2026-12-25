@@ -1,0 +1,696 @@
+{
+  "schema_version": 1,
+  "generator_specs": [],
+  "assertions": {
+    "orderable_lines": 18,
+    "fitted_lines": 18,
+    "dnp_or_hand_fit_lines": 0,
+    "fitted_placements": 86,
+    "dnp_placements": 0
+  },
+  "exclusions": [],
+  "lines": [
+    {
+      "line_id": "line-hycw-pj301cm-146b",
+      "mpn": "HYCW-PJ301CM-146B",
+      "manufacturer": "HOAUC",
+      "lcsc": "C56407603",
+      "package": "3.5 mm mono panel jack with switch, threaded bushing, 3 PCB terminals (THT)",
+      "dnp": false,
+      "owner_skill": "component-hoauc-hycw-pj301cm-146b",
+      "identity_state": "UNRESOLVED",
+      "source_state": "SOURCE UNAVAILABLE",
+      "function": "3.5 mm panel jack",
+      "placements": [
+        {
+          "board": "tzdm-minmax-3u",
+          "refdes": "J1",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-minmax-3u",
+          "refdes": "J2",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-minmax-3u",
+          "refdes": "J3",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-minmax-3u",
+          "refdes": "J4",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-minmax-3u",
+          "refdes": "J5",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-minmax-3u",
+          "refdes": "J6",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-minmax-3u",
+          "refdes": "J7",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-minmax-3u",
+          "refdes": "J8",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-opa4991ipwr",
+      "mpn": "OPA4991IPWR",
+      "manufacturer": "Texas Instruments",
+      "lcsc": "C2873620",
+      "package": "TSSOP-14 (PW)",
+      "dnp": false,
+      "owner_skill": "component-ti-opa4991ipwr",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "quad amplifier of the cells and outputs",
+      "placements": [
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "U1",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "U2",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "U3",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-bav199-7-f",
+      "mpn": "BAV199-7-F",
+      "manufacturer": "Diodes Incorporated",
+      "lcsc": "C155248",
+      "package": "SOT23",
+      "dnp": false,
+      "owner_skill": "component-diodes-bav199-7-f",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "low-leakage input clamp pair",
+      "placements": [
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "D3",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "D4",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "D9",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "D10",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-bav99-215",
+      "mpn": "BAV99,215",
+      "manufacturer": "Nexperia",
+      "lcsc": "C2500",
+      "package": "SOT23",
+      "dnp": false,
+      "owner_skill": "component-nexperia-bav99-215",
+      "identity_state": "UNRESOLVED",
+      "source_state": "AVAILABLE",
+      "function": "conducting and standby diode of a cell",
+      "placements": [
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "D5",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "D6",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "D7",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "D8",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "D11",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "D12",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "D13",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "D14",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-ss14-e3-61t",
+      "mpn": "SS14-E3/61T",
+      "manufacturer": "Vishay",
+      "lcsc": "C47460",
+      "package": "SMA (DO-214AC)",
+      "dnp": false,
+      "owner_skill": "component-vishay-ss14-e3-61t",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "rail reverse-polarity Schottky",
+      "placements": [
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "D1",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "D2",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-littelfuse-1206l016wr",
+      "mpn": "1206L016WR",
+      "manufacturer": "Littelfuse",
+      "lcsc": "C151161",
+      "package": "1206 (3216 metric)",
+      "dnp": false,
+      "owner_skill": "component-littelfuse-1206l016wr",
+      "identity_state": "UNRESOLVED",
+      "source_state": "SOURCE UNAVAILABLE",
+      "function": "rail resettable fuse",
+      "placements": [
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "F1",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "F2",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-idc2-54-01-05pzs",
+      "mpn": "IDC2.54-01-05PZS",
+      "manufacturer": "XUNPU",
+      "lcsc": "C7501626",
+      "package": "2x5 shrouded header, 2.54 mm (THT)",
+      "dnp": false,
+      "owner_skill": "component-xunpu-idc2-54-01-05pzs",
+      "identity_state": "UNRESOLVED",
+      "source_state": "SOURCE UNAVAILABLE",
+      "function": "shrouded Eurorack 10-pin power header",
+      "placements": [
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "P5",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-hx-pz2-54-1x3p-tp-yq",
+      "mpn": "HX PZ2.54-1x3P TP-YQ",
+      "manufacturer": "hanxia",
+      "lcsc": "C41417360",
+      "package": "1x3 pin header, 2.54 mm, staggered SMD feet, vertical",
+      "dnp": false,
+      "owner_skill": "component-hanxia-pz2-54-1x3p-tp",
+      "identity_state": "UNRESOLVED",
+      "source_state": "AVAILABLE",
+      "function": "board-to-board plug, 3 positions",
+      "placements": [
+        {
+          "board": "tzdm-minmax-3u",
+          "refdes": "P1",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-minmax-3u",
+          "refdes": "P2",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-minmax-3u",
+          "refdes": "P3",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-minmax-3u",
+          "refdes": "P4",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-pm254v-11-03-h85",
+      "mpn": "PM254V-11-03-H85",
+      "manufacturer": "XFCN",
+      "lcsc": "C541850",
+      "package": "1x3 socket, 2.54 mm, 8.5 mm high (THT)",
+      "dnp": false,
+      "owner_skill": "component-xfcn-pm254v-11-03-h85",
+      "identity_state": "UNRESOLVED",
+      "source_state": "AVAILABLE",
+      "function": "board-to-board socket, 3 positions",
+      "placements": [
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "P1",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "P2",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "P3",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "P4",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-smtso30120ctj-b",
+      "mpn": "SMTSO30120CTJ-B",
+      "manufacturer": "Sinhoo",
+      "lcsc": "C5138292",
+      "package": "M3 round threaded spacer, 12 mm, soldered to the board, blind",
+      "dnp": false,
+      "owner_skill": "component-sinhoo-smtso30120ctj-b",
+      "identity_state": "UNRESOLVED",
+      "source_state": "AVAILABLE",
+      "function": "board-to-board spacer M3, 12 mm",
+      "placements": [
+        {
+          "board": "tzdm-minmax-3u",
+          "refdes": "M1",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-minmax-3u",
+          "refdes": "M2",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-rc0603fr-072m49l",
+      "mpn": "RC0603FR-072M49L",
+      "manufacturer": "YAGEO",
+      "lcsc": "C482797",
+      "package": "0603",
+      "dnp": false,
+      "owner_skill": "component-yageo-rc-l-resistors",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "input load resistor",
+      "placements": [
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "R1",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "R2",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "R15",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "R16",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-rc0603fr-0722kl",
+      "mpn": "RC0603FR-0722KL",
+      "manufacturer": "YAGEO",
+      "lcsc": "C114065",
+      "package": "0603",
+      "dnp": false,
+      "owner_skill": "component-yageo-rc-l-resistors",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "cell feedback and bus resistor",
+      "placements": [
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "R5",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "R6",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "R7",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "R8",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "R9",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "R10",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "R19",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "R20",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "R21",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "R22",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "R23",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "R24",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-rc0603fr-074k7l",
+      "mpn": "RC0603FR-074K7L",
+      "manufacturer": "YAGEO",
+      "lcsc": "C99782",
+      "package": "R0603",
+      "dnp": false,
+      "owner_skill": "component-yageo-rc-l-resistors",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "input series and output feedback resistor",
+      "placements": [
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "R3",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "R4",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "R13",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "R14",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "R17",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "R18",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "R27",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "R28",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-rc1206fr-071kl",
+      "mpn": "RC1206FR-071KL",
+      "manufacturer": "YAGEO",
+      "lcsc": "C131398",
+      "package": "R1206",
+      "dnp": false,
+      "owner_skill": "component-yageo-rc-l-resistors",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "1 kOhm output series resistor",
+      "placements": [
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "R11",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "R12",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "R25",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "R26",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-cc0603jrnpo9bn470",
+      "mpn": "CC0603JRNPO9BN470",
+      "manufacturer": "YAGEO",
+      "lcsc": "C105622",
+      "package": "0603",
+      "dnp": false,
+      "owner_skill": "component-yageo-cc0603-capacitors",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "cell compensation capacitor",
+      "placements": [
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "C9",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "C10",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "C11",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "C12",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "C15",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "C16",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "C17",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "C18",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-cc0603jrnpo9bn561",
+      "mpn": "CC0603JRNPO9BN561",
+      "manufacturer": "YAGEO",
+      "lcsc": "C107054",
+      "package": "0603",
+      "dnp": false,
+      "owner_skill": "component-yageo-cc0603-capacitors",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "output compensation capacitor",
+      "placements": [
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "C13",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "C14",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "C19",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "C20",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-cc0603krx7r9bb104",
+      "mpn": "CC0603KRX7R9BB104",
+      "manufacturer": "YAGEO",
+      "lcsc": "C14663",
+      "package": "C0603",
+      "dnp": false,
+      "owner_skill": "component-yageo-cc0603krx7r9bb104",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "100 nF supply decoupling capacitor",
+      "placements": [
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "C3",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "C4",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "C5",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "C6",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "C7",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "C8",
+          "dnp": false
+        }
+      ]
+    },
+    {
+      "line_id": "line-cl31a106kbhnnne",
+      "mpn": "CL31A106KBHNNNE",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "lcsc": "C13585",
+      "package": "C1206",
+      "dnp": false,
+      "owner_skill": "component-samsung-cl-mlcc",
+      "identity_state": "VERIFIED",
+      "source_state": "AVAILABLE",
+      "function": "10 uF rail bulk capacitor",
+      "placements": [
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "C1",
+          "dnp": false
+        },
+        {
+          "board": "tzdm-minmax-3u-core",
+          "refdes": "C2",
+          "dnp": false
+        }
+      ]
+    }
+  ]
+}

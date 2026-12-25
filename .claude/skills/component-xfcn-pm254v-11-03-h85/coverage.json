@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "coverage": [
+    {
+      "coverage_id": "cov-pm254v-11-03-h85-exact-orderable-identity",
+      "record_id": "rec-pm254v-11-03-h85",
+      "domain": "exact orderable identity",
+      "status": "OPEN",
+      "reason": "Read on a drawing that the distributor serves; no manufacturer-hosted copy was read, and no part has been measured.",
+      "fact_ids": [
+        "fact-pm254v-11-03-h85-manufacturer",
+        "fact-pm254v-11-03-h85-exact-identity",
+        "fact-pm254v-11-03-h85-lcsc-identity"
+      ],
+      "blocking_fact_ids": [
+        "fact-pm254v-11-03-h85-manufacturer",
+        "fact-pm254v-11-03-h85-exact-identity"
+      ]
+    },
+    {
+      "coverage_id": "cov-pm254v-11-03-h85-package-and-land",
+      "record_id": "rec-pm254v-11-03-h85",
+      "domain": "package and land",
+      "status": "OPEN",
+      "reason": "Read on a drawing that the distributor serves; no manufacturer-hosted copy was read, and no part has been measured.",
+      "fact_ids": [
+        "fact-pm254v-11-03-h85-body",
+        "fact-pm254v-11-03-h85-land"
+      ],
+      "blocking_fact_ids": [
+        "fact-pm254v-11-03-h85-body",
+        "fact-pm254v-11-03-h85-land"
+      ]
+    },
+    {
+      "coverage_id": "cov-pm254v-11-03-h85-electrical-limits",
+      "record_id": "rec-pm254v-11-03-h85",
+      "domain": "electrical limits",
+      "status": "OPEN",
+      "reason": "Read on a drawing that the distributor serves; no manufacturer-hosted copy was read, and no part has been measured.",
+      "fact_ids": [
+        "fact-pm254v-11-03-h85-ratings"
+      ],
+      "blocking_fact_ids": [
+        "fact-pm254v-11-03-h85-ratings"
+      ]
+    },
+    {
+      "coverage_id": "cov-pm254v-11-03-h85-project-operating-point",
+      "record_id": "rec-pm254v-11-03-h85",
+      "domain": "project operating point",
+      "status": "OPEN",
+      "reason": "No board of this design has been built or measured.",
+      "fact_ids": [
+        "fact-pm254v-11-03-h85-application"
+      ],
+      "blocking_fact_ids": []
+    },
+    {
+      "coverage_id": "cov-pm254v-11-03-h85-procurement",
+      "record_id": "rec-pm254v-11-03-h85",
+      "domain": "procurement",
+      "status": "OPEN",
+      "reason": "Nothing is ordered or allocated. Stock is a dated observation.",
+      "fact_ids": [
+        "fact-pm254v-11-03-h85-procurement"
+      ],
+      "blocking_fact_ids": [
+        "fact-pm254v-11-03-h85-procurement"
+      ]
+    },
+    {
+      "coverage_id": "cov-pm254v-11-03-h85-mechanical-fit",
+      "record_id": "rec-pm254v-11-03-h85",
+      "domain": "mechanical fit",
+      "status": "OPEN",
+      "reason": "No assembled board exists.",
+      "fact_ids": [
+        "fact-pm254v-11-03-h85-mechanical-fit"
+      ],
+      "blocking_fact_ids": [
+        "fact-pm254v-11-03-h85-mechanical-fit"
+      ]
+    }
+  ]
+}

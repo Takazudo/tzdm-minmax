@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "interactions": [
+    {
+      "interaction_id": "int-pm254v-11-03-h85-mated-pair",
+      "record_ids": [
+        "rec-pm254v-11-03-h85"
+      ],
+      "fact_ids": [
+        "fact-pm254v-11-03-h85-body",
+        "fact-pm254v-11-03-h85-ratings"
+      ],
+      "conditions": "The drawing names XFCN PZ254 as the mating series. The plug here is a surface-mount part of another maker with the same 0.64 mm square pins; try one pair.",
+      "verdict": "NEEDS BENCH"
+    }
+  ]
+}

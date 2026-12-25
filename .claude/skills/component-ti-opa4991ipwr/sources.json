@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "source_id": "src-opa4991ipwr-ds",
+      "record_id": "rec-opa4991ipwr",
+      "document_title": "OPAx991 40-V Rail-to-Rail Input/Output, Low Offset Voltage, Low Noise Op Amp",
+      "document_number": "SBOS969F",
+      "revision": "F",
+      "document_date": "January 2022",
+      "authoritative_url": "https://www.ti.com/lit/ds/symlink/opa4991.pdf",
+      "alternate_authoritative_url": "",
+      "retrieval_date": "2026-12-25",
+      "authority_class": "MANUFACTURER_PRIMARY",
+      "sha256": "059171c5b83ed6c61ceb98baadf6823d1bf657039c3959225295504ae1e5e0de",
+      "availability": "AVAILABLE",
+      "physical_pdf_page_index": 7,
+      "printed_page_label": "8",
+      "locator": "Section 5 Pin Configuration and Functions, table Pin Functions: OPA4991",
+      "evidence_extract": "OPA4991 PW pins: OUT1 1, IN1- 2, IN1+ 3, V+ 4, IN2+ 5, IN2- 6, OUT2 7, OUT3 8, IN3- 9, IN3+ 10, V- 11, IN4+ 12, IN4- 13, OUT4 14."
+    },
+    {
+      "source_id": "src-opa4991ipwr-jlcpcb",
+      "record_id": "rec-opa4991ipwr",
+      "document_title": "JLCPCB part detail C2873620",
+      "document_number": "C2873620",
+      "revision": "live listing read 2026-12-25",
+      "document_date": "2026-12-25",
+      "authoritative_url": "https://jlcpcb.com/partdetail/C2873620",
+      "alternate_authoritative_url": "https://www.lcsc.com/product-detail/C2873620.html",
+      "retrieval_date": "2026-12-25",
+      "authority_class": "DISTRIBUTOR_IDENTITY",
+      "sha256": "5f927c8f0cefd3b2c02ee613df5a756713a1afe6bfe960914bbf5db516dc8a53",
+      "availability": "AVAILABLE",
+      "physical_pdf_page_index": 0,
+      "printed_page_label": "web listing",
+      "locator": "Section: own record of C2873620 in the part detail page, fields componentModelEn, componentBrandEn, componentSpecificationEn, componentLibraryType, overseasStockCount",
+      "evidence_extract": "{\"componentBrandEn\": \"Texas Instruments\", \"componentCode\": \"C2873620\", \"componentLibraryType\": \"expand\", \"componentModelEn\": \"OPA4991IPWR\", \"componentSpecificationEn\": \"TSSOP-14\", \"overseasStockCount\": 2658}",
+      "refresh_policy": "VOLATILE-HTML",
+      "identity_extract_sha256": "ff022dfc1b68b7b5efdab6594891a93af0c18301d36782a1876334ce05f158cc",
+      "refresh_note": "The listing is not deterministic across time: stock changes. The SHA-256 covers the extract above, not a page; the identity hash covers the canonical identity value recorded with it."
+    },
+    {
+      "source_id": "src-opa4991ipwr-project",
+      "record_id": "rec-opa4991ipwr",
+      "document_title": "MIN/MAX circuit specification (single maintained circuit source)",
+      "document_number": "hardware/shared/gen/spec.py",
+      "revision": "94f6ae5aba08ab3671761909ae0a7018bf6580de",
+      "document_date": "2026-12-25",
+      "authoritative_url": "https://github.com/Takazudo/tzdm-minmax/blob/94f6ae5aba08ab3671761909ae0a7018bf6580de/hardware/shared/gen/spec.py",
+      "alternate_authoritative_url": "",
+      "retrieval_date": "2026-12-25",
+      "authority_class": "PROJECT_GENERATOR",
+      "sha256": "30ebfc05c90c98bcb137ab5e560069ecb65fb91d99a0502955b788e66acc199e",
+      "availability": "AVAILABLE",
+      "physical_pdf_page_index": 0,
+      "printed_page_label": "not paginated",
+      "locator": "Section LINES, SHEETS and VARIANTS; cross-checked against kicad-cli 10.0.9 netlist exports of both boards by hardware/shared/gen/verify.py",
+      "evidence_extract": "The specification places OPA4991IPWR at core board: U1, U2, U3. The native netlists list the same references, footprints and pin nets."
+    }
+  ]
+}

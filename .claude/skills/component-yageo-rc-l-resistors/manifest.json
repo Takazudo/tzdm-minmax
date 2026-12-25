@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "skill": "component-yageo-rc-l-resistors",
+  "records": [
+    {
+      "record_id": "rec-rc0603fr-072m49l",
+      "line_id": "line-rc0603fr-072m49l",
+      "kind": "standalone",
+      "parent_record_id": null,
+      "mpn": "RC0603FR-072M49L",
+      "manufacturer": "YAGEO",
+      "lcsc": "C482797",
+      "package": "0603",
+      "source_ids": [
+        "src-rc0603fr-072m49l-ds",
+        "src-rc0603fr-072m49l-jlcpcb",
+        "src-rc0603fr-072m49l-project"
+      ],
+      "fact_ids": [
+        "fact-rc0603fr-072m49l-manufacturer",
+        "fact-rc0603fr-072m49l-code",
+        "fact-rc0603fr-072m49l-resistance",
+        "fact-rc0603fr-072m49l-tolerance",
+        "fact-rc0603fr-072m49l-tcr",
+        "fact-rc0603fr-072m49l-power",
+        "fact-rc0603fr-072m49l-working-voltage",
+        "fact-rc0603fr-072m49l-dimensions",
+        "fact-rc0603fr-072m49l-rcwv-squared",
+        "fact-rc0603fr-072m49l-lcsc-identity",
+        "fact-rc0603fr-072m49l-application",
+        "fact-rc0603fr-072m49l-procurement",
+        "fact-rc0603fr-072m49l-mechanical-fit"
+      ],
+      "interaction_ids": [],
+      "open_domains": [
+        "project operating point",
+        "procurement",
+        "mechanical fit"
+      ]
+    },
+    {
+      "record_id": "rec-rc0603fr-0722kl",
+      "line_id": "line-rc0603fr-0722kl",
+      "kind": "standalone",
+      "parent_record_id": null,
+      "mpn": "RC0603FR-0722KL",
+      "manufacturer": "YAGEO",
+      "lcsc": "C114065",
+      "package": "0603",
+      "source_ids": [
+        "src-rc0603fr-0722kl-ds",
+        "src-rc0603fr-0722kl-jlcpcb",
+        "src-rc0603fr-0722kl-project"
+      ],
+      "fact_ids": [
+        "fact-rc0603fr-0722kl-manufacturer",
+        "fact-rc0603fr-0722kl-code",
+        "fact-rc0603fr-0722kl-resistance",
+        "fact-rc0603fr-0722kl-tolerance",
+        "fact-rc0603fr-0722kl-tcr",
+        "fact-rc0603fr-0722kl-power",
+        "fact-rc0603fr-0722kl-working-voltage",
+        "fact-rc0603fr-0722kl-dimensions",
+        "fact-rc0603fr-0722kl-rcwv-squared",
+        "fact-rc0603fr-0722kl-lcsc-identity",
+        "fact-rc0603fr-0722kl-application",
+        "fact-rc0603fr-0722kl-procurement",
+        "fact-rc0603fr-0722kl-mechanical-fit"
+      ],
+      "interaction_ids": [],
+      "open_domains": [
+        "project operating point",
+        "procurement",
+        "mechanical fit"
+      ]
+    },
+    {
+      "record_id": "rec-rc0603fr-074k7l",
+      "line_id": "line-rc0603fr-074k7l",
+      "kind": "standalone",
+      "parent_record_id": null,
+      "mpn": "RC0603FR-074K7L",
+      "manufacturer": "YAGEO",
+      "lcsc": "C99782",
+      "package": "R0603",
+      "source_ids": [
+        "src-rc0603fr-074k7l-ds",
+        "src-rc0603fr-074k7l-jlcpcb"
+      ],
+      "fact_ids": [
+        "fact-rc0603fr-074k7l-manufacturer",
+        "fact-rc0603fr-074k7l-code",
+        "fact-rc0603fr-074k7l-resistance",
+        "fact-rc0603fr-074k7l-tolerance",
+        "fact-rc0603fr-074k7l-tcr",
+        "fact-rc0603fr-074k7l-power",
+        "fact-rc0603fr-074k7l-working-voltage",
+        "fact-rc0603fr-074k7l-dimensions",
+        "fact-rc0603fr-074k7l-rcwv-squared",
+        "fact-rc0603fr-074k7l-lcsc-identity"
+      ],
+      "interaction_ids": [],
+      "open_domains": []
+    },
+    {
+      "record_id": "rec-rc1206fr-071kl",
+      "line_id": "line-rc1206fr-071kl",
+      "kind": "standalone",
+      "parent_record_id": null,
+      "mpn": "RC1206FR-071KL",
+      "manufacturer": "YAGEO",
+      "lcsc": "C131398",
+      "package": "R1206",
+      "source_ids": [
+        "src-rc1206fr-071kl-ds",
+        "src-rc1206fr-071kl-jlcpcb"
+      ],
+      "fact_ids": [
+        "fact-rc1206fr-071kl-manufacturer",
+        "fact-rc1206fr-071kl-code",
+        "fact-rc1206fr-071kl-resistance",
+        "fact-rc1206fr-071kl-tolerance",
+        "fact-rc1206fr-071kl-tcr",
+        "fact-rc1206fr-071kl-power",
+        "fact-rc1206fr-071kl-working-voltage",
+        "fact-rc1206fr-071kl-dimensions",
+        "fact-rc1206fr-071kl-rcwv-squared",
+        "fact-rc1206fr-071kl-lcsc-identity"
+      ],
+      "interaction_ids": [],
+      "open_domains": []
+    }
+  ]
+}

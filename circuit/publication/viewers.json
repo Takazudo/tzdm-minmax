@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "site": "https://tzdm-minmax.zudolab.dev",
+  "three": "0.180.0",
+  "variants": [
+    {
+      "id": "tzdm-minmax-3u",
+      "sha256": "b47bfb7adef489085d9da490be47fd2d2c1352c33a6060397b0302ee6af4d3e7",
+      "bytes": 3546948,
+      "sources": {
+        "hardware/tzdm-minmax-3u/cad/tzdm-minmax-3u.kicad_pcb": "3449bc7ec4cd83c30d6fc7b6ada6fcd1309e025416e8abec8fedb7556853583a",
+        "hardware/tzdm-minmax-3u/cad/tzdm-minmax-3u-panel.kicad_pcb": "bb162e655970a0302f7cada9c029dfb73d91d387b8de7d70f2acd3830b064635",
+        "hardware/tzdm-minmax-3u-core/cad/tzdm-minmax-3u-core.kicad_pcb": "b055e15616921593119c89b4a85210bb3d1c3520902d883d8b6f1eb47b9c5b29",
+        "hardware/shared/gen/model_geometry.py": "62b32629be74f6737fdd81773470c21427f86a24f51e917b6d4121d90f0cd81e"
+      }
+    }
+  ]
+}

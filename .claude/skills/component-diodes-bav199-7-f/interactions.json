@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "interactions": [
+    {
+      "interaction_id": "int-bav199-7-f-clamp-leakage",
+      "record_ids": [
+        "rec-bav199-7-f"
+      ],
+      "fact_ids": [
+        "fact-bav199-7-f-ir-max-25c",
+        "fact-bav199-7-f-ir-max-150c"
+      ],
+      "conditions": "The leakage difference of the pair flows through the 4.7 kOhm input series resistor: at most 5 nA x 4.7 kOhm = 24 uV of error at 25 C.",
+      "verdict": "NEEDS BENCH"
+    },
+    {
+      "interaction_id": "int-bav199-7-f-clamp-forward",
+      "record_ids": [
+        "rec-bav199-7-f"
+      ],
+      "fact_ids": [
+        "fact-bav199-7-f-vf",
+        "fact-bav199-7-f-clamp-forward"
+      ],
+      "conditions": "Pin 3 feeds the non-inverting inputs of the MAX and the MIN cell of one input. The simulation with +/-12 V at both inputs, module on and off, is in hardware/shared/sim/results.json; the op amp has no unpowered model.",
+      "verdict": "NEEDS BENCH"
+    }
+  ]
+}

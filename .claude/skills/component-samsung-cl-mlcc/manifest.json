@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "skill": "component-samsung-cl-mlcc",
+  "records": [
+    {
+      "record_id": "rec-cl31a106kbhnnne",
+      "line_id": "line-cl31a106kbhnnne",
+      "kind": "standalone",
+      "parent_record_id": null,
+      "mpn": "CL31A106KBHNNNE",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "lcsc": "C13585",
+      "package": "C1206",
+      "source_ids": [
+        "src-cl31a106kbhnnne-spec",
+        "src-cl31a106kbhnnne-dcbias",
+        "src-cl31a106kbhnnne-jlcpcb"
+      ],
+      "fact_ids": [
+        "fact-cl31a106kbhnnne-manufacturer",
+        "fact-cl31a106kbhnnne-capacitance",
+        "fact-cl31a106kbhnnne-tolerance",
+        "fact-cl31a106kbhnnne-voltage",
+        "fact-cl31a106kbhnnne-tcc",
+        "fact-cl31a106kbhnnne-dimensions",
+        "fact-cl31a106kbhnnne-dc-bias-rail",
+        "fact-cl31a106kbhnnne-typ-eff-rail",
+        "fact-cl31a106kbhnnne-min-eff-rail",
+        "fact-cl31a106kbhnnne-dc-bias-rail-max",
+        "fact-cl31a106kbhnnne-typ-eff-rail-max",
+        "fact-cl31a106kbhnnne-min-eff-rail-max",
+        "fact-cl31a106kbhnnne-lcsc-identity"
+      ],
+      "interaction_ids": [],
+      "open_domains": [
+        "effective-capacitance-under-installed-bias"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "receipt_version": 1,
+  "identity": {
+    "asset_id": "geom-smtso30120ctj-b",
+    "record_id": "rec-smtso30120ctj-b",
+    "manufacturer": "Sinhoo",
+    "mpn": "SMTSO30120CTJ-B",
+    "package": "Spacer_Sinhoo_SMTSO30120_M3x12",
+    "variant_notes": "Parametric geometry for fit checks and views; not vendor CAD"
+  },
+  "acquisition": {
+    "provider": "project-generated (hardware/shared/gen/model_geometry.py)",
+    "library_release_tag": null,
+    "source_url": null,
+    "acquired_on": null,
+    "original_filenames": [],
+    "sha256": {}
+  },
+  "representation": {
+    "files": [],
+    "formats": [
+      "features written into the assembly GLB"
+    ],
+    "units": "mm (footprint frame: x right, y down; h above the mounting face)",
+    "original_paths": []
+  },
+  "fidelity": {
+    "class": "derived",
+    "reason": "Primitives from the dimensions under derivation.parameters. Features marked envelope are labelled bounding volumes. Not printed on a drawing: hole_d, head_d, head_h, screw.",
+    "evidence": [
+      "Sinhoo drawing SMTSO30120CTJ-B rev A of 2017-05-25 (LCSC mirror): sheet 1 of 1",
+      "Sinhoo PCB SMD NUT data sheet (LCSC mirror of SMTSO30110CTJ-B): page 2, row M3x0.5"
+    ]
+  },
+  "derivation": {
+    "derived": true,
+    "input_sha256": {
+      "src-smtso30120ctj-b-drawing": "5def6ff313e1821c1bb98cb36dd636ef3aafac5697d26a6b73e075ea3c5b97a2",
+      "src-smtso-family-ds": "dd78fc3fd046f9baff84c92b1ffc0d4337211abc056d0300a79c88a5f1615a45",
+      "hardware/shared/lib/tzdm-minmax.pretty/Spacer_Sinhoo_SMTSO30120_M3x12.kicad_mod": "34d0935b3a8cffb5a86fafb22e02b178de5f587eb0c316b6a19f9bec9686afd5"
+    },
+    "tool": "hardware/shared/gen/model_geometry.py",
+    "tool_version": "committed with this receipt",
+    "parameters": {
+      "length": {
+        "value": 12.0,
+        "status": "dimensioned",
+        "locator": "drawing, 12.00 +/-0.13"
+      },
+      "body_d": {
+        "value": 5.56,
+        "status": "dimensioned",
+        "locator": "drawing, 5.56 +/-0.13"
+      },
+      "boss_d": {
+        "value": 4.09,
+        "status": "dimensioned",
+        "locator": "drawing, 4.09 +0/-0.15"
+      },
+      "boss_h": {
+        "value": 1.53,
+        "status": "dimensioned",
+        "locator": "drawing, 1.53 +0/-0.15"
+      },
+      "hole_in_sheet": {
+        "value": 4.22,
+        "status": "dimensioned",
+        "locator": "family table row M3, 4.22 +0.08"
+      },
+      "min_land_d": {
+        "value": 6.2,
+        "status": "dimensioned",
+        "locator": "family table row M3, minimum solder pad 6.2"
+      },
+      "thread_depth": {
+        "value": 7.0,
+        "status": "dimensioned",
+        "locator": "drawing, thread depth 7.00 minimum"
+      },
+      "hole_d": {
+        "value": 3.4,
+        "status": "trial",
+        "locator": "project clearance hole for M3 in the core board"
+      },
+      "head_d": {
+        "value": 5.6,
+        "status": "trial",
+        "locator": "UNSOURCED, project trial M3 pan head"
+      },
+      "head_h": {
+        "value": 2.4,
+        "status": "trial",
+        "locator": "UNSOURCED, project trial M3 pan head"
+      },
+      "screw": {
+        "value": 6.0,
+        "status": "trial",
+        "locator": "project choice, M3 x 6"
+      }
+    },
+    "output_sha256": {
+      "features (canonical JSON)": "005b4fdae078b9bab39b0e8a8d8ae2e3e63179e0f69b12ed0c4bded34738ab81"
+    }
+  },
+  "cad_use": {
+    "symbol": null,
+    "footprint": "tzdm-minmax:Spacer_Sinhoo_SMTSO30120_M3x12",
+    "model_path": null,
+    "transform": {
+      "offset": [
+        "0",
+        "0",
+        "0"
+      ],
+      "rotation": [
+        "0",
+        "0",
+        "0"
+      ],
+      "scale": [
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    "seating_plane": "h = 0 is the face of the board that the body sits on"
+  },
+  "checks": {
+    "performed": [
+      "drawing dimensions against the parameters",
+      "pad positions against the footprint"
+    ],
+    "remaining_physical_checks": [
+      "solder joint on the smaller land of 6.0",
+      "height after soldering against the connectors",
+      "screw head"
+    ]
+  },
+  "publication": {
+    "preview_selected": false,
+    "download_published": false,
+    "permitted_scope": "project-authored geometry; no vendor file copied"
+  }
+}

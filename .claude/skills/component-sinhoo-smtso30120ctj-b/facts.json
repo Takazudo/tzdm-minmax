@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "facts": [
+    {
+      "fact_id": "fact-smtso30120ctj-b-manufacturer",
+      "record_id": "rec-smtso30120ctj-b",
+      "source_id": "src-smtso30120ctj-b-drawing",
+      "class": "PROJECT_STATE",
+      "value": "Sinhoo",
+      "unit": "NONE",
+      "conditions": "Title block of the distributor copy; not read on a Sinhoo host.",
+      "locator": "Title block row, 1 OF 1",
+      "provenance": "UNVERIFIED",
+      "verdict": "UNSOURCED",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-smtso30120ctj-b-exact-identity",
+      "record_id": "rec-smtso30120ctj-b",
+      "source_id": "src-smtso30120ctj-b-drawing",
+      "class": "PROJECT_STATE",
+      "value": "SMTSO30120CTJ-B: M3, 12 mm, brass, tin plated, blind",
+      "unit": "NONE",
+      "conditions": "The drawing names the exact part.",
+      "locator": "Title block row, 1 OF 1",
+      "provenance": "UNVERIFIED",
+      "verdict": "UNSOURCED",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-smtso30120ctj-b-body",
+      "record_id": "rec-smtso30120ctj-b",
+      "source_id": "src-smtso30120ctj-b-drawing",
+      "class": "PROJECT_STATE",
+      "value": {
+        "length_mm": "12.00 +/-0.13",
+        "diameter_mm": "5.56 +/-0.13",
+        "boss_diameter_mm": "4.09 +0/-0.15",
+        "boss_length_mm": "1.53 +0/-0.15",
+        "thread": "M3 x 0.5, 7.00 deep minimum, blind"
+      },
+      "unit": "mm",
+      "conditions": "The boss is shorter than the 1.6 mm board, so it does not reach the jack in front.",
+      "locator": "Both view figures, 1 OF 1",
+      "provenance": "UNVERIFIED",
+      "verdict": "NEEDS BENCH",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-smtso30120ctj-b-land",
+      "record_id": "rec-smtso30120ctj-b",
+      "source_id": "src-smtso30120ctj-b-family",
+      "class": "PROJECT_STATE",
+      "value": {
+        "hole_mm": "4.22 +0.08",
+        "min_land_mm": 6.2,
+        "project_land_mm": 6.0
+      },
+      "unit": "mm",
+      "conditions": "DEVIATION: the project land is 6.0, because 6.2 would come nearer than 0.2 to the pads of the jack in front. Hold: ask or try whether the joint is strong enough.",
+      "locator": "Dimension table row M3 x 0.5, physical PDF index 1, page 2",
+      "provenance": "UNVERIFIED",
+      "verdict": "NEEDS BENCH",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-smtso30120ctj-b-torque",
+      "record_id": "rec-smtso30120ctj-b",
+      "source_id": "src-smtso30120ctj-b-family",
+      "class": "RECOMMENDED_OPERATION",
+      "value": "5 kgf.cm (0.49 N.m)",
+      "unit": "NONE",
+      "conditions": "Family value for M3. Two screws only hold the core board; tighten them by hand.",
+      "locator": "Torque table row M3, physical PDF index 1, page 2",
+      "provenance": "UNVERIFIED",
+      "verdict": "NEEDS BENCH",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-smtso30120ctj-b-lcsc-identity",
+      "record_id": "rec-smtso30120ctj-b",
+      "source_id": "src-smtso30120ctj-b-jlcpcb",
+      "class": "PROJECT_STATE",
+      "value": {
+        "lcsc": "C5138292",
+        "manufacturer": "Sinhoo",
+        "mpn": "SMTSO30120CTJ-B",
+        "variant": "listed model SMTSO30120CTJ-B, brand Sinhoo, package -; JLCPCB library Extended; stock 1185 on 2026-12-24 is a dated observation, not an allocation."
+      },
+      "unit": "NONE",
+      "conditions": "Distributor identity only; not stock allocation or assembly acceptance.",
+      "locator": "Section: public parts search row of C5138292",
+      "provenance": "DISTRIBUTOR-IDENTITY",
+      "verdict": "CONFIRMED - distributor identity only",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-smtso30120ctj-b-application",
+      "record_id": "rec-smtso30120ctj-b",
+      "source_id": "src-smtso30120ctj-b-project",
+      "class": "PROJECT_STATE",
+      "value": "M1 and M2 on the rear of the front board hold the core board 12 mm behind it, with an M3 x 6 screw each. Reflow soldered. Placed as front board: M1, M2.",
+      "unit": "NONE",
+      "conditions": "Design choice. The simulated values are in hardware/shared/sim/results.json. No board of this design has been built.",
+      "locator": "Section LINES and sheet functions: every part of this line",
+      "provenance": "PROJECT-CHOICE",
+      "verdict": "NOT APPLICABLE",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-smtso30120ctj-b-procurement",
+      "record_id": "rec-smtso30120ctj-b",
+      "source_id": "src-smtso30120ctj-b-jlcpcb",
+      "class": "PROJECT_STATE",
+      "value": "C5138292: 2 per module. No parts are ordered or allocated.",
+      "unit": "NONE",
+      "conditions": "Stock is an observation, not an allocation or order. Read the listing again before an order.",
+      "locator": "Section: procurement of this line; no allocation record exists",
+      "provenance": "UNVERIFIED",
+      "verdict": "UNSOURCED",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-smtso30120ctj-b-mechanical-fit",
+      "record_id": "rec-smtso30120ctj-b",
+      "source_id": "src-smtso30120ctj-b-project",
+      "class": "PROJECT_STATE",
+      "value": "Land pattern, solder joint, placement and board fit are not physically checked.",
+      "unit": "NONE",
+      "conditions": "No assembled board exists.",
+      "locator": "Section: no assembled board exists",
+      "provenance": "PROJECT-CHOICE",
+      "verdict": "NEEDS BENCH",
+      "depends_on": [],
+      "expression": ""
+    }
+  ]
+}

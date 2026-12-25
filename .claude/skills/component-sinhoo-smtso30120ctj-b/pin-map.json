@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "pin_maps": [
+    {
+      "pin_map_id": "pinmap-smtso30120ctj-b",
+      "record_id": "rec-smtso30120ctj-b",
+      "symbol": "Spacer",
+      "footprint": "Spacer_Sinhoo_SMTSO30120_M3x12",
+      "pins": [
+        {
+          "symbol_pin": "1",
+          "name": "1",
+          "footprint_pad": "1",
+          "function": "solder land, connected to ground",
+          "net": "front M1/M2: GND"
+        }
+      ],
+      "reviewed_by": "Nets written from hardware/shared/gen/spec.py, which hardware/shared/gen/verify.py compares with kicad-cli netlist exports"
+    }
+  ]
+}

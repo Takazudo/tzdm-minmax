@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "coverage": [
+    {
+      "coverage_id": "cov-1206l016wr-exact-orderable-identity",
+      "record_id": "rec-littelfuse-1206l016wr",
+      "domain": "exact orderable identity",
+      "status": "OPEN",
+      "reason": "The distributor listing names the exact part. No manufacturer-hosted document was read.",
+      "fact_ids": [
+        "fact-1206l016wr-manufacturer",
+        "fact-1206l016wr-exact-identity",
+        "fact-1206l016wr-lcsc-identity"
+      ],
+      "blocking_fact_ids": [
+        "fact-1206l016wr-manufacturer",
+        "fact-1206l016wr-exact-identity"
+      ]
+    },
+    {
+      "coverage_id": "cov-1206l016wr-pinout",
+      "record_id": "rec-littelfuse-1206l016wr",
+      "domain": "pinout",
+      "status": "OPEN",
+      "reason": "Two terminals without polarity, read from a distributor copy.",
+      "fact_ids": [
+        "fact-1206l016wr-pinout"
+      ],
+      "blocking_fact_ids": [
+        "fact-1206l016wr-pinout"
+      ]
+    },
+    {
+      "coverage_id": "cov-1206l016wr-electrical-limits",
+      "record_id": "rec-littelfuse-1206l016wr",
+      "domain": "electrical limits",
+      "status": "OPEN",
+      "reason": "Ratings come from a distributor copy of the data sheet.",
+      "fact_ids": [
+        "fact-1206l016wr-current",
+        "fact-1206l016wr-limits",
+        "fact-1206l016wr-resistance"
+      ],
+      "blocking_fact_ids": [
+        "fact-1206l016wr-current",
+        "fact-1206l016wr-limits",
+        "fact-1206l016wr-resistance"
+      ]
+    },
+    {
+      "coverage_id": "cov-1206l016wr-package-and-land",
+      "record_id": "rec-littelfuse-1206l016wr",
+      "domain": "package and land",
+      "status": "OPEN",
+      "reason": "Body and layout come from a distributor copy of the data sheet.",
+      "fact_ids": [
+        "fact-1206l016wr-dimensions"
+      ],
+      "blocking_fact_ids": [
+        "fact-1206l016wr-dimensions"
+      ]
+    },
+    {
+      "coverage_id": "cov-1206l016wr-procurement",
+      "record_id": "rec-littelfuse-1206l016wr",
+      "domain": "procurement",
+      "status": "OPEN",
+      "reason": "No allocation (UNSOURCED).",
+      "fact_ids": [
+        "fact-1206l016wr-procurement-allocation"
+      ],
+      "blocking_fact_ids": [
+        "fact-1206l016wr-procurement-allocation"
+      ]
+    },
+    {
+      "coverage_id": "cov-1206l016wr-mechanical-fit",
+      "record_id": "rec-littelfuse-1206l016wr",
+      "domain": "mechanical fit",
+      "status": "OPEN",
+      "reason": "No board exists.",
+      "fact_ids": [
+        "fact-1206l016wr-mechanical-fit"
+      ],
+      "blocking_fact_ids": [
+        "fact-1206l016wr-mechanical-fit"
+      ]
+    }
+  ]
+}

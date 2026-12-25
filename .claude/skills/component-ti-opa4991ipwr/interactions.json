@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "interactions": [
+    {
+      "interaction_id": "int-opa4991ipwr-rails",
+      "record_ids": [
+        "rec-opa4991ipwr"
+      ],
+      "fact_ids": [
+        "fact-opa4991ipwr-supply-recommended",
+        "fact-opa4991ipwr-rail-span",
+        "fact-opa4991ipwr-quiescent-power"
+      ],
+      "conditions": "V+ pin 4 on VCC and V- pin 11 on VEE, each after a Schottky diode and a resettable fuse; the span stays below the 40 V recommended maximum.",
+      "verdict": "NEEDS BENCH"
+    },
+    {
+      "interaction_id": "int-opa4991ipwr-cells",
+      "record_ids": [
+        "rec-opa4991ipwr"
+      ],
+      "fact_ids": [
+        "fact-opa4991ipwr-offset-voltage",
+        "fact-opa4991ipwr-dynamics",
+        "fact-opa4991ipwr-input-absolute"
+      ],
+      "conditions": "The inputs of an idle cell differ by at most the drop of the standby diode plus a short overshoot, far inside the differential rating. hardware/shared/sim/results.json records direct-current error, handover, overshoot and loop margin with a model fitted to the data sheet, and a comparison with the model of Texas Instruments. No board is measured.",
+      "verdict": "NEEDS BENCH"
+    },
+    {
+      "interaction_id": "int-opa4991ipwr-input-current",
+      "record_ids": [
+        "rec-opa4991ipwr"
+      ],
+      "fact_ids": [
+        "fact-opa4991ipwr-input-absolute"
+      ],
+      "conditions": "4.7 kOhm in series limits the current from an input jack to about 2.3 mA at 12 V with the module off, shared with the BAV199 clamp. The 4.7 kOhm feedback resistors limit the current from an output jack in the same way.",
+      "verdict": "NEEDS BENCH"
+    }
+  ]
+}

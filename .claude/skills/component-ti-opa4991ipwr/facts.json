@@ -1,0 +1,353 @@
+{
+  "schema_version": 1,
+  "facts": [
+    {
+      "fact_id": "fact-opa4991ipwr-manufacturer",
+      "record_id": "rec-opa4991ipwr",
+      "source_id": "src-opa4991ipwr-ds",
+      "class": "PROJECT_STATE",
+      "value": "Texas Instruments",
+      "unit": "NONE",
+      "conditions": "Manufacturer of the exact orderable.",
+      "locator": "Title block, physical PDF index 0, printed 1",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-opa4991ipwr-orderable-identity",
+      "record_id": "rec-opa4991ipwr",
+      "source_id": "src-opa4991ipwr-ds",
+      "class": "PROJECT_STATE",
+      "value": {
+        "mpn": "OPA4991IPWR",
+        "package": "TSSOP (PW) 14",
+        "packing": "2000 LARGE T&R",
+        "status": "Active"
+      },
+      "unit": "NONE",
+      "conditions": "Exact orderable row; not stock.",
+      "locator": "Package option addendum table row OPA4991IPWR, physical PDF index 38, printed label none (addendum page)",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-opa4991ipwr-pinout",
+      "record_id": "rec-opa4991ipwr",
+      "source_id": "src-opa4991ipwr-ds",
+      "class": "PROJECT_STATE",
+      "value": "OUT1 1; IN1- 2; IN1+ 3; V+ 4; IN2+ 5; IN2- 6; OUT2 7; OUT3 8; IN3- 9; IN3+ 10; V- 11; IN4+ 12; IN4- 13; OUT4 14",
+      "unit": "NONE",
+      "conditions": "PW (TSSOP) package.",
+      "locator": "Pin Functions: OPA4991 table, physical PDF index 7, printed 8",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-opa4991ipwr-supply-absolute",
+      "record_id": "rec-opa4991ipwr",
+      "source_id": "src-opa4991ipwr-ds",
+      "class": "ABSOLUTE_MAXIMUM",
+      "value": 42,
+      "unit": "V",
+      "conditions": "VS = (V+) - (V-); stress rating only.",
+      "locator": "Section 6.1 Absolute Maximum Ratings, Supply voltage row, physical PDF index 8, printed 9",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-opa4991ipwr-input-absolute",
+      "record_id": "rec-opa4991ipwr",
+      "source_id": "src-opa4991ipwr-ds",
+      "class": "ABSOLUTE_MAXIMUM",
+      "value": {
+        "common_mode_min": "(V-) - 0.5 V",
+        "common_mode_max": "(V+) + 0.5 V",
+        "differential_max": "VS + 0.2 V",
+        "input_current_mA": 10
+      },
+      "unit": "V and mA",
+      "conditions": "Signal input pins; stress rating. The inputs are diode-clamped to the rails.",
+      "locator": "Section 6.1 Absolute Maximum Ratings, Signal input pins rows, physical PDF index 8, printed 9",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-opa4991ipwr-supply-recommended",
+      "record_id": "rec-opa4991ipwr",
+      "source_id": "src-opa4991ipwr-ds",
+      "class": "RECOMMENDED_OPERATION",
+      "value": {
+        "single_min_V": 2.7,
+        "single_max_V": 40
+      },
+      "unit": "V",
+      "conditions": "TA -40 to 125 C.",
+      "locator": "Section 6.3 Recommended Operating Conditions, VS row, physical PDF index 8, printed 9",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-opa4991ipwr-offset-voltage",
+      "record_id": "rec-opa4991ipwr",
+      "source_id": "src-opa4991ipwr-ds",
+      "class": "GUARANTEED_ELECTRICAL",
+      "value": {
+        "typ_uV": 125,
+        "max_uV": 830,
+        "max_full_temp_uV": 850
+      },
+      "unit": "uV",
+      "conditions": "OPA4991 row, VCM = V-, so for the main input pair. The table gives no offset limit for the pair that works near the positive rail, or for the region between about 2 V and 1 V below that rail where both work.",
+      "locator": "Section 6.7 Electrical Characteristics table, OFFSET VOLTAGE VOS row OPA4991, physical PDF index 10, printed 11",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-opa4991ipwr-bias-current",
+      "record_id": "rec-opa4991ipwr",
+      "source_id": "src-opa4991ipwr-ds",
+      "class": "GUARANTEED_ELECTRICAL",
+      "value": {
+        "typ_pA": 10
+      },
+      "unit": "pA",
+      "conditions": "TA = 25 C, typical only; the table has no maximum.",
+      "locator": "Section 6.7 Electrical Characteristics table, INPUT BIAS CURRENT IB row, physical PDF index 10, printed 11",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-opa4991ipwr-common-mode-range",
+      "record_id": "rec-opa4991ipwr",
+      "source_id": "src-opa4991ipwr-ds",
+      "class": "GUARANTEED_ELECTRICAL",
+      "value": {
+        "min": "(V-) - 0.1 V",
+        "max": "(V+) + 0.1 V"
+      },
+      "unit": "V",
+      "conditions": "Main input pair up to (V+) - 2 V, auxiliary pair above (V+) - 1 V.",
+      "locator": "Section 6.7 Electrical Characteristics table, INPUT VOLTAGE RANGE VCM and CMRR rows, physical PDF index 10, printed 11",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-opa4991ipwr-input-capacitance",
+      "record_id": "rec-opa4991ipwr",
+      "source_id": "src-opa4991ipwr-ds",
+      "class": "GUARANTEED_ELECTRICAL",
+      "value": {
+        "differential_pF": 9,
+        "common_mode_pF": 1
+      },
+      "unit": "pF",
+      "conditions": "Typical.",
+      "locator": "Section 6.7 Electrical Characteristics table, INPUT CAPACITANCE ZID and ZICM rows, physical PDF index 10, printed 11",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-opa4991ipwr-dynamics",
+      "record_id": "rec-opa4991ipwr",
+      "source_id": "src-opa4991ipwr-ds",
+      "class": "GUARANTEED_ELECTRICAL",
+      "value": {
+        "GBW_MHz": 4.5,
+        "slew_V_per_us": 21,
+        "phase_margin_deg": 60,
+        "overload_recovery_ns": 400,
+        "open_loop_output_ohm": 525,
+        "short_circuit_mA": 75,
+        "capacitive_load_pF": 1000
+      },
+      "unit": "as named",
+      "conditions": "Typical values at 25 C; slew at VS = 40 V, G = +1, 20 pF; output impedance at 1 MHz without load.",
+      "locator": "Section 6.7 Electrical Characteristics (continued) table, FREQUENCY RESPONSE and OUTPUT rows, physical PDF index 11, printed 12",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-opa4991ipwr-output-swing",
+      "record_id": "rec-opa4991ipwr",
+      "source_id": "src-opa4991ipwr-ds",
+      "class": "GUARANTEED_ELECTRICAL",
+      "value": {
+        "no_load_mV": 10,
+        "rl_10k_mV": 55,
+        "rl_2k_mV": 250
+      },
+      "unit": "mV from either rail, max",
+      "conditions": "VS = 40 V, RL to VS/2.",
+      "locator": "Section 6.7 Electrical Characteristics (continued) table, OUTPUT voltage swing rows, physical PDF index 11, printed 12",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-opa4991ipwr-quiescent-current",
+      "record_id": "rec-opa4991ipwr",
+      "source_id": "src-opa4991ipwr-ds",
+      "class": "GUARANTEED_ELECTRICAL",
+      "value": 0.75,
+      "unit": "mA per amplifier (max, full temperature)",
+      "conditions": "IO = 0, TA = -40 to 125 C; 0.56 mA typical and 0.685 mA max at 25 C.",
+      "locator": "Section 6.7 Electrical Characteristics (continued) table, POWER SUPPLY IQ rows, physical PDF index 12, printed 13",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-opa4991ipwr-thermal-pw",
+      "record_id": "rec-opa4991ipwr",
+      "source_id": "src-opa4991ipwr-ds",
+      "class": "THERMAL_SOA",
+      "value": 131.4,
+      "unit": "C/W",
+      "conditions": "RthetaJA, PW (TSSOP) 14 pins.",
+      "locator": "Section 6.6 Thermal Information for Quad Channel table, PW column RthetaJA row, physical PDF index 9, printed 10",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-opa4991ipwr-package-land",
+      "record_id": "rec-opa4991ipwr",
+      "source_id": "src-opa4991ipwr-ds",
+      "class": "PROJECT_STATE",
+      "value": {
+        "body_mm": "4.3-4.5 x 4.9-5.1",
+        "height_max_mm": 1.2,
+        "lead_span_mm": "6.2-6.6",
+        "pitch_mm": 0.65,
+        "ti_land_pad_mm": "1.5 x 0.45",
+        "ti_land_row_dim_mm": 5.8,
+        "kicad_pad_mm": "1.475 x 0.4",
+        "kicad_row_centres_mm": 5.725
+      },
+      "unit": "mm",
+      "conditions": "TI PW0014A drawing 4220202/B; project footprint TSSOP-14_4.4x5mm_P0.65mm (KiCad IPC family land).",
+      "locator": "Package outline PW0014A and Example board layout figures, physical PDF index 77-78, printed label none (mechanical pages)",
+      "provenance": "PRIMARY-SPEC",
+      "verdict": "PASS - primary-source confirmed",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-opa4991ipwr-lcsc-identity",
+      "record_id": "rec-opa4991ipwr",
+      "source_id": "src-opa4991ipwr-jlcpcb",
+      "class": "PROJECT_STATE",
+      "value": {
+        "lcsc": "C2873620",
+        "manufacturer": "Texas Instruments",
+        "mpn": "OPA4991IPWR",
+        "variant": "listed model OPA4991IPWR, brand Texas Instruments, package TSSOP-14; JLCPCB library Extended; stock 2658 on 2026-12-25 is a dated observation, not an allocation."
+      },
+      "unit": "NONE",
+      "conditions": "Distributor identity only; not stock allocation or assembly acceptance.",
+      "locator": "Section: own record of C2873620 in the part detail page",
+      "provenance": "DISTRIBUTOR-IDENTITY",
+      "verdict": "CONFIRMED - distributor identity only",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-opa4991ipwr-rail-span",
+      "record_id": "rec-opa4991ipwr",
+      "source_id": "src-opa4991ipwr-project",
+      "class": "PROJECT_STATE",
+      "value": 25.2,
+      "unit": "V",
+      "conditions": "Worst-case rail span: +/-12.6 V before the series Schottky diodes.",
+      "locator": "Section LINES; rail range in hardware/shared/sim/run.py",
+      "provenance": "PROJECT-CHOICE",
+      "verdict": "NOT APPLICABLE",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-opa4991ipwr-quiescent-power",
+      "record_id": "rec-opa4991ipwr",
+      "source_id": "src-opa4991ipwr-project",
+      "class": "PROJECT_STATE",
+      "value": 75.6,
+      "unit": "mW",
+      "conditions": "Four amplifiers at full-temperature IQ maximum across the worst-case span; excludes load current. Times 131.4 C/W this is 10 C.",
+      "locator": "Calculated from section 6.7 IQ row and project rail span",
+      "provenance": "CALCULATED",
+      "verdict": "NEEDS BENCH",
+      "depends_on": [
+        "fact-opa4991ipwr-quiescent-current",
+        "fact-opa4991ipwr-rail-span"
+      ],
+      "expression": "4 * fact_opa4991ipwr_quiescent_current * fact_opa4991ipwr_rail_span"
+    },
+    {
+      "fact_id": "fact-opa4991ipwr-application",
+      "record_id": "rec-opa4991ipwr",
+      "source_id": "src-opa4991ipwr-project",
+      "class": "PROJECT_STATE",
+      "value": "Eight sections drive the MAX and MIN cells, four the outputs. One quad serves the cells of each set, the third one the outputs of both. Placed as core board: U1, U2, U3.",
+      "unit": "NONE",
+      "conditions": "Design choice. The simulated values are in hardware/shared/sim/results.json. No board of this design has been built.",
+      "locator": "Section LINES and sheet functions: every part of this line",
+      "provenance": "PROJECT-CHOICE",
+      "verdict": "NOT APPLICABLE",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-opa4991ipwr-procurement",
+      "record_id": "rec-opa4991ipwr",
+      "source_id": "src-opa4991ipwr-jlcpcb",
+      "class": "PROJECT_STATE",
+      "value": "C2873620: 3 per module. No parts are ordered or allocated.",
+      "unit": "NONE",
+      "conditions": "Stock is an observation, not an allocation or order. Read the listing again before an order.",
+      "locator": "Section: procurement of this line; no allocation record exists",
+      "provenance": "UNVERIFIED",
+      "verdict": "UNSOURCED",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-opa4991ipwr-mechanical-fit",
+      "record_id": "rec-opa4991ipwr",
+      "source_id": "src-opa4991ipwr-project",
+      "class": "PROJECT_STATE",
+      "value": "Land pattern, solder joint, placement and board fit are not physically checked.",
+      "unit": "NONE",
+      "conditions": "No assembled board exists.",
+      "locator": "Section: no assembled board exists",
+      "provenance": "PROJECT-CHOICE",
+      "verdict": "NEEDS BENCH",
+      "depends_on": [],
+      "expression": ""
+    }
+  ]
+}

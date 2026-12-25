@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "coverage": [
+    {
+      "coverage_id": "cov-opa4991ipwr-exact-orderable-identity",
+      "record_id": "rec-opa4991ipwr",
+      "domain": "exact orderable identity",
+      "status": "COVERED",
+      "reason": "The addendum of the data sheet names OPA4991IPWR in PW; the JLCPCB page confirms the order code.",
+      "fact_ids": [
+        "fact-opa4991ipwr-manufacturer",
+        "fact-opa4991ipwr-orderable-identity",
+        "fact-opa4991ipwr-lcsc-identity"
+      ],
+      "blocking_fact_ids": []
+    },
+    {
+      "coverage_id": "cov-opa4991ipwr-pinout",
+      "record_id": "rec-opa4991ipwr",
+      "domain": "pinout",
+      "status": "COVERED",
+      "reason": "The PW pin table matches the symbol units and footprint pads 1 to 14.",
+      "fact_ids": [
+        "fact-opa4991ipwr-pinout"
+      ],
+      "blocking_fact_ids": []
+    },
+    {
+      "coverage_id": "cov-opa4991ipwr-electrical-limits",
+      "record_id": "rec-opa4991ipwr",
+      "domain": "electrical limits",
+      "status": "COVERED",
+      "reason": "Absolute, recommended and guaranteed rows retained with conditions.",
+      "fact_ids": [
+        "fact-opa4991ipwr-supply-absolute",
+        "fact-opa4991ipwr-input-absolute",
+        "fact-opa4991ipwr-supply-recommended",
+        "fact-opa4991ipwr-offset-voltage",
+        "fact-opa4991ipwr-bias-current",
+        "fact-opa4991ipwr-common-mode-range",
+        "fact-opa4991ipwr-input-capacitance",
+        "fact-opa4991ipwr-dynamics",
+        "fact-opa4991ipwr-output-swing",
+        "fact-opa4991ipwr-quiescent-current"
+      ],
+      "blocking_fact_ids": []
+    },
+    {
+      "coverage_id": "cov-opa4991ipwr-package-and-land",
+      "record_id": "rec-opa4991ipwr",
+      "domain": "package and land",
+      "status": "COVERED",
+      "reason": "PW0014A outline and example land retained; the project land is the IPC family land with the same pitch and numbering.",
+      "fact_ids": [
+        "fact-opa4991ipwr-package-land",
+        "fact-opa4991ipwr-thermal-pw"
+      ],
+      "blocking_fact_ids": []
+    },
+    {
+      "coverage_id": "cov-opa4991ipwr-procurement",
+      "record_id": "rec-opa4991ipwr",
+      "domain": "procurement",
+      "status": "OPEN",
+      "reason": "Stock is a dated observation; no allocation (UNSOURCED).",
+      "fact_ids": [
+        "fact-opa4991ipwr-procurement"
+      ],
+      "blocking_fact_ids": [
+        "fact-opa4991ipwr-procurement"
+      ]
+    },
+    {
+      "coverage_id": "cov-opa4991ipwr-mechanical-fit",
+      "record_id": "rec-opa4991ipwr",
+      "domain": "mechanical fit",
+      "status": "OPEN",
+      "reason": "No board or assembly exists.",
+      "fact_ids": [
+        "fact-opa4991ipwr-mechanical-fit"
+      ],
+      "blocking_fact_ids": [
+        "fact-opa4991ipwr-mechanical-fit"
+      ]
+    },
+    {
+      "coverage_id": "cov-opa4991ipwr-project-operating-point",
+      "record_id": "rec-opa4991ipwr",
+      "domain": "project operating point",
+      "status": "OPEN",
+      "reason": "The simulation uses a model fitted to the data sheet. Accuracy, stability, overload and heating need a bench check.",
+      "fact_ids": [
+        "fact-opa4991ipwr-rail-span",
+        "fact-opa4991ipwr-quiescent-power",
+        "fact-opa4991ipwr-application"
+      ],
+      "blocking_fact_ids": [
+        "fact-opa4991ipwr-quiescent-power"
+      ]
+    }
+  ]
+}

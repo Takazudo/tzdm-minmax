@@ -1,0 +1,128 @@
+---
+title: "tzdm-minmax-3u"
+description: "The module: size, two stacked boards, panel, 3D view, connectors, nets, assembly, checks and holds."
+sidebar_position: 4
+---
+
+Eurorack 3U, 2HP, two sets of MIN and MAX. **Physical hold:** nothing is ordered, built or measured. All sizes and distances on this page are calculated from drawings.
+
+## Everything fits 2HP with two boards
+
+| Item | Value |
+| --- | --- |
+| Panel | 9.80 × 128.50 mm (2HP), 1.5 mm black anodised aluminium, white print |
+| Boards | Two, 9.4 × 109.8 mm, 1.6 mm, 12 mm apart |
+| Front board | 2 layers, [14 parts](/docs/project/tzdm-minmax-3u/bom/): 8 jacks on the front, 4 plugs and 2 spacers on the rear |
+| Core board | 4 layers, [72 parts](/docs/project/tzdm-minmax-3u/core-bom/) on both sides: the circuit, 4 sockets toward the front, the shrouded power header on the rear |
+| Depth behind the panel | 43.3 mm to the top of the plugged cable socket, about 53 mm with a cable bend |
+| Fixing | Two slots for M3, 5.2 × 3.2 mm: top right and bottom left, by the [rule for all tzdm panels](https://tzdm.zudolab.dev/docs/architecture/panels/#screw-holes) |
+
+**Check the depth of your case.** 53 mm is more than a skiff offers.
+
+From top to bottom:
+
+| Jack | Set A | Jack | Set B |
+| --- | --- | --- | --- |
+| J1 | IN 1, follows J2 while empty | J5 | IN 1, follows J6 while empty |
+| J2 | IN 2, follows J1 while empty | J6 | IN 2, follows J5 while empty |
+| J3 | MAX | J7 | MAX |
+| J4 | MIN | J8 | MIN |
+
+## Two boards, one behind the other
+
+The stack is that of [tzdm-b-mult 3U](https://github.com/Takazudo/tzdm-b-mult), turned by 180 degrees. Eight jacks fill the front of a 2HP board, so the front board carries only the jacks, and the core board behind it carries everything else.
+
+| Part | Number | What it does |
+| --- | --- | --- |
+| Plug and socket with 3 pins, P1 to P4 | 4 pairs | Carry the 8 jack signals and ground. They stand behind J1, J3, J5 and J8 |
+| Spacer M3 × 12 mm, M1 and M2 | 2 | Soldered behind J2 and J6 by the assembly house. They hold the core board |
+| Screw M3 × 6 mm | 2 | Fitted by hand from the rear |
+
+The plugs and spacers are surface-mounted, so nothing of them reaches the jacks in front.
+
+![Front and rear views of the front board: eight jacks on the front, four plugs and two spacers on the rear](/img/tzdm-minmax-3u/layout.svg)
+
+![Front and rear views of the core board: small parts on both sides, four sockets on the front, the shrouded power header on the rear](/img/tzdm-minmax-3u/core-layout.svg)
+
+## Black panel with the names under the jacks
+
+<img src="/img/tzdm-minmax-3u/panel.svg" alt="Front panel of tzdm-minmax-3u: A1, A2, MAX, MIN, B1, B2, MAX and MIN stand below their jacks, white lines run round the parts on black metal" width="49" height="642" style={{ "max-width": "100%", height: "auto" }} />
+
+The panel follows the [style of all tzdm panels](https://tzdm.zudolab.dev/docs/architecture/panels/) with one exception by the owner's wish: the names stand under the jacks, and the module name has one line. Black nuts mark inputs, red nuts outputs. Lines and names are drawn from the part positions: after a change, run [`cad/build.py`](https://github.com/Takazudo/tzdm-minmax/tree/main/hardware/tzdm-minmax-3u). **No panel has been made.**
+
+## 3D view
+
+<iframe src="/viewer/tzdm-minmax-3u/" title="tzdm-minmax-3u interactive 3D viewer" loading="lazy" width="100%" height="760" style={{ border: "0", display: "block" }} />
+
+The model shows both boards, the panel and the parts, and on request the plugged power cable. "Exploded" pulls the boards apart. It is not proof that they fit.
+
+## Ground is in every connector
+
+| Connector | Pin 1 | Pin 2 | Pin 3 |
+| --- | --- | --- | --- |
+| P1 | IN A2 | IN A1 | GND |
+| P2 | MIN A | MAX A | GND |
+| P3 | IN B2 | IN B1 | GND |
+| P4 | MAX B | MIN B | GND |
+
+| Net | Front board | Core board |
+| --- | --- | --- |
+| `/A_IN1` | J1.T, **J2.TN**, P1.2 | P1.2, R1.1, R3.1 |
+| `/A_IN2` | J2.T, **J1.TN**, P1.1 | P1.1, R2.1, R4.1 |
+| `/A_MAX` | J3.T, P2.2 | P2.2, R11.2, R13.1 |
+| `/A_MIN` | J4.T, P2.1 | P2.1, R12.2, R14.1 |
+| `/B_IN1`, `/B_IN2`, `/B_MAX`, `/B_MIN` | the same with J5 to J8, P3 and P4 | the same with P3, P4 and R15 to R28 |
+| `VCC`, `VEE` | | All three op amps, the input clamps, the bus resistors |
+| `GND` | All sleeves, the spacers, pin 3 of each plug | P5.3 to P5.8, the ground plane |
+| none | TN of J3, J4, J7 and J8 | |
+
+The switch contacts link only the two inputs of one set. Nothing but supply and ground is common to both sets. The [architecture](/docs/architecture/) page has the nets inside a set.
+
+## The shroud guides the power cable
+
+The header stands on the rear of the core board. Pin 1 and the red stripe are at the **bottom**: the lower end of the board says `RED WIRE THIS END`. The header fills the whole width, so nothing can be printed beside it. Shroud, socket and cable stay inside the 2HP slot. Read [how to fit the cable](/docs/project/how-to-use/#fit-the-power-cable-with-the-power-off) first.
+
+## Put the two boards together
+
+JLCPCB solders both boards. The core board has parts on both sides, so it needs JLCPCB's **Standard** assembly.
+
+1. Look along the boards: every part must lie flat. Correct one that does not.
+2. Hold the core board behind the front board, power header to the rear, `UP` at the top. Upside down, no plug meets a socket.
+3. Push the four plugs into the four sockets together, until the core board lies on both spacers.
+4. If it stops before that, **do not pull it down with the screws**: a plug and its socket touch. Measure the pair first.
+5. Fit the two M3 × 6 screws by hand. The maker's limit for the spacer is 0.49 N·m. A screw of 10 mm or more would hit the bottom of the thread.
+6. Put the panel over the threads. It lies on the steps of the jacks, 10.0 mm in front of the front board. Centre the jacks in their holes, put the [washers](https://tzdm.zudolab.dev/docs/architecture/panels/#jack-holes-and-washers) on, and tighten the jack nuts.
+
+## Four layers keep the ground whole
+
+The small parts stand on both sides of the core board. The tracks use the front, the first inner layer and the rear. The second inner layer is the ground plane and has no track. All other free copper is ground too. Each 100 nF capacitor stands within 3.0 mm of its supply pin.
+
+The bus nodes of the MIN and MAX cells feel a few picofarads. The simulation therefore counts the capacitance of the real tracks: 5 to 9 pF at each bus (calculated as an upper estimate).
+
+## Digital checks pass
+
+| Check | Result |
+| --- | --- |
+| Design rules with schematic parity, both boards | 0 violations, 0 unconnected |
+| Copper traced without net names | Each net is one separate piece, and every open switch contact is alone |
+| Rebuild | Boards, panel, drawings, review files, parts lists, placement files and 3D model are identical |
+| Plug and socket pins, pin by pin | In line, and with the same net on both boards |
+| Air between a plug and its socket when the spacers are tight | 0.30 mm; 0.02 mm left when the tolerances are added as a root sum of squares |
+| Pin inside its socket | 5.7 mm |
+| Screw inside its spacer | 4.4 mm of thread, 2.6 mm before the bottom |
+| Spacer or plug body to a jack solder joint | 0.43 mm |
+| Sleeve pad to the next jack body | 0.88 mm, 0.63 mm left after tolerances |
+| Jack body to the panel side | 0.40 mm, 0.15 mm left after tolerances |
+| Board edge in the 10.16 mm slot | 0.38 mm, 0.08 mm left after tolerances |
+| Parts, terminals, screws, socket and cable | No collision, also with the same module next door |
+| Front board to the parts of the core board | 5.1 mm |
+| Spacer or screw head to a track of another net | 0.36 mm |
+| Thread in front of the nut | 0.7 mm |
+| Ø8 mm plugs | 5.68 mm apart in the column, 2.16 mm to the same module next door |
+| Ø10 mm plugs, reported only | 3.68 mm apart in the column, 0.16 mm to the same module next door |
+
+The checks also reject planted faults, such as a turned socket, a part under a spacer, a track across the ground plane or spacers of 11 mm.
+
+## Holds
+
+The list with what settles each one is on [next actions](/docs/project/next-actions/#holds-before-any-prototype-order). The hold that belongs only to this module: two boards of 9.4 mm width, one of them with parts on both sides.

@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "skill": "component-yageo-cc0603-capacitors",
+  "records": [
+    {
+      "record_id": "rec-cc0603jrnpo9bn470",
+      "line_id": "line-cc0603jrnpo9bn470",
+      "kind": "standalone",
+      "parent_record_id": null,
+      "mpn": "CC0603JRNPO9BN470",
+      "manufacturer": "YAGEO",
+      "lcsc": "C105622",
+      "package": "0603",
+      "source_ids": [
+        "src-cc0603jrnpo9bn470-ds",
+        "src-cc0603jrnpo9bn470-jlcpcb",
+        "src-cc0603jrnpo9bn470-project"
+      ],
+      "fact_ids": [
+        "fact-cc0603jrnpo9bn470-manufacturer",
+        "fact-cc0603jrnpo9bn470-identity",
+        "fact-cc0603jrnpo9bn470-capacitance",
+        "fact-cc0603jrnpo9bn470-tolerance",
+        "fact-cc0603jrnpo9bn470-voltage",
+        "fact-cc0603jrnpo9bn470-dielectric",
+        "fact-cc0603jrnpo9bn470-dimensions",
+        "fact-cc0603jrnpo9bn470-lcsc-identity",
+        "fact-cc0603jrnpo9bn470-application",
+        "fact-cc0603jrnpo9bn470-procurement",
+        "fact-cc0603jrnpo9bn470-mechanical-fit"
+      ],
+      "interaction_ids": [],
+      "open_domains": [
+        "project operating point",
+        "procurement",
+        "mechanical fit"
+      ]
+    },
+    {
+      "record_id": "rec-cc0603jrnpo9bn561",
+      "line_id": "line-cc0603jrnpo9bn561",
+      "kind": "standalone",
+      "parent_record_id": null,
+      "mpn": "CC0603JRNPO9BN561",
+      "manufacturer": "YAGEO",
+      "lcsc": "C107054",
+      "package": "0603",
+      "source_ids": [
+        "src-cc0603jrnpo9bn561-ds",
+        "src-cc0603jrnpo9bn561-jlcpcb",
+        "src-cc0603jrnpo9bn561-project"
+      ],
+      "fact_ids": [
+        "fact-cc0603jrnpo9bn561-manufacturer",
+        "fact-cc0603jrnpo9bn561-identity",
+        "fact-cc0603jrnpo9bn561-capacitance",
+        "fact-cc0603jrnpo9bn561-tolerance",
+        "fact-cc0603jrnpo9bn561-voltage",
+        "fact-cc0603jrnpo9bn561-dielectric",
+        "fact-cc0603jrnpo9bn561-dimensions",
+        "fact-cc0603jrnpo9bn561-lcsc-identity",
+        "fact-cc0603jrnpo9bn561-application",
+        "fact-cc0603jrnpo9bn561-procurement",
+        "fact-cc0603jrnpo9bn561-mechanical-fit"
+      ],
+      "interaction_ids": [],
+      "open_domains": [
+        "project operating point",
+        "procurement",
+        "mechanical fit"
+      ]
+    }
+  ]
+}

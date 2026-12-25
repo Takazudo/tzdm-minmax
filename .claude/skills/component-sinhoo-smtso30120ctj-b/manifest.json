@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "skill": "component-sinhoo-smtso30120ctj-b",
+  "records": [
+    {
+      "record_id": "rec-smtso30120ctj-b",
+      "line_id": "line-smtso30120ctj-b",
+      "kind": "standalone",
+      "parent_record_id": null,
+      "mpn": "SMTSO30120CTJ-B",
+      "manufacturer": "Sinhoo",
+      "lcsc": "C5138292",
+      "package": "M3 round threaded spacer, 12 mm, soldered to the board, blind",
+      "source_ids": [
+        "src-smtso30120ctj-b-drawing",
+        "src-smtso30120ctj-b-family",
+        "src-smtso30120ctj-b-jlcpcb",
+        "src-smtso30120ctj-b-project"
+      ],
+      "fact_ids": [
+        "fact-smtso30120ctj-b-manufacturer",
+        "fact-smtso30120ctj-b-exact-identity",
+        "fact-smtso30120ctj-b-body",
+        "fact-smtso30120ctj-b-land",
+        "fact-smtso30120ctj-b-torque",
+        "fact-smtso30120ctj-b-lcsc-identity",
+        "fact-smtso30120ctj-b-application",
+        "fact-smtso30120ctj-b-procurement",
+        "fact-smtso30120ctj-b-mechanical-fit"
+      ],
+      "interaction_ids": [
+        "int-smtso30120ctj-b-joint"
+      ],
+      "open_domains": [
+        "exact orderable identity",
+        "package and land",
+        "mechanical limits",
+        "project operating point",
+        "procurement",
+        "mechanical fit"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "source_id": "src-pm254v-11-03-h85-drawing",
+      "record_id": "rec-pm254v-11-03-h85",
+      "document_title": "XFCN drawing PM254V-11-XX-H85, 2.54 mm female header, single row",
+      "document_number": "PM254V-11-XX-H85",
+      "revision": "A1 (2024.05.24)",
+      "document_date": "2024-05-24",
+      "authoritative_url": "https://datasheet.lcsc.com/datasheet/pdf/af0d96c840da8f18a05276b787d46de6.pdf?productCode=C541850",
+      "alternate_authoritative_url": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_XFCN-PM254V-11-03-H85_C541850.pdf",
+      "retrieval_date": "2026-12-24",
+      "authority_class": "MANUFACTURER_MIRROR",
+      "sha256": "3b351a2a70788c1de2a45cf47a399dc79d186bc231e7d38c097aee7055221c51",
+      "availability": "AVAILABLE",
+      "physical_pdf_page_index": 0,
+      "printed_page_label": "SHEET 1/1",
+      "locator": "Title block; SPECIFICATIONS list rows 1-5; dimension table row 03; front and end view figures; PCB LAYOUT",
+      "evidence_extract": "Single row socket series. 3 A; -40 to +105 C; 1000 MOhm min; 600 V AC per minute; 20 mOhm max. Row 03: A 5.08 +/-0.20, B 8.12 +/-0.40. Body 2.50 wide, 8.50 high; tails 3.20 +/-0.20; hole 1.02. \"Mate with XFCN PZ254 Single row series\". Served by the distributor, not read on an XFCN host."
+    },
+    {
+      "source_id": "src-pm254v-11-03-h85-jlcpcb",
+      "record_id": "rec-pm254v-11-03-h85",
+      "document_title": "JLCPCB part detail C541850",
+      "document_number": "C541850",
+      "revision": "live listing read 2026-12-24",
+      "document_date": "2026-12-24",
+      "authoritative_url": "https://jlcpcb.com/partdetail/C541850",
+      "alternate_authoritative_url": "https://www.lcsc.com/product-detail/C541850.html",
+      "retrieval_date": "2026-12-24",
+      "authority_class": "DISTRIBUTOR_IDENTITY",
+      "sha256": "b14499f58a87d4e1c1d5c06d52ae59a5de74f5b4a4d7568598a6d30f441c820d",
+      "availability": "AVAILABLE",
+      "physical_pdf_page_index": 0,
+      "printed_page_label": "web listing",
+      "locator": "Section: public parts search row of C541850, fields componentModelEn, componentBrandEn, componentSpecificationEn, componentLibraryType, stockCount",
+      "evidence_extract": "{\"componentBrandEn\": \"XFCN\", \"componentCode\": \"C541850\", \"componentLibraryType\": \"expand\", \"componentModelEn\": \"PM254V-11-03-H85\", \"componentSpecificationEn\": \"Plugin,P=2.54mm\", \"stockCount\": 46416}",
+      "refresh_policy": "VOLATILE-HTML",
+      "identity_extract_sha256": "dd4a037dd2b038d89773ab06f900bc27b8a160776a02be2ce489f5b6a26cffc0",
+      "refresh_note": "The listing is not deterministic across time: stock changes. The SHA-256 covers the extract above, not a page."
+    },
+    {
+      "source_id": "src-pm254v-11-03-h85-project",
+      "record_id": "rec-pm254v-11-03-h85",
+      "document_title": "MIN/MAX circuit specification (single maintained circuit source)",
+      "document_number": "hardware/shared/gen/spec.py",
+      "revision": "94f6ae5aba08ab3671761909ae0a7018bf6580de",
+      "document_date": "2026-12-25",
+      "authoritative_url": "https://github.com/Takazudo/tzdm-minmax/blob/94f6ae5aba08ab3671761909ae0a7018bf6580de/hardware/shared/gen/spec.py",
+      "alternate_authoritative_url": "",
+      "retrieval_date": "2026-12-25",
+      "authority_class": "PROJECT_GENERATOR",
+      "sha256": "30ebfc05c90c98bcb137ab5e560069ecb65fb91d99a0502955b788e66acc199e",
+      "availability": "AVAILABLE",
+      "physical_pdf_page_index": 0,
+      "printed_page_label": "not paginated",
+      "locator": "Section LINES, SHEETS and VARIANTS; cross-checked against kicad-cli 10.0.9 netlist exports of both boards by hardware/shared/gen/verify.py",
+      "evidence_extract": "The specification places PM254V-11-03-H85 at core board: P1, P2, P3, P4. The native netlists list the same references, footprints and pin nets."
+    }
+  ]
+}

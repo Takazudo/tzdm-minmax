@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "contract": "For each line, the validator constructs literal positive queries for exact MPN, exact LCSC, manufacturer plus MPN, and function plus MPN; every query must resolve directly and uniquely. The negative query must resolve no line.",
+  "cases": [
+    {
+      "line_id": "line-hycw-pj301cm-146b",
+      "negative": "unrelated supplier 999999 item 10"
+    },
+    {
+      "line_id": "line-opa4991ipwr",
+      "negative": "unrelated supplier 999999 item 10"
+    },
+    {
+      "line_id": "line-bav199-7-f",
+      "negative": "unrelated supplier 999999 item 10"
+    },
+    {
+      "line_id": "line-bav99-215",
+      "negative": "unrelated supplier 999999 item 10"
+    },
+    {
+      "line_id": "line-ss14-e3-61t",
+      "negative": "unrelated supplier 999999 item 10"
+    },
+    {
+      "line_id": "line-littelfuse-1206l016wr",
+      "negative": "unrelated supplier 999999 item 10"
+    },
+    {
+      "line_id": "line-idc2-54-01-05pzs",
+      "negative": "unrelated supplier 999999 item 10"
+    },
+    {
+      "line_id": "line-hx-pz2-54-1x3p-tp-yq",
+      "negative": "unrelated supplier 999999 item 10"
+    },
+    {
+      "line_id": "line-pm254v-11-03-h85",
+      "negative": "unrelated supplier 999999 item 10"
+    },
+    {
+      "line_id": "line-smtso30120ctj-b",
+      "negative": "unrelated supplier 999999 item 10"
+    },
+    {
+      "line_id": "line-rc0603fr-072m49l",
+      "negative": "unrelated supplier 999999 item 10"
+    },
+    {
+      "line_id": "line-rc0603fr-0722kl",
+      "negative": "unrelated supplier 999999 item 10"
+    },
+    {
+      "line_id": "line-rc0603fr-074k7l",
+      "negative": "unrelated supplier 999999 item 10"
+    },
+    {
+      "line_id": "line-rc1206fr-071kl",
+      "negative": "unrelated supplier 999999 item 10"
+    },
+    {
+      "line_id": "line-cc0603jrnpo9bn470",
+      "negative": "unrelated supplier 999999 item 10"
+    },
+    {
+      "line_id": "line-cc0603jrnpo9bn561",
+      "negative": "unrelated supplier 999999 item 10"
+    },
+    {
+      "line_id": "line-cc0603krx7r9bb104",
+      "negative": "unrelated supplier 999999 item 10"
+    },
+    {
+      "line_id": "line-cl31a106kbhnnne",
+      "negative": "unrelated supplier 999999 item 10"
+    }
+  ]
+}

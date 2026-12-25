@@ -1,0 +1,105 @@
+{
+  "receipt_version": 1,
+  "identity": {
+    "asset_id": "geom-pm254v-11-03-h85",
+    "record_id": "rec-pm254v-11-03-h85",
+    "manufacturer": "XFCN",
+    "mpn": "PM254V-11-03-H85",
+    "package": "PinSocket_1x03_P2.54mm_H8.5mm",
+    "variant_notes": "Parametric geometry for fit checks and views; not vendor CAD"
+  },
+  "acquisition": {
+    "provider": "project-generated (hardware/shared/gen/model_geometry.py)",
+    "library_release_tag": null,
+    "source_url": null,
+    "acquired_on": null,
+    "original_filenames": [],
+    "sha256": {}
+  },
+  "representation": {
+    "files": [],
+    "formats": [
+      "features written into the assembly GLB"
+    ],
+    "units": "mm (footprint frame: x right, y down; h above the mounting face)",
+    "original_paths": []
+  },
+  "fidelity": {
+    "class": "derived",
+    "reason": "Primitives from the dimensions under derivation.parameters. Features marked envelope are labelled bounding volumes. Not printed on a drawing: none.",
+    "evidence": [
+      "XFCN drawing PM254V-11-XX-H85 rev A1 (LCSC mirror)"
+    ]
+  },
+  "derivation": {
+    "derived": true,
+    "input_sha256": {
+      "src-pm254v-11-03-h85-drawing": "3b351a2a70788c1de2a45cf47a399dc79d186bc231e7d38c097aee7055221c51",
+      "hardware/shared/lib/tzdm-minmax.pretty/PinSocket_1x03_P2.54mm_H8.5mm.kicad_mod": "1d9f2de2527f1e5f64a9b655a1b497954ccb3659600f3108807f6f01e7f5f167"
+    },
+    "tool": "hardware/shared/gen/model_geometry.py",
+    "tool_version": "committed with this receipt",
+    "parameters": {
+      "length": {
+        "value": 8.12,
+        "status": "dimensioned",
+        "locator": "table, 8.12 +/-0.40 at 3 pins"
+      },
+      "width": {
+        "value": 2.5,
+        "status": "dimensioned",
+        "locator": "top view, 2.50"
+      },
+      "body_depth": {
+        "value": 8.5,
+        "status": "dimensioned",
+        "locator": "side view, 8.50 +/-0.15"
+      },
+      "terminal_len": {
+        "value": 3.2,
+        "status": "dimensioned",
+        "locator": "side view, 3.20 +/-0.20"
+      }
+    },
+    "output_sha256": {
+      "features (canonical JSON)": "746f508d7eb379def33a6449fdc0432eed7eae2c391767463dc041e80d3b8298"
+    }
+  },
+  "cad_use": {
+    "symbol": null,
+    "footprint": "tzdm-minmax:PinSocket_1x03_P2.54mm_H8.5mm",
+    "model_path": null,
+    "transform": {
+      "offset": [
+        "0",
+        "0",
+        "0"
+      ],
+      "rotation": [
+        "0",
+        "0",
+        "0"
+      ],
+      "scale": [
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    "seating_plane": "h = 0 is the face of the board that the body sits on"
+  },
+  "checks": {
+    "performed": [
+      "drawing dimensions against the parameters",
+      "pad positions against the footprint"
+    ],
+    "remaining_physical_checks": [
+      "mated height with the plug"
+    ]
+  },
+  "publication": {
+    "preview_selected": false,
+    "download_published": false,
+    "permitted_scope": "project-authored geometry; no vendor file copied"
+  }
+}
