@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "central": "https://github.com/Takazudo/tzdm-central",
-  "commit": "b414e175eefe99bdfceb020be9b98e356bacd1f8",
+  "commit": "32ae2ec3c231de7e288d8bd5b148e6005ba70230",
   "parts": [
     {
       "manufacturer": "Diodes Incorporated",
@@ -264,6 +264,38 @@
       ]
     },
     {
+      "manufacturer": "Sinhoo",
+      "mpn": "SMTSO30120CTJ-B",
+      "record": "rec-smtso30120ctj-b",
+      "facts": {
+        "body": {
+          "digest": "9c8cfda22bd4cd33",
+          "conditions": "The boss is shorter than the 1.6 mm board, so it does not reach the jack in front."
+        },
+        "exact-identity": {
+          "digest": "1f2e6b049a0d6088",
+          "conditions": "The drawing names the exact part."
+        },
+        "land": {
+          "digest": "35d7ea3f0f50e1a8",
+          "conditions": "DEVIATION: the project land is 6.0, because 6.2 would come nearer than 0.2 to the pads of the jack in front. Hold: ask or try whether the joint is strong enough."
+        },
+        "lcsc-identity": {
+          "digest": "93ac77808240df8d",
+          "conditions": ""
+        },
+        "manufacturer": {
+          "digest": "e8a240e94968aafe",
+          "conditions": "Title block of the distributor copy; not read on a Sinhoo host."
+        },
+        "torque": {
+          "digest": "cd7e134d2bd79211",
+          "conditions": "Family value for M3. Two screws only hold the core board; tighten them by hand."
+        }
+      },
+      "not_copied": []
+    },
+    {
       "manufacturer": "Vishay",
       "mpn": "SS14-E3/61T",
       "record": "rec-ss14-e3-61t",
@@ -295,6 +327,38 @@
         "polarity-land": {
           "digest": "cf83a29d04b27a5d",
           "conditions": "Project land satisfies the Vishay minima."
+        }
+      },
+      "not_copied": []
+    },
+    {
+      "manufacturer": "XFCN",
+      "mpn": "PM254V-11-03-H85",
+      "record": "rec-pm254v-11-03-h85",
+      "facts": {
+        "body": {
+          "digest": "2f65a18c5c74ec43",
+          "conditions": "Dimension table row 03. The +/-0.15 on the height is the general tolerance for two decimals."
+        },
+        "exact-identity": {
+          "digest": "2b6adfcf859cf402",
+          "conditions": "Decoded from the ordering code on the series drawing."
+        },
+        "land": {
+          "digest": "c48dd913672a11b1",
+          "conditions": "PCB layout figure; no tolerance is printed beside it."
+        },
+        "lcsc-identity": {
+          "digest": "8dedb75fbf5200c0",
+          "conditions": ""
+        },
+        "manufacturer": {
+          "digest": "8269dc4ae9bb61d3",
+          "conditions": "Title block of the distributor copy; not read on an XFCN host."
+        },
+        "ratings": {
+          "digest": "bf93b38e99d17269",
+          "conditions": "Series specification list; no derating curve."
         }
       },
       "not_copied": []
@@ -461,6 +525,54 @@
     },
     {
       "manufacturer": "YAGEO",
+      "mpn": "RC0603FR-0722KL",
+      "record": "rec-rc0603fr-0722kl",
+      "facts": {
+        "code": {
+          "digest": "f20c4c4e8051d41a",
+          "conditions": "decoded through the manufacturer global part number scheme"
+        },
+        "dimensions": {
+          "digest": "e6b1346734d61d3d",
+          "conditions": "RC0603 body outline"
+        },
+        "lcsc-identity": {
+          "digest": "62a0cee0e041899a",
+          "conditions": ""
+        },
+        "manufacturer": {
+          "digest": "3f6676c92a2be94e",
+          "conditions": "exact orderable RC0603FR-0722KL"
+        },
+        "power": {
+          "digest": "d9388b06d75fcc76",
+          "conditions": "RC0603 standard power (reel code 07); derating per the manufacturer power derating curve"
+        },
+        "rcwv-squared": {
+          "digest": "a5d9dabad297ebce",
+          "conditions": "rated continuous working voltage squared, P times R; the applicable limit is the lower of sqrt(P*R) and the maximum working voltage"
+        },
+        "resistance": {
+          "digest": "c24e0db8a4e6f01e",
+          "conditions": "nominal resistance from value code 22K"
+        },
+        "tcr": {
+          "digest": "8ec85b32644efa64",
+          "conditions": "1% grade, 10 Ohm < R <= 10 MOhm; measured per MIL-STD-202 Method 304 between +25 and -55/+125 C"
+        },
+        "tolerance": {
+          "digest": "2b8cbdef3b73aed8",
+          "conditions": "plus/minus resistance tolerance, code F"
+        },
+        "working-voltage": {
+          "digest": "f872657d954d1e8f",
+          "conditions": "RC0603 maximum working voltage; maximum overload voltage 150 V"
+        }
+      },
+      "not_copied": []
+    },
+    {
+      "manufacturer": "YAGEO",
       "mpn": "RC0603FR-072M49L",
       "record": "rec-rc0603fr-072m49l",
       "facts": {
@@ -599,6 +711,42 @@
         "working-voltage": {
           "digest": "1f6487f9f777cd74",
           "conditions": "RC1206 maximum working voltage; maximum overload voltage 400 V"
+        }
+      },
+      "not_copied": []
+    },
+    {
+      "manufacturer": "hanxia",
+      "mpn": "HX PZ2.54-1x3P TP-YQ",
+      "record": "rec-hx-pz2-54-1x3p-tp-yq",
+      "facts": {
+        "body": {
+          "digest": "146ff42ddac3e4de",
+          "conditions": "The insulator does not lie on the board: its feet hold it about 0.7 above. Take 3.20, not 2.50, for the height of a stack."
+        },
+        "exact-identity": {
+          "digest": "048ab051da7d9079",
+          "conditions": "The drawing names the exact part and frames type A and the row for 3 positions."
+        },
+        "land": {
+          "digest": "66a4a8f4917b71d7",
+          "conditions": "Recommended layout of type A, top view, tolerance +/-0.05. The header has no pin mark; a part turned by 180 degrees fits the same land."
+        },
+        "lcsc-identity": {
+          "digest": "b78c6f3a1bf93df1",
+          "conditions": ""
+        },
+        "manufacturer": {
+          "digest": "200cb803502ec81b",
+          "conditions": "Logo in the title block of the distributor copy; not read on a hanxia host."
+        },
+        "ratings": {
+          "digest": "a6eea823cd4bdb97",
+          "conditions": "Specification list; no derating curve."
+        },
+        "stack-height": {
+          "digest": "11009325291c73f1",
+          "conditions": "Sum of two drawings of different makers. Tolerances +/-0.13, +/-0.20 and +/-0.15 leave 0.02 as root sum of squares and take 0.18 too much at the worst case."
         }
       },
       "not_copied": []
