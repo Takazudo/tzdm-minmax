@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "tzdm-minmax") (type "KiCad") (uri "${KIPRJMOD}/../../shared/lib/tzdm-minmax.pretty") (options "") (descr "Shared library"))
+)

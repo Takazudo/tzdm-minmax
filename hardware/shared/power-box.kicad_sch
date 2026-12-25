@@ -1,0 +1,1084 @@
+(kicad_sch
+  (version 20260306)
+  (generator "tzdm_schgen")
+  (generator_version "10.0")
+  (uuid "4268bf1b-daa1-53df-a9d1-4ad57e525af0")
+  (paper "A3")
+  (title_block (title "Power entry") (comment 1 "Draft for review. Physical hold, see the verification page."))
+  (lib_symbols
+    (symbol "tzdm-minmax:C"
+          (pin_numbers
+            (hide yes)
+          )
+          (pin_names
+            (offset 0.254)
+          )
+          (exclude_from_sim no)
+          (in_bom yes)
+          (on_board yes)
+          (in_pos_files yes)
+          (duplicate_pin_numbers_are_jumpers no)
+          (property "Reference" "C"
+            (at 0.635 2.54 0)
+            (show_name no)
+            (do_not_autoplace no)
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+              (justify left)
+            )
+          )
+          (property "Value" "C"
+            (at 0.635 -2.54 0)
+            (show_name no)
+            (do_not_autoplace no)
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+              (justify left)
+            )
+          )
+          (property "Footprint" ""
+            (at 0.9652 -3.81 0)
+            (show_name no)
+            (do_not_autoplace no)
+            (hide yes)
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (property "Datasheet" ""
+            (at 0 0 0)
+            (show_name no)
+            (do_not_autoplace no)
+            (hide yes)
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (property "Description" "Unpolarized capacitor"
+            (at 0 0 0)
+            (show_name no)
+            (do_not_autoplace no)
+            (hide yes)
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (property "ki_keywords" "cap capacitor"
+            (at 0 0 0)
+            (show_name no)
+            (do_not_autoplace no)
+            (hide yes)
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (property "ki_fp_filters" "C_*"
+            (at 0 0 0)
+            (show_name no)
+            (do_not_autoplace no)
+            (hide yes)
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (symbol "C_0_1"
+            (polyline
+              (pts
+                (xy -2.032 0.762) (xy 2.032 0.762)
+              )
+              (stroke
+                (width 0.508)
+                (type default)
+              )
+              (fill
+                (type none)
+              )
+            )
+            (polyline
+              (pts
+                (xy -2.032 -0.762) (xy 2.032 -0.762)
+              )
+              (stroke
+                (width 0.508)
+                (type default)
+              )
+              (fill
+                (type none)
+              )
+            )
+          )
+          (symbol "C_1_1"
+            (pin passive line
+              (at 0 3.81 270)
+              (length 2.794)
+              (name ""
+                (effects
+                  (font
+                    (size 1.27 1.27)
+                  )
+                )
+              )
+              (number "1"
+                (effects
+                  (font
+                    (size 1.27 1.27)
+                  )
+                )
+              )
+            )
+            (pin passive line
+              (at 0 -3.81 90)
+              (length 2.794)
+              (name ""
+                (effects
+                  (font
+                    (size 1.27 1.27)
+                  )
+                )
+              )
+              (number "2"
+                (effects
+                  (font
+                    (size 1.27 1.27)
+                  )
+                )
+              )
+            )
+          )
+          (embedded_fonts no)
+        )
+    (symbol "tzdm-minmax:Conn_02x05_Odd_Even"
+          (pin_names
+            (offset 1.016)
+            (hide yes)
+          )
+          (exclude_from_sim no)
+          (in_bom yes)
+          (on_board yes)
+          (in_pos_files yes)
+          (duplicate_pin_numbers_are_jumpers no)
+          (property "Reference" "J"
+            (at 1.27 7.62 0)
+            (show_name no)
+            (do_not_autoplace no)
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (property "Value" "Conn_02x05_Odd_Even"
+            (at 1.27 -7.62 0)
+            (show_name no)
+            (do_not_autoplace no)
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (property "Footprint" ""
+            (at 0 0 0)
+            (show_name no)
+            (do_not_autoplace no)
+            (hide yes)
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (property "Datasheet" ""
+            (at 0 0 0)
+            (show_name no)
+            (do_not_autoplace no)
+            (hide yes)
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (property "Description" "Generic connector, double row, 02x05, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
+            (at 0 0 0)
+            (show_name no)
+            (do_not_autoplace no)
+            (hide yes)
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (property "ki_keywords" "connector"
+            (at 0 0 0)
+            (show_name no)
+            (do_not_autoplace no)
+            (hide yes)
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (property "ki_fp_filters" "Connector*:*_2x??_*"
+            (at 0 0 0)
+            (show_name no)
+            (do_not_autoplace no)
+            (hide yes)
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (symbol "Conn_02x05_Odd_Even_1_1"
+            (rectangle
+              (start -1.27 6.35)
+              (end 3.81 -6.35)
+              (stroke
+                (width 0.254)
+                (type default)
+              )
+              (fill
+                (type background)
+              )
+            )
+            (rectangle
+              (start -1.27 5.207)
+              (end 0 4.953)
+              (stroke
+                (width 0.1524)
+                (type default)
+              )
+              (fill
+                (type none)
+              )
+            )
+            (rectangle
+              (start -1.27 2.667)
+              (end 0 2.413)
+              (stroke
+                (width 0.1524)
+                (type default)
+              )
+              (fill
+                (type none)
+              )
+            )
+            (rectangle
+              (start -1.27 0.127)
+              (end 0 -0.127)
+              (stroke
+                (width 0.1524)
+                (type default)
+              )
+              (fill
+                (type none)
+              )
+            )
+            (rectangle
+              (start -1.27 -2.413)
+              (end 0 -2.667)
+              (stroke
+                (width 0.1524)
+                (type default)
+              )
+              (fill
+                (type none)
+              )
+            )
+            (rectangle
+              (start -1.27 -4.953)
+              (end 0 -5.207)
+              (stroke
+                (width 0.1524)
+                (type default)
+              )
+              (fill
+                (type none)
+              )
+            )
+            (rectangle
+              (start 3.81 5.207)
+              (end 2.54 4.953)
+              (stroke
+                (width 0.1524)
+                (type default)
+              )
+              (fill
+                (type none)
+              )
+            )
+            (rectangle
+              (start 3.81 2.667)
+              (end 2.54 2.413)
+              (stroke
+                (width 0.1524)
+                (type default)
+              )
+              (fill
+                (type none)
+              )
+            )
+            (rectangle
+              (start 3.81 0.127)
+              (end 2.54 -0.127)
+              (stroke
+                (width 0.1524)
+                (type default)
+              )
+              (fill
+                (type none)
+              )
+            )
+            (rectangle
+              (start 3.81 -2.413)
+              (end 2.54 -2.667)
+              (stroke
+                (width 0.1524)
+                (type default)
+              )
+              (fill
+                (type none)
+              )
+            )
+            (rectangle
+              (start 3.81 -4.953)
+              (end 2.54 -5.207)
+              (stroke
+                (width 0.1524)
+                (type default)
+              )
+              (fill
+                (type none)
+              )
+            )
+            (pin passive line
+              (at -5.08 5.08 0)
+              (length 3.81)
+              (name "Pin_1"
+                (effects
+                  (font
+                    (size 1.27 1.27)
+                  )
+                )
+              )
+              (number "1"
+                (effects
+                  (font
+                    (size 1.27 1.27)
+                  )
+                )
+              )
+            )
+            (pin passive line
+              (at 7.62 5.08 180)
+              (length 3.81)
+              (name "Pin_2"
+                (effects
+                  (font
+                    (size 1.27 1.27)
+                  )
+                )
+              )
+              (number "2"
+                (effects
+                  (font
+                    (size 1.27 1.27)
+                  )
+                )
+              )
+            )
+            (pin passive line
+              (at -5.08 2.54 0)
+              (length 3.81)
+              (name "Pin_3"
+                (effects
+                  (font
+                    (size 1.27 1.27)
+                  )
+                )
+              )
+              (number "3"
+                (effects
+                  (font
+                    (size 1.27 1.27)
+                  )
+                )
+              )
+            )
+            (pin passive line
+              (at 7.62 2.54 180)
+              (length 3.81)
+              (name "Pin_4"
+                (effects
+                  (font
+                    (size 1.27 1.27)
+                  )
+                )
+              )
+              (number "4"
+                (effects
+                  (font
+                    (size 1.27 1.27)
+                  )
+                )
+              )
+            )
+            (pin passive line
+              (at -5.08 0 0)
+              (length 3.81)
+              (name "Pin_5"
+                (effects
+                  (font
+                    (size 1.27 1.27)
+                  )
+                )
+              )
+              (number "5"
+                (effects
+                  (font
+                    (size 1.27 1.27)
+                  )
+                )
+              )
+            )
+            (pin passive line
+              (at 7.62 0 180)
+              (length 3.81)
+              (name "Pin_6"
+                (effects
+                  (font
+                    (size 1.27 1.27)
+                  )
+                )
+              )
+              (number "6"
+                (effects
+                  (font
+                    (size 1.27 1.27)
+                  )
+                )
+              )
+            )
+            (pin passive line
+              (at -5.08 -2.54 0)
+              (length 3.81)
+              (name "Pin_7"
+                (effects
+                  (font
+                    (size 1.27 1.27)
+                  )
+                )
+              )
+              (number "7"
+                (effects
+                  (font
+                    (size 1.27 1.27)
+                  )
+                )
+              )
+            )
+            (pin passive line
+              (at 7.62 -2.54 180)
+              (length 3.81)
+              (name "Pin_8"
+                (effects
+                  (font
+                    (size 1.27 1.27)
+                  )
+                )
+              )
+              (number "8"
+                (effects
+                  (font
+                    (size 1.27 1.27)
+                  )
+                )
+              )
+            )
+            (pin passive line
+              (at -5.08 -5.08 0)
+              (length 3.81)
+              (name "Pin_9"
+                (effects
+                  (font
+                    (size 1.27 1.27)
+                  )
+                )
+              )
+              (number "9"
+                (effects
+                  (font
+                    (size 1.27 1.27)
+                  )
+                )
+              )
+            )
+            (pin passive line
+              (at 7.62 -5.08 180)
+              (length 3.81)
+              (name "Pin_10"
+                (effects
+                  (font
+                    (size 1.27 1.27)
+                  )
+                )
+              )
+              (number "10"
+                (effects
+                  (font
+                    (size 1.27 1.27)
+                  )
+                )
+              )
+            )
+          )
+          (embedded_fonts no)
+        )
+    (symbol "tzdm-minmax:D_Schottky"
+          (pin_numbers
+            (hide yes)
+          )
+          (pin_names
+            (offset 1.016)
+            (hide yes)
+          )
+          (exclude_from_sim no)
+          (in_bom yes)
+          (on_board yes)
+          (in_pos_files yes)
+          (duplicate_pin_numbers_are_jumpers no)
+          (property "Reference" "D"
+            (at 0 2.54 0)
+            (show_name no)
+            (do_not_autoplace no)
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (property "Value" "D_Schottky"
+            (at 0 -2.54 0)
+            (show_name no)
+            (do_not_autoplace no)
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (property "Footprint" ""
+            (at 0 0 0)
+            (show_name no)
+            (do_not_autoplace no)
+            (hide yes)
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (property "Datasheet" ""
+            (at 0 0 0)
+            (show_name no)
+            (do_not_autoplace no)
+            (hide yes)
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (property "Description" "Schottky diode"
+            (at 0 0 0)
+            (show_name no)
+            (do_not_autoplace no)
+            (hide yes)
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (property "ki_keywords" "diode Schottky"
+            (at 0 0 0)
+            (show_name no)
+            (do_not_autoplace no)
+            (hide yes)
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+            (at 0 0 0)
+            (show_name no)
+            (do_not_autoplace no)
+            (hide yes)
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (symbol "D_Schottky_0_1"
+            (polyline
+              (pts
+                (xy -1.905 0.635) (xy -1.905 1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -0.635 -1.27) (xy -0.635 -0.635)
+              )
+              (stroke
+                (width 0.254)
+                (type default)
+              )
+              (fill
+                (type none)
+              )
+            )
+            (polyline
+              (pts
+                (xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+              )
+              (stroke
+                (width 0.254)
+                (type default)
+              )
+              (fill
+                (type none)
+              )
+            )
+            (polyline
+              (pts
+                (xy 1.27 0) (xy -1.27 0)
+              )
+              (stroke
+                (width 0)
+                (type default)
+              )
+              (fill
+                (type none)
+              )
+            )
+          )
+          (symbol "D_Schottky_1_1"
+            (pin passive line
+              (at -3.81 0 0)
+              (length 2.54)
+              (name "K"
+                (effects
+                  (font
+                    (size 1.27 1.27)
+                  )
+                )
+              )
+              (number "1"
+                (effects
+                  (font
+                    (size 1.27 1.27)
+                  )
+                )
+              )
+            )
+            (pin passive line
+              (at 3.81 0 180)
+              (length 2.54)
+              (name "A"
+                (effects
+                  (font
+                    (size 1.27 1.27)
+                  )
+                )
+              )
+              (number "2"
+                (effects
+                  (font
+                    (size 1.27 1.27)
+                  )
+                )
+              )
+            )
+          )
+          (embedded_fonts no)
+        )
+    (symbol "tzdm-minmax:PWR_FLAG"
+          (power global)
+          (pin_numbers
+            (hide yes)
+          )
+          (pin_names
+            (offset 0)
+            (hide yes)
+          )
+          (exclude_from_sim no)
+          (in_bom yes)
+          (on_board yes)
+          (in_pos_files yes)
+          (duplicate_pin_numbers_are_jumpers no)
+          (property "Reference" "#FLG"
+            (at 0 1.905 0)
+            (show_name no)
+            (do_not_autoplace no)
+            (hide yes)
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (property "Value" "PWR_FLAG"
+            (at 0 3.81 0)
+            (show_name no)
+            (do_not_autoplace no)
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (property "Footprint" ""
+            (at 0 0 0)
+            (show_name no)
+            (do_not_autoplace no)
+            (hide yes)
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (property "Datasheet" ""
+            (at 0 0 0)
+            (show_name no)
+            (do_not_autoplace no)
+            (hide yes)
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (property "Description" "Special symbol for telling ERC where power comes from"
+            (at 0 0 0)
+            (show_name no)
+            (do_not_autoplace no)
+            (hide yes)
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (property "ki_keywords" "flag power"
+            (at 0 0 0)
+            (show_name no)
+            (do_not_autoplace no)
+            (hide yes)
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (symbol "PWR_FLAG_0_0"
+            (pin power_out line
+              (at 0 0 90)
+              (length 0)
+              (name ""
+                (effects
+                  (font
+                    (size 1.27 1.27)
+                  )
+                )
+              )
+              (number "1"
+                (effects
+                  (font
+                    (size 1.27 1.27)
+                  )
+                )
+              )
+            )
+          )
+          (symbol "PWR_FLAG_0_1"
+            (polyline
+              (pts
+                (xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+              )
+              (stroke
+                (width 0)
+                (type default)
+              )
+              (fill
+                (type none)
+              )
+            )
+          )
+          (embedded_fonts no)
+        )
+    (symbol "tzdm-minmax:Polyfuse"
+        (pin_numbers (hide yes))
+        (pin_names (offset 0) (hide yes))
+        (exclude_from_sim no) (in_bom yes) (on_board yes)
+        (property "Reference" "F" (at 2.54 1.27 0) (effects (font (size 1.27 1.27)) (justify left)))
+        (property "Value" "Polyfuse" (at 2.54 -1.27 0) (effects (font (size 1.27 1.27)) (justify left)))
+        (property "Footprint" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+        (property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+        (property "Description" "Resettable fuse, polymeric positive temperature coefficient" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+        (symbol "Polyfuse_0_1"
+          (rectangle (start -0.762 2.54) (end 0.762 -2.54) (stroke (width 0.254) (type default)) (fill (type none)))
+          (polyline (pts (xy 0 2.54) (xy 0 -2.54)) (stroke (width 0) (type default)) (fill (type none)))
+          (polyline (pts (xy -1.524 2.54) (xy -1.524 1.524) (xy 1.524 -1.524) (xy 1.524 -2.54)) (stroke (width 0) (type default)) (fill (type none)))
+        )
+        (symbol "Polyfuse_1_1"
+          (pin passive line (at 0 3.81 270) (length 1.27) (name "" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+          (pin passive line (at 0 -3.81 90) (length 1.27) (name "" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+        )
+      )
+  )
+  (symbol (lib_id "tzdm-minmax:Conn_02x05_Odd_Even") (at 38.1 83.82 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "11e50a0c-5b25-5860-a502-2ca2883e5f17")
+    (property "Reference" "P5" (at 40.64 74.93 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "IDC2.54-01-05PZS" (at 40.64 92.71 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "tzdm-minmax:IDC-Header_2x05_XUNPU_Vertical" (at 38.1 83.82 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Datasheet" "" (at 38.1 83.82 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "MPN" "IDC2.54-01-05PZS" (at 38.1 83.82 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Manufacturer" "XUNPU" (at 38.1 83.82 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "LCSC" "C7501626" (at 38.1 83.82 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Role" "Eurorack 10-pin: 1-2 -12 V (red stripe), 3-8 GND, 9-10 +12 V" (at 38.1 83.82 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (pin "1" (uuid "3c604d1c-cbb1-50f5-b95c-115e42b400d8"))
+    (pin "2" (uuid "f6479610-d82b-55c1-a965-c92a947336e7"))
+    (pin "3" (uuid "2c0e542f-06cc-563f-a68b-6f363fe08827"))
+    (pin "4" (uuid "27a3a47c-1ebb-581a-be35-7f4086bfa87c"))
+    (pin "5" (uuid "a55111de-13e2-51eb-85f0-e1a4d9bc5cc5"))
+    (pin "6" (uuid "b24a84bc-67ee-57d7-abd8-2066968766a3"))
+    (pin "7" (uuid "08e0b011-76a8-57ad-bd15-9968daa10ae5"))
+    (pin "8" (uuid "36d7dfc7-8d99-538d-bffa-0d5335563de4"))
+    (pin "9" (uuid "1f97243a-df71-5079-a0dc-781c304bce66"))
+    (pin "10" (uuid "b2d8d94b-99c3-56bf-a285-10a8503b0ade"))
+    (instances
+      (project "tzdm-minmax-3u"
+      )
+      (project "tzdm-minmax-3u-core"
+        (path "/86ee950d-335b-5aaf-b7b7-51b318db8f30/6305d83f-42b4-59e2-9a12-c6a535aebc3d" (reference "P5") (unit 1))
+      )
+    )
+  )
+  (label "NEG_RAW" (at 33.02 78.74 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "093e9bd0-e763-5772-886c-2954661323c9"))
+  (label "NEG_RAW" (at 45.72 78.74 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "4d59c538-fb96-56ee-bebe-67e64f9d0b25"))
+  (global_label "GND" (shape passive) (at 33.02 81.28 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "d103131c-2f47-5684-be9a-5c616fcc310d"))
+  (global_label "GND" (shape passive) (at 45.72 81.28 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "ff014122-e3b1-51e0-b25b-e3ea4b5e27a9"))
+  (global_label "GND" (shape passive) (at 33.02 83.82 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "bc4153e7-abab-50c7-9ffe-a71cb5b978f6"))
+  (global_label "GND" (shape passive) (at 45.72 83.82 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "823bea0a-e8b7-58b8-aa9e-dfd07701f751"))
+  (global_label "GND" (shape passive) (at 33.02 86.36 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "68a0f812-a001-50d6-81db-30165c5e1907"))
+  (global_label "GND" (shape passive) (at 45.72 86.36 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "c94086b9-aa63-57b8-b466-b2aad548daea"))
+  (label "POS_RAW" (at 33.02 88.9 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "d643aff3-fde6-531e-b18d-0240ede715ae"))
+  (label "POS_RAW" (at 45.72 88.9 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "0b8c1261-3162-5d63-ac20-0c1fabdf5704"))
+  (symbol (lib_id "tzdm-minmax:D_Schottky") (at 114.3 38.1 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "043db809-c1a2-5d47-ae2e-5bc69122a8d6")
+    (property "Reference" "D1" (at 116.84 29.21 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "SS14" (at 116.84 46.99 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "tzdm-minmax:D_SMA" (at 114.3 38.1 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Datasheet" "" (at 114.3 38.1 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "MPN" "SS14-E3/61T" (at 114.3 38.1 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Manufacturer" "Vishay" (at 114.3 38.1 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "LCSC" "C47460" (at 114.3 38.1 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Role" "+12 V reverse polarity" (at 114.3 38.1 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (pin "1" (uuid "7acefef3-0675-5121-bba2-df8115e0727a"))
+    (pin "2" (uuid "4af234fe-e79b-50aa-9225-acfa01629e8f"))
+    (instances
+      (project "tzdm-minmax-3u"
+      )
+      (project "tzdm-minmax-3u-core"
+        (path "/86ee950d-335b-5aaf-b7b7-51b318db8f30/6305d83f-42b4-59e2-9a12-c6a535aebc3d" (reference "D1") (unit 1))
+      )
+    )
+  )
+  (label "POS_D" (at 110.49 38.1 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "b16625ae-f5a9-5569-9e24-ad01dd32331a"))
+  (label "POS_RAW" (at 118.11 38.1 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "b6d937dd-c7cb-5995-89ec-a1b6d3b15563"))
+  (symbol (lib_id "tzdm-minmax:Polyfuse") (at 165.1 38.1 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "33e97241-b7e5-50f0-9c81-be664cc9f083")
+    (property "Reference" "F1" (at 167.64 29.21 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "160mA 30V PTC" (at 167.64 46.99 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "tzdm-minmax:R_1206_3216Metric" (at 165.1 38.1 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Datasheet" "" (at 165.1 38.1 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "MPN" "1206L016WR" (at 165.1 38.1 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Manufacturer" "Littelfuse" (at 165.1 38.1 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "LCSC" "C151161" (at 165.1 38.1 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Role" "+12 V resettable fuse" (at 165.1 38.1 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (pin "1" (uuid "24c2705f-6226-552f-a586-52523ef53c0d"))
+    (pin "2" (uuid "f98c6f8e-39b1-5081-be4a-58c8f9e1d49a"))
+    (instances
+      (project "tzdm-minmax-3u"
+      )
+      (project "tzdm-minmax-3u-core"
+        (path "/86ee950d-335b-5aaf-b7b7-51b318db8f30/6305d83f-42b4-59e2-9a12-c6a535aebc3d" (reference "F1") (unit 1))
+      )
+    )
+  )
+  (label "POS_D" (at 165.1 34.29 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "a1b2899a-b825-50a3-8f2c-7c965eb3ed92"))
+  (global_label "VCC" (shape passive) (at 165.1 41.91 270) (effects (font (size 1.27 1.27)) (justify right)) (uuid "e2561858-7fd4-56c6-82d6-dac6a075b67b"))
+  (symbol (lib_id "tzdm-minmax:C") (at 215.9 38.1 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "d8c2f7af-e8be-5bfd-b14c-84f1d67c4595")
+    (property "Reference" "C1" (at 218.44 29.21 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "10u 50V X5R" (at 218.44 46.99 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "tzdm-minmax:C_1206_3216Metric" (at 215.9 38.1 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Datasheet" "" (at 215.9 38.1 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "MPN" "CL31A106KBHNNNE" (at 215.9 38.1 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Manufacturer" "Samsung Electro-Mechanics" (at 215.9 38.1 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "LCSC" "C13585" (at 215.9 38.1 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Role" "VCC bulk" (at 215.9 38.1 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (pin "1" (uuid "0581c945-c2d7-59cf-b384-8dfcb1a52ca0"))
+    (pin "2" (uuid "c9af1103-a128-5c27-b65a-f0daf84d27e1"))
+    (instances
+      (project "tzdm-minmax-3u"
+      )
+      (project "tzdm-minmax-3u-core"
+        (path "/86ee950d-335b-5aaf-b7b7-51b318db8f30/6305d83f-42b4-59e2-9a12-c6a535aebc3d" (reference "C1") (unit 1))
+      )
+    )
+  )
+  (global_label "VCC" (shape passive) (at 215.9 34.29 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "a2df7e12-a86c-5bb7-9ee4-13a4c30bb973"))
+  (global_label "GND" (shape passive) (at 215.9 41.91 270) (effects (font (size 1.27 1.27)) (justify right)) (uuid "aa170398-3cf9-5311-875e-33c60094e35a"))
+  (symbol (lib_id "tzdm-minmax:D_Schottky") (at 114.3 106.68 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "bf662489-ed97-5c4d-b503-bcd155819d7c")
+    (property "Reference" "D2" (at 116.84 97.79 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "SS14" (at 116.84 115.57 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "tzdm-minmax:D_SMA" (at 114.3 106.68 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Datasheet" "" (at 114.3 106.68 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "MPN" "SS14-E3/61T" (at 114.3 106.68 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Manufacturer" "Vishay" (at 114.3 106.68 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "LCSC" "C47460" (at 114.3 106.68 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Role" "-12 V reverse polarity" (at 114.3 106.68 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (pin "1" (uuid "c58a51ba-5c05-547d-b23a-0c2c2fa07223"))
+    (pin "2" (uuid "92605e19-e0c6-55f5-b91b-500bf51e2450"))
+    (instances
+      (project "tzdm-minmax-3u"
+      )
+      (project "tzdm-minmax-3u-core"
+        (path "/86ee950d-335b-5aaf-b7b7-51b318db8f30/6305d83f-42b4-59e2-9a12-c6a535aebc3d" (reference "D2") (unit 1))
+      )
+    )
+  )
+  (label "NEG_RAW" (at 110.49 106.68 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "b84c1e06-e45d-5a3c-949c-f61b9b25aae9"))
+  (label "NEG_D" (at 118.11 106.68 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "93b58405-eb40-5256-b634-59b3d77c5111"))
+  (symbol (lib_id "tzdm-minmax:Polyfuse") (at 165.1 106.68 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "a23c1620-df9b-5d26-ac3a-73d46b0ab01c")
+    (property "Reference" "F2" (at 167.64 97.79 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "160mA 30V PTC" (at 167.64 115.57 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "tzdm-minmax:R_1206_3216Metric" (at 165.1 106.68 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Datasheet" "" (at 165.1 106.68 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "MPN" "1206L016WR" (at 165.1 106.68 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Manufacturer" "Littelfuse" (at 165.1 106.68 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "LCSC" "C151161" (at 165.1 106.68 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Role" "-12 V resettable fuse" (at 165.1 106.68 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (pin "1" (uuid "1cb63570-31b7-5035-bf8b-281433defd7f"))
+    (pin "2" (uuid "bee0610c-3acc-5b4f-b8e8-15d56b5e64c8"))
+    (instances
+      (project "tzdm-minmax-3u"
+      )
+      (project "tzdm-minmax-3u-core"
+        (path "/86ee950d-335b-5aaf-b7b7-51b318db8f30/6305d83f-42b4-59e2-9a12-c6a535aebc3d" (reference "F2") (unit 1))
+      )
+    )
+  )
+  (label "NEG_D" (at 165.1 102.87 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "bc7c4c6b-027a-5354-a021-6ab3fa343c73"))
+  (global_label "VEE" (shape passive) (at 165.1 110.49 270) (effects (font (size 1.27 1.27)) (justify right)) (uuid "2c13ca16-8d15-57c7-9412-4f6ec0cbfdb6"))
+  (symbol (lib_id "tzdm-minmax:C") (at 215.9 106.68 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "92c1c8ab-fb9d-5bbf-8c69-efc2c4894baa")
+    (property "Reference" "C2" (at 218.44 97.79 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "10u 50V X5R" (at 218.44 115.57 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "tzdm-minmax:C_1206_3216Metric" (at 215.9 106.68 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Datasheet" "" (at 215.9 106.68 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "MPN" "CL31A106KBHNNNE" (at 215.9 106.68 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Manufacturer" "Samsung Electro-Mechanics" (at 215.9 106.68 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "LCSC" "C13585" (at 215.9 106.68 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Role" "VEE bulk" (at 215.9 106.68 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (pin "1" (uuid "9d8b901d-29d3-54f9-9263-1fc813fa62b9"))
+    (pin "2" (uuid "63d71a62-8abc-5803-8f96-e3cfa7216690"))
+    (instances
+      (project "tzdm-minmax-3u"
+      )
+      (project "tzdm-minmax-3u-core"
+        (path "/86ee950d-335b-5aaf-b7b7-51b318db8f30/6305d83f-42b4-59e2-9a12-c6a535aebc3d" (reference "C2") (unit 1))
+      )
+    )
+  )
+  (global_label "GND" (shape passive) (at 215.9 102.87 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "2a9d1d90-8256-53d7-b670-a650433c0b08"))
+  (global_label "VEE" (shape passive) (at 215.9 110.49 270) (effects (font (size 1.27 1.27)) (justify right)) (uuid "abcdd64b-39b6-541c-b6f8-5bf1dff8bd40"))
+  (symbol (lib_id "tzdm-minmax:PWR_FLAG") (at 114.3 175.26 0) (unit 1)
+    (exclude_from_sim no) (in_bom no) (on_board no) (dnp no)
+    (uuid "62a7d034-1ff1-59d5-add2-afa1a4412ef7")
+    (property "Reference" "#FLG1" (at 116.84 166.37 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Value" "PWR_FLAG" (at 116.84 184.15 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "" (at 114.3 175.26 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Datasheet" "" (at 114.3 175.26 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (pin "1" (uuid "3581b503-0dc0-582e-a16e-223ccded46bb"))
+    (instances
+      (project "tzdm-minmax-3u"
+      )
+      (project "tzdm-minmax-3u-core"
+        (path "/86ee950d-335b-5aaf-b7b7-51b318db8f30/6305d83f-42b4-59e2-9a12-c6a535aebc3d" (reference "#FLG1") (unit 1))
+      )
+    )
+  )
+  (global_label "GND" (shape passive) (at 114.3 175.26 270) (effects (font (size 1.27 1.27)) (justify right)) (uuid "c9a9d285-cbc2-508b-a0c1-7c372af8a4e9"))
+  (symbol (lib_id "tzdm-minmax:PWR_FLAG") (at 165.1 175.26 0) (unit 1)
+    (exclude_from_sim no) (in_bom no) (on_board no) (dnp no)
+    (uuid "376721cf-2cf7-5c13-9235-69fbd55960c0")
+    (property "Reference" "#FLG2" (at 167.64 166.37 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Value" "PWR_FLAG" (at 167.64 184.15 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "" (at 165.1 175.26 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Datasheet" "" (at 165.1 175.26 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (pin "1" (uuid "e737643f-a23b-5fbf-9e8b-109f07102947"))
+    (instances
+      (project "tzdm-minmax-3u"
+      )
+      (project "tzdm-minmax-3u-core"
+        (path "/86ee950d-335b-5aaf-b7b7-51b318db8f30/6305d83f-42b4-59e2-9a12-c6a535aebc3d" (reference "#FLG2") (unit 1))
+      )
+    )
+  )
+  (global_label "VCC" (shape passive) (at 165.1 175.26 270) (effects (font (size 1.27 1.27)) (justify right)) (uuid "ca3998df-ef38-54b5-ad31-e223ecc67187"))
+  (symbol (lib_id "tzdm-minmax:PWR_FLAG") (at 215.9 175.26 0) (unit 1)
+    (exclude_from_sim no) (in_bom no) (on_board no) (dnp no)
+    (uuid "53f2e683-bdcf-58d9-94f5-1eb012859d2b")
+    (property "Reference" "#FLG3" (at 218.44 166.37 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Value" "PWR_FLAG" (at 218.44 184.15 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "" (at 215.9 175.26 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Datasheet" "" (at 215.9 175.26 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (pin "1" (uuid "b96e0f8c-5151-5b09-893c-aeddc12c508b"))
+    (instances
+      (project "tzdm-minmax-3u"
+      )
+      (project "tzdm-minmax-3u-core"
+        (path "/86ee950d-335b-5aaf-b7b7-51b318db8f30/6305d83f-42b4-59e2-9a12-c6a535aebc3d" (reference "#FLG3") (unit 1))
+      )
+    )
+  )
+  (global_label "VEE" (shape passive) (at 215.9 175.26 270) (effects (font (size 1.27 1.27)) (justify right)) (uuid "ea80f103-917b-537a-b2d2-f3bd31112235"))
+  (embedded_fonts no)
+)
