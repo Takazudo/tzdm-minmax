@@ -17,7 +17,7 @@ import model_geometry as G  # noqa: E402
 import spec  # noqa: E402
 from board_tools import kicad  # noqa: E402
 
-GERBER_LAYERS = 'F.Cu,B.Cu,F.Silkscreen,B.Silkscreen,F.Mask,B.Mask,{paste},Edge.Cuts'
+GERBER_LAYERS = 'F.Cu,{inner}B.Cu,F.Silkscreen,B.Silkscreen,F.Mask,B.Mask,{paste},Edge.Cuts'
 
 
 def natural(ref: str):
@@ -32,8 +32,8 @@ def gerbers(pcb: Path, out: Path) -> list[str]:
     """Gerber and Excellon files for review only."""
     shutil.rmtree(out, ignore_errors=True)
     out.mkdir(parents=True)
-    paste = 'F.Paste' if pcb.stem == spec.CORE else 'B.Paste'      # surface-mount parts stand on one side of every board
-    kicad('pcb', 'export', 'gerbers', '--no-x2', '--subtract-soldermask', '-l', GERBER_LAYERS.format(paste=paste), '-o', out, pcb)
+    core = pcb.stem == spec.CORE        # four layers and surface-mount parts on both sides; the front board has its plugs and spacers on the rear
+    kicad('pcb', 'export', 'gerbers', '--no-x2', '--subtract-soldermask', '-l', GERBER_LAYERS.format(inner='In1.Cu,In2.Cu,' if core else '', paste='F.Paste,B.Paste' if core else 'B.Paste'), '-o', out, pcb)
     kicad('pcb', 'export', 'drill', '--excellon-separate-th', '--excellon-units', 'mm', '-o', f'{out}/', pcb)
     for f in sorted(out.iterdir()):
         t = re.sub(r'^.*TF\.CreationDate.*\n', '', f.read_text(), flags=re.M)

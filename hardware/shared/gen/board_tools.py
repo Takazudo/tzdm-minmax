@@ -41,10 +41,10 @@ RULES = '''(version 1)
 (rule "silk clearance" (layer "?.Silkscreen") (constraint silk_clearance (min 0.15mm)))
 (rule "silk text" (layer "?.Silkscreen") (constraint text_height (min 1.0mm)) (constraint text_thickness (min 0.15mm)))
 '''
-# The jacks sit closer than their courtyards on purpose. A variant that uses this must check body, pad and terminal
-# clearances itself (model_geometry.py).
-INTERLOCKED_JACKS = ('(rule "jack courtyards: replaced by the body and terminal clearance check"'
-                     ' (condition "A.Reference == \'J*\' || B.Reference == \'J*\'") (constraint courtyard_clearance) (severity ignore))\n')
+# Plugs and spacers stand on the rear behind the jacks, over the courtyards of their pins on purpose. test/fit.py checks the
+# distances from bodies and copper to every pad and terminal instead.
+BEHIND_JACKS = ('(rule "jack courtyards: replaced by the body and terminal clearance check"'
+                ' (condition "A.Reference == \'J*\' || B.Reference == \'J*\'") (constraint courtyard_clearance) (severity ignore))\n')
 
 
 def mm(v: float) -> int:
