@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "routes": [
+    {
+      "route_id": "route-hx-pz2-54-1x3p-tp-yq",
+      "record_id": "rec-hx-pz2-54-1x3p-tp-yq",
+      "aliases": {
+        "mpn": [
+          "HX PZ2.54-1x3P TP-YQ"
+        ],
+        "lcsc": [
+          "C41417360"
+        ],
+        "manufacturer": [
+          "hanxia"
+        ],
+        "function": [
+          "board-to-board plug, 3 positions"
+        ]
+      },
+      "positive": [
+        "check HX PZ2.54-1x3P TP-YQ pinout",
+        "board-to-board plug, 3 positions HX PZ2.54-1x3P TP-YQ",
+        "audit C41417360"
+      ],
+      "negative": [
+        "check unrelated part ZZ9999 pinout"
+      ]
+    }
+  ]
+}

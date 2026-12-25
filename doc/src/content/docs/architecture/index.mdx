@@ -1,0 +1,94 @@
+---
+title: "Architecture"
+description: "Circuit of the MIN and MAX cells with their standby diode, nets, empty inputs, power entry and accuracy."
+sidebar_position: 1
+---
+
+## The highest amplifier wins the bus
+
+```mermaid
+flowchart LR
+  I1((IN 1)) --> P1["4.7 kΩ and clamp"] --> C1["MAX cell 1"]
+  I2((IN 2)) --> P2["4.7 kΩ and clamp"] --> C2["MAX cell 2"]
+  C1 -- "diode" --> BUS["MAX bus"]
+  C2 -- "diode" --> BUS
+  BUS --- PD["22 kΩ to −12 V"]
+  BUS --> OUT["Output amplifier"] --> R["1 kΩ"] --> J((MAX))
+  P1 --> D1["MIN cell 1"]
+  P2 --> D2["MIN cell 2"]
+  D1 --> MB["MIN bus, 22 kΩ to +12 V"]
+  D2 --> MB
+  MB --> OUT2["Output amplifier"] --> R2["1 kΩ"] --> K((MIN))
+```
+
+A cell is an op amp with a diode at its output. Its feedback comes from the bus behind the diode, so the diode costs no voltage. In MAX, the cell with the higher input pulls the bus up. The diode of the other cell is then off. MIN is the same with the diodes turned round and the resistor to the other rail.
+
+One set needs four cells and two output amplifiers. Two sets are twelve amplifiers, three OPA4991.
+
+## The standby diode keeps the loser ready
+
+An op amp that loses has no feedback through its own diode. Without help its output runs to the supply rail, and it needs almost a microsecond to come back. When one 5 V gate ended while the other one was high, MAX then fell to about −0.4 V in the first simulations.
+
+A second diode closes this gap. In a MAX cell:
+
+```mermaid
+flowchart LR
+  N["Input"] --> A["Op amp"]
+  A --> O["Output"]
+  O -- "conducting diode" --> B["Bus"]
+  F["Inverting input"] -- "standby diode" --> O
+  B --- R["22 kΩ"] --- F
+  O --- C["47 pF"] --- F
+```
+
+- **The cell wins:** the conducting diode is on. No current flows through the 22 kΩ, so the inverting input sits exactly at the bus.
+- **The cell loses:** the bus lies above its input. A small current flows from the bus through 22 kΩ and the standby diode into the op amp. The output waits one diode drop below its own input instead of at the rail.
+
+MAX now stays above 4.15 V at the handover (simulated). Both diodes sit in one BAV99. A capacitor at the bus is no replacement: 220 pF and more made the loop oscillate.
+
+**47 pF from the output to the inverting input keeps the loop calm.** The bus and the inverting input also carry the capacitance of their tracks. With it, the plan's 22 pF gave more than the allowed 40 % overshoot; 47 pF gives 37 %.
+
+## An empty input repeats its neighbour
+
+The switch contact of each input jack goes to the tip of the **other** input of its set. With one cable both inputs carry the same signal. This differs from the [common rule](https://tzdm.zudolab.dev/docs/architecture/rules/) that an empty input is 0 V: a 0 V input would win or lose against the signal and cut off half of it. With no cable at all, 2.49 MΩ at each input hold the set at 0 V.
+
+## Nets of set A
+
+Set B has the same nets under `/B`, with the parts R15 to R28, C15 to C20, D9 to D14 and P3, P4. The jacks are on the front board and meet the circuit through the connectors P1 to P4 ([pins](/docs/project/tzdm-minmax-3u/#ground-is-in-every-connector)).
+
+| Net | Connected pins | Note |
+| --- | --- | --- |
+| `/A_IN1`, `/A_IN2` | P1.2, R1.1, R3.1 and P1.1, R2.1, R4.1 | 2.49 MΩ load on the jack side of the 4.7 kΩ |
+| `/A/N1`, `/A/N2` | R3.2, D3.3, U1.10, U1.3 and R4.2, D4.3, U1.12, U1.5 | Clamped input, to one MAX and one MIN cell |
+| `/A/MAX1_O` | U1.8, D5.3, C9.1 | Op amp output of MAX cell 1 |
+| `/A/MAX1_FB` | U1.9, D5.1, R5.2, C9.2 | Its inverting input |
+| `/A/MAX2_O`, `/A/MAX2_FB` | U1.14, D6.3, C10.1 and U1.13, D6.1, R6.2, C10.2 | MAX cell 2 |
+| `/A/MAX_BUS` | D5.2, D6.2, R5.1, R6.1, R9.1, U2.12 | R9 goes to VEE |
+| `/A/MIN1_O`, `/A/MIN1_FB` | U1.1, D7.3, C11.1 and U1.2, D7.2, R7.2, C11.2 | MIN cell 1 |
+| `/A/MIN2_O`, `/A/MIN2_FB` | U1.7, D8.3, C12.1 and U1.6, D8.2, R8.2, C12.2 | MIN cell 2 |
+| `/A/MIN_BUS` | D7.1, D8.1, R7.1, R8.1, R10.1, U2.3 | R10 goes to VCC |
+| `/A/MAX_DRV`, `/A/MAX_SNS` | U2.14, C13.1, R11.1 and U2.13, C13.2, R13.2 | Output amplifier of MAX |
+| `/A/MIN_DRV`, `/A/MIN_SNS` | U2.1, C14.1, R12.1 and U2.2, C14.2, R14.2 | Output amplifier of MIN |
+| `/A_MAX`, `/A_MIN` | R11.2, R13.1, P2.2 and R12.2, R14.1, P2.1 | After the 1 kΩ; the feedback of 4.7 kΩ starts here |
+
+U1 has the cells of set A, U3 those of set B, and U2 the four output amplifiers.
+
+## The output is that of the other tzdm modules
+
+Each output has its own amplifier, 1 kΩ in series, and feedback from the jack side of the 1 kΩ. So the 1 kΩ costs no level, and a short on one output does not move the others. The feedback parts are 4.7 kΩ and 560 pF.
+
+## Power entry
+
+```mermaid
+flowchart LR
+  P9["Header pins 9, 10: +12 V"] --> D1["SS14"] --> F1["160 mA fuse"] --> VCC["VCC, 10 µF"]
+  P1["Header pins 1, 2: −12 V"] --> D2["SS14"] --> F2["160 mA fuse"] --> VEE["VEE, 10 µF"]
+```
+
+| Load on each rail (simulated) | Current |
+| --- | --- |
+| Nothing patched, typical | 8.8 mA |
+| Nothing patched, op amps at their data sheet maximum | 10.3 mA |
+| Every output shorted at 10 V | 57 mA |
+
+The resettable fuse holds 160 mA at 20 °C and 120 mA at 50 °C by its data sheet. The diodes block a reversed supply, and the shroud stops a shifted cable.

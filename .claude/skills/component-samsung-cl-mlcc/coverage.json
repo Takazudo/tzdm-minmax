@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "coverage": [
+    {
+      "coverage_id": "cov-cl31a106kbhnnne-identity",
+      "record_id": "rec-cl31a106kbhnnne",
+      "domain": "identity",
+      "status": "COVERED",
+      "reason": "Manufacturer and exact orderable confirmed on the manufacturer reference sheet; LCSC order identity confirmed on the distributor listing.",
+      "fact_ids": [
+        "fact-cl31a106kbhnnne-manufacturer",
+        "fact-cl31a106kbhnnne-lcsc-identity"
+      ],
+      "blocking_fact_ids": []
+    },
+    {
+      "coverage_id": "cov-cl31a106kbhnnne-electrical-limits",
+      "record_id": "rec-cl31a106kbhnnne",
+      "domain": "electrical-limits",
+      "status": "COVERED",
+      "reason": "Capacitance, tolerance, rated voltage and temperature characteristic are primary-source confirmed.",
+      "fact_ids": [
+        "fact-cl31a106kbhnnne-capacitance",
+        "fact-cl31a106kbhnnne-tolerance",
+        "fact-cl31a106kbhnnne-voltage",
+        "fact-cl31a106kbhnnne-tcc"
+      ],
+      "blocking_fact_ids": []
+    },
+    {
+      "coverage_id": "cov-cl31a106kbhnnne-package",
+      "record_id": "rec-cl31a106kbhnnne",
+      "domain": "package",
+      "status": "COVERED",
+      "reason": "Body dimensions primary-source confirmed; land pattern is the KiCad stock footprint.",
+      "fact_ids": [
+        "fact-cl31a106kbhnnne-dimensions"
+      ],
+      "blocking_fact_ids": []
+    },
+    {
+      "coverage_id": "cov-cl31a106kbhnnne-effective-capacitance-under-installed-bias",
+      "record_id": "rec-cl31a106kbhnnne",
+      "domain": "effective-capacitance-under-installed-bias",
+      "status": "OPEN",
+      "reason": "Manufacturer typical data gives about 3.6 uF at 11.5 V, not 10 uF. It is not a guaranteed limit. The rail capacitors have no calculated minimum here, so the supply needs a bench check.",
+      "fact_ids": [
+        "fact-cl31a106kbhnnne-typ-eff-rail",
+        "fact-cl31a106kbhnnne-typ-eff-rail-max",
+        "fact-cl31a106kbhnnne-min-eff-rail",
+        "fact-cl31a106kbhnnne-min-eff-rail-max",
+        "fact-cl31a106kbhnnne-dc-bias-rail",
+        "fact-cl31a106kbhnnne-dc-bias-rail-max"
+      ],
+      "blocking_fact_ids": [
+        "fact-cl31a106kbhnnne-typ-eff-rail",
+        "fact-cl31a106kbhnnne-typ-eff-rail-max",
+        "fact-cl31a106kbhnnne-min-eff-rail",
+        "fact-cl31a106kbhnnne-min-eff-rail-max",
+        "fact-cl31a106kbhnnne-dc-bias-rail",
+        "fact-cl31a106kbhnnne-dc-bias-rail-max"
+      ]
+    }
+  ]
+}

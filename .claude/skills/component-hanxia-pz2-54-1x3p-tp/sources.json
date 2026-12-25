@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "source_id": "src-hx-pz2-54-1x3p-tp-yq-drawing",
+      "record_id": "rec-hx-pz2-54-1x3p-tp-yq",
+      "document_title": "hanxia drawing HX PZ2.54-1x3P TP-YQ",
+      "document_number": "HX PZ2.54-1x3P TP-YQ",
+      "revision": "A",
+      "document_date": "2022-04-26",
+      "authoritative_url": "https://datasheet.lcsc.com/datasheet/pdf/fa1181a8bfc52bffce9f2fd5323a6a2c.pdf?productCode=C41417360",
+      "alternate_authoritative_url": "",
+      "retrieval_date": "2026-12-24",
+      "authority_class": "MANUFACTURER_MIRROR",
+      "sha256": "bcb55b093f592e5105617553f96cd4e70e9b2b408439eba11a2b0054e0ab13b5",
+      "availability": "AVAILABLE",
+      "physical_pdf_page_index": 0,
+      "printed_page_label": "PAGE 1/1",
+      "locator": "Title block; frame around Type A and row 3 of the dimension table; SPECIFICATIONS list; side view",
+      "evidence_extract": "Type A framed in red, row 3: A 5.08, B 7.62. Insulator 2.50 wide and 2.50 high. Side view: 3.20 +/-0.2 from the underside of the feet to the top of the insulator, pins 6.00 +/-0.2 above it, 5.00 +/-0.25 over the feet. Land 1.02 x 3.20, 6.40 over both rows, 2.54 pitch, top view. 3 A, 1000 V AC, 20 mOhm max, -40 to +105 C. Served by the distributor, not read on a hanxia host."
+    },
+    {
+      "source_id": "src-hx-pz2-54-1x3p-tp-yq-jlcpcb",
+      "record_id": "rec-hx-pz2-54-1x3p-tp-yq",
+      "document_title": "JLCPCB part detail C41417360",
+      "document_number": "C41417360",
+      "revision": "live listing read 2026-12-24",
+      "document_date": "2026-12-24",
+      "authoritative_url": "https://jlcpcb.com/partdetail/C41417360",
+      "alternate_authoritative_url": "https://www.lcsc.com/product-detail/C41417360.html",
+      "retrieval_date": "2026-12-24",
+      "authority_class": "DISTRIBUTOR_IDENTITY",
+      "sha256": "a06a99516f55987eba175b007b0a01354f56df34b7a9f711900c21f7e3666155",
+      "availability": "AVAILABLE",
+      "physical_pdf_page_index": 0,
+      "printed_page_label": "web listing",
+      "locator": "Section: public parts search row of C41417360, fields componentModelEn, componentBrandEn, componentSpecificationEn, componentLibraryType, stockCount",
+      "evidence_extract": "{\"componentBrandEn\": \"hanxia\", \"componentCode\": \"C41417360\", \"componentLibraryType\": \"expand\", \"componentModelEn\": \"HX PZ2.54-1x3P TP-YQ\", \"componentSpecificationEn\": \"SMD,P=2.54mm(Staggered pins)\", \"stockCount\": 35790}",
+      "refresh_policy": "VOLATILE-HTML",
+      "identity_extract_sha256": "cf721585dee4c16926272f066f1362d567418ae0b28d2efb617dee22720575ab",
+      "refresh_note": "The listing is not deterministic across time: stock changes. The SHA-256 covers the extract above, not a page."
+    },
+    {
+      "source_id": "src-hx-pz2-54-1x3p-tp-yq-project",
+      "record_id": "rec-hx-pz2-54-1x3p-tp-yq",
+      "document_title": "MIN/MAX circuit specification (single maintained circuit source)",
+      "document_number": "hardware/shared/gen/spec.py",
+      "revision": "94f6ae5aba08ab3671761909ae0a7018bf6580de",
+      "document_date": "2026-12-25",
+      "authoritative_url": "https://github.com/Takazudo/tzdm-minmax/blob/94f6ae5aba08ab3671761909ae0a7018bf6580de/hardware/shared/gen/spec.py",
+      "alternate_authoritative_url": "",
+      "retrieval_date": "2026-12-25",
+      "authority_class": "PROJECT_GENERATOR",
+      "sha256": "30ebfc05c90c98bcb137ab5e560069ecb65fb91d99a0502955b788e66acc199e",
+      "availability": "AVAILABLE",
+      "physical_pdf_page_index": 0,
+      "printed_page_label": "not paginated",
+      "locator": "Section LINES, SHEETS and VARIANTS; cross-checked against kicad-cli 10.0.9 netlist exports of both boards by hardware/shared/gen/verify.py",
+      "evidence_extract": "The specification places HX PZ2.54-1x3P TP-YQ at front board: P1, P2, P3, P4. The native netlists list the same references, footprints and pin nets."
+    }
+  ]
+}

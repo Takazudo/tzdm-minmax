@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "routes": [
+    {
+      "route_id": "route-cc0603jrnpo9bn470",
+      "record_id": "rec-cc0603jrnpo9bn470",
+      "aliases": {
+        "mpn": [
+          "CC0603JRNPO9BN470"
+        ],
+        "lcsc": [
+          "C105622"
+        ],
+        "manufacturer": [
+          "YAGEO"
+        ],
+        "function": [
+          "cell compensation capacitor"
+        ]
+      },
+      "positive": [
+        "check CC0603JRNPO9BN470 pinout",
+        "cell compensation capacitor CC0603JRNPO9BN470",
+        "audit C105622"
+      ],
+      "negative": [
+        "check unrelated part ZZ9999 pinout"
+      ]
+    },
+    {
+      "route_id": "route-cc0603jrnpo9bn561",
+      "record_id": "rec-cc0603jrnpo9bn561",
+      "aliases": {
+        "mpn": [
+          "CC0603JRNPO9BN561"
+        ],
+        "lcsc": [
+          "C107054"
+        ],
+        "manufacturer": [
+          "YAGEO"
+        ],
+        "function": [
+          "output compensation capacitor"
+        ]
+      },
+      "positive": [
+        "check CC0603JRNPO9BN561 pinout",
+        "output compensation capacitor CC0603JRNPO9BN561",
+        "audit C107054"
+      ],
+      "negative": [
+        "check unrelated part ZZ9999 pinout"
+      ]
+    }
+  ]
+}

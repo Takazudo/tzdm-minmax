@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "routes": [
+    {
+      "route_id": "route-pm254v-11-03-h85",
+      "record_id": "rec-pm254v-11-03-h85",
+      "aliases": {
+        "mpn": [
+          "PM254V-11-03-H85"
+        ],
+        "lcsc": [
+          "C541850"
+        ],
+        "manufacturer": [
+          "XFCN"
+        ],
+        "function": [
+          "board-to-board socket, 3 positions"
+        ]
+      },
+      "positive": [
+        "check PM254V-11-03-H85 pinout",
+        "board-to-board socket, 3 positions PM254V-11-03-H85",
+        "audit C541850"
+      ],
+      "negative": [
+        "check unrelated part ZZ9999 pinout"
+      ]
+    }
+  ]
+}

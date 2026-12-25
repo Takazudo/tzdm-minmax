@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "skill": "component-littelfuse-1206l016wr",
+  "records": [
+    {
+      "record_id": "rec-littelfuse-1206l016wr",
+      "line_id": "line-littelfuse-1206l016wr",
+      "kind": "standalone",
+      "parent_record_id": null,
+      "mpn": "1206L016WR",
+      "manufacturer": "Littelfuse",
+      "lcsc": "C151161",
+      "package": "1206 (3216 metric)",
+      "source_ids": [
+        "src-1206l016wr-ds",
+        "src-1206l016wr-lcsc",
+        "src-1206l016wr-primary-unavailable",
+        "src-1206l016wr-project"
+      ],
+      "fact_ids": [
+        "fact-1206l016wr-manufacturer",
+        "fact-1206l016wr-exact-identity",
+        "fact-1206l016wr-lcsc-identity",
+        "fact-1206l016wr-current",
+        "fact-1206l016wr-limits",
+        "fact-1206l016wr-resistance",
+        "fact-1206l016wr-pinout",
+        "fact-1206l016wr-dimensions",
+        "fact-1206l016wr-procurement-allocation",
+        "fact-1206l016wr-mechanical-fit"
+      ],
+      "interaction_ids": [
+        "int-1206l016wr-rail"
+      ],
+      "open_domains": [
+        "exact orderable identity",
+        "pinout",
+        "electrical limits",
+        "package and land",
+        "procurement",
+        "mechanical fit"
+      ]
+    }
+  ]
+}

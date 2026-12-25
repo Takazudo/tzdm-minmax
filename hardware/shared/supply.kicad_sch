@@ -1,0 +1,781 @@
+(kicad_sch
+  (version 20260306)
+  (generator "tzdm_schgen")
+  (generator_version "10.0")
+  (uuid "da98409f-209a-5419-9fcd-4a96fc7e4729")
+  (paper "A3")
+  (title_block (title "Op amp supply") (comment 1 "Draft for review. Physical hold, see the verification page."))
+  (lib_symbols
+    (symbol "tzdm-minmax:C"
+          (pin_numbers
+            (hide yes)
+          )
+          (pin_names
+            (offset 0.254)
+          )
+          (exclude_from_sim no)
+          (in_bom yes)
+          (on_board yes)
+          (in_pos_files yes)
+          (duplicate_pin_numbers_are_jumpers no)
+          (property "Reference" "C"
+            (at 0.635 2.54 0)
+            (show_name no)
+            (do_not_autoplace no)
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+              (justify left)
+            )
+          )
+          (property "Value" "C"
+            (at 0.635 -2.54 0)
+            (show_name no)
+            (do_not_autoplace no)
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+              (justify left)
+            )
+          )
+          (property "Footprint" ""
+            (at 0.9652 -3.81 0)
+            (show_name no)
+            (do_not_autoplace no)
+            (hide yes)
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (property "Datasheet" ""
+            (at 0 0 0)
+            (show_name no)
+            (do_not_autoplace no)
+            (hide yes)
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (property "Description" "Unpolarized capacitor"
+            (at 0 0 0)
+            (show_name no)
+            (do_not_autoplace no)
+            (hide yes)
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (property "ki_keywords" "cap capacitor"
+            (at 0 0 0)
+            (show_name no)
+            (do_not_autoplace no)
+            (hide yes)
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (property "ki_fp_filters" "C_*"
+            (at 0 0 0)
+            (show_name no)
+            (do_not_autoplace no)
+            (hide yes)
+            (effects
+              (font
+                (size 1.27 1.27)
+              )
+            )
+          )
+          (symbol "C_0_1"
+            (polyline
+              (pts
+                (xy -2.032 0.762) (xy 2.032 0.762)
+              )
+              (stroke
+                (width 0.508)
+                (type default)
+              )
+              (fill
+                (type none)
+              )
+            )
+            (polyline
+              (pts
+                (xy -2.032 -0.762) (xy 2.032 -0.762)
+              )
+              (stroke
+                (width 0.508)
+                (type default)
+              )
+              (fill
+                (type none)
+              )
+            )
+          )
+          (symbol "C_1_1"
+            (pin passive line
+              (at 0 3.81 270)
+              (length 2.794)
+              (name ""
+                (effects
+                  (font
+                    (size 1.27 1.27)
+                  )
+                )
+              )
+              (number "1"
+                (effects
+                  (font
+                    (size 1.27 1.27)
+                  )
+                )
+              )
+            )
+            (pin passive line
+              (at 0 -3.81 90)
+              (length 2.794)
+              (name ""
+                (effects
+                  (font
+                    (size 1.27 1.27)
+                  )
+                )
+              )
+              (number "2"
+                (effects
+                  (font
+                    (size 1.27 1.27)
+                  )
+                )
+              )
+            )
+          )
+          (embedded_fonts no)
+        )
+    (symbol "tzdm-minmax:OPA4991IPWR"
+          (property "LCSC" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+          (property "Manufacturer" "Texas Instruments" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+          (property "MPN" "OPA4991IPWR" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+            (exclude_from_sim no)
+            (in_bom yes)
+            (on_board yes)
+            (in_pos_files yes)
+            (duplicate_pin_numbers_are_jumpers no)
+            (property "Reference" "U"
+              (at 0 3.81 0)
+              (show_name no)
+              (do_not_autoplace no)
+              (effects
+                (font
+                  (size 1.27 1.27)
+                )
+                (justify left)
+              )
+            )
+            (property "Value" "OPA4991IPWR"
+              (at 0 -3.81 0)
+              (show_name no)
+              (do_not_autoplace no)
+              (effects
+                (font
+                  (size 1.27 1.27)
+                )
+                (justify left)
+              )
+            )
+            (property "Footprint" "tzdm-minmax:TSSOP-14_4.4x5mm_P0.65mm"
+              (at 0 0 0)
+              (show_name no)
+              (do_not_autoplace no)
+              (hide yes)
+              (effects
+                (font
+                  (size 1.27 1.27)
+                )
+              )
+            )
+            (property "Datasheet" "https://www.ti.com/lit/ds/symlink/opa4991.pdf"
+              (at 0 0 0)
+              (show_name no)
+              (do_not_autoplace no)
+              (hide yes)
+              (effects
+                (font
+                  (size 1.27 1.27)
+                )
+              )
+            )
+            (property "Description" "Quad 40V, 4.5 MHz, rail-to-rail input and output operational amplifier, TSSOP-14"
+              (at 0 0 0)
+              (show_name no)
+              (do_not_autoplace no)
+              (hide yes)
+              (effects
+                (font
+                  (size 1.27 1.27)
+                )
+              )
+            )
+            (property "ki_locked" ""
+              (at 0 0 0)
+              (show_name no)
+              (do_not_autoplace no)
+              (effects
+                (font
+                  (size 1.27 1.27)
+                )
+              )
+            )
+            (property "ki_keywords" "quad opamp rtor"
+              (at 0 0 0)
+              (show_name no)
+              (do_not_autoplace no)
+              (hide yes)
+              (effects
+                (font
+                  (size 1.27 1.27)
+                )
+              )
+            )
+            (property "ki_fp_filters" "TSSOP*4.4x5mm*P0.65mm*"
+              (at 0 0 0)
+              (show_name no)
+              (do_not_autoplace no)
+              (hide yes)
+              (effects
+                (font
+                  (size 1.27 1.27)
+                )
+              )
+            )
+            (symbol "OPA4991IPWR_1_1"
+              (polyline
+                (pts
+                  (xy -5.08 5.08) (xy 5.08 0) (xy -5.08 -5.08) (xy -5.08 5.08)
+                )
+                (stroke
+                  (width 0.254)
+                  (type default)
+                )
+                (fill
+                  (type background)
+                )
+              )
+              (pin output line
+                (at 7.62 0 180)
+                (length 2.54)
+                (name ""
+                  (effects
+                    (font
+                      (size 1.27 1.27)
+                    )
+                  )
+                )
+                (number "1"
+                  (effects
+                    (font
+                      (size 1.27 1.27)
+                    )
+                  )
+                )
+              )
+              (pin input line
+                (at -7.62 -2.54 0)
+                (length 2.54)
+                (name "-"
+                  (effects
+                    (font
+                      (size 1.27 1.27)
+                    )
+                  )
+                )
+                (number "2"
+                  (effects
+                    (font
+                      (size 1.27 1.27)
+                    )
+                  )
+                )
+              )
+              (pin input line
+                (at -7.62 2.54 0)
+                (length 2.54)
+                (name "+"
+                  (effects
+                    (font
+                      (size 1.27 1.27)
+                    )
+                  )
+                )
+                (number "3"
+                  (effects
+                    (font
+                      (size 1.27 1.27)
+                    )
+                  )
+                )
+              )
+            )
+            (symbol "OPA4991IPWR_2_1"
+              (polyline
+                (pts
+                  (xy -5.08 5.08) (xy 5.08 0) (xy -5.08 -5.08) (xy -5.08 5.08)
+                )
+                (stroke
+                  (width 0.254)
+                  (type default)
+                )
+                (fill
+                  (type background)
+                )
+              )
+              (pin input line
+                (at -7.62 2.54 0)
+                (length 2.54)
+                (name "+"
+                  (effects
+                    (font
+                      (size 1.27 1.27)
+                    )
+                  )
+                )
+                (number "5"
+                  (effects
+                    (font
+                      (size 1.27 1.27)
+                    )
+                  )
+                )
+              )
+              (pin input line
+                (at -7.62 -2.54 0)
+                (length 2.54)
+                (name "-"
+                  (effects
+                    (font
+                      (size 1.27 1.27)
+                    )
+                  )
+                )
+                (number "6"
+                  (effects
+                    (font
+                      (size 1.27 1.27)
+                    )
+                  )
+                )
+              )
+              (pin output line
+                (at 7.62 0 180)
+                (length 2.54)
+                (name ""
+                  (effects
+                    (font
+                      (size 1.27 1.27)
+                    )
+                  )
+                )
+                (number "7"
+                  (effects
+                    (font
+                      (size 1.27 1.27)
+                    )
+                  )
+                )
+              )
+            )
+            (symbol "OPA4991IPWR_3_1"
+              (polyline
+                (pts
+                  (xy -5.08 5.08) (xy 5.08 0) (xy -5.08 -5.08) (xy -5.08 5.08)
+                )
+                (stroke
+                  (width 0.254)
+                  (type default)
+                )
+                (fill
+                  (type background)
+                )
+              )
+              (pin output line
+                (at 7.62 0 180)
+                (length 2.54)
+                (name ""
+                  (effects
+                    (font
+                      (size 1.27 1.27)
+                    )
+                  )
+                )
+                (number "8"
+                  (effects
+                    (font
+                      (size 1.27 1.27)
+                    )
+                  )
+                )
+              )
+              (pin input line
+                (at -7.62 -2.54 0)
+                (length 2.54)
+                (name "-"
+                  (effects
+                    (font
+                      (size 1.27 1.27)
+                    )
+                  )
+                )
+                (number "9"
+                  (effects
+                    (font
+                      (size 1.27 1.27)
+                    )
+                  )
+                )
+              )
+              (pin input line
+                (at -7.62 2.54 0)
+                (length 2.54)
+                (name "+"
+                  (effects
+                    (font
+                      (size 1.27 1.27)
+                    )
+                  )
+                )
+                (number "10"
+                  (effects
+                    (font
+                      (size 1.27 1.27)
+                    )
+                  )
+                )
+              )
+            )
+            (symbol "OPA4991IPWR_4_1"
+              (polyline
+                (pts
+                  (xy -5.08 5.08) (xy 5.08 0) (xy -5.08 -5.08) (xy -5.08 5.08)
+                )
+                (stroke
+                  (width 0.254)
+                  (type default)
+                )
+                (fill
+                  (type background)
+                )
+              )
+              (pin input line
+                (at -7.62 2.54 0)
+                (length 2.54)
+                (name "+"
+                  (effects
+                    (font
+                      (size 1.27 1.27)
+                    )
+                  )
+                )
+                (number "12"
+                  (effects
+                    (font
+                      (size 1.27 1.27)
+                    )
+                  )
+                )
+              )
+              (pin input line
+                (at -7.62 -2.54 0)
+                (length 2.54)
+                (name "-"
+                  (effects
+                    (font
+                      (size 1.27 1.27)
+                    )
+                  )
+                )
+                (number "13"
+                  (effects
+                    (font
+                      (size 1.27 1.27)
+                    )
+                  )
+                )
+              )
+              (pin output line
+                (at 7.62 0 180)
+                (length 2.54)
+                (name ""
+                  (effects
+                    (font
+                      (size 1.27 1.27)
+                    )
+                  )
+                )
+                (number "14"
+                  (effects
+                    (font
+                      (size 1.27 1.27)
+                    )
+                  )
+                )
+              )
+            )
+            (symbol "OPA4991IPWR_5_1"
+              (pin power_in line
+                (at -2.54 7.62 270)
+                (length 3.81)
+                (name "V+"
+                  (effects
+                    (font
+                      (size 1.27 1.27)
+                    )
+                  )
+                )
+                (number "4"
+                  (effects
+                    (font
+                      (size 1.27 1.27)
+                    )
+                  )
+                )
+              )
+              (pin power_in line
+                (at -2.54 -7.62 90)
+                (length 3.81)
+                (name "V-"
+                  (effects
+                    (font
+                      (size 1.27 1.27)
+                    )
+                  )
+                )
+                (number "11"
+                  (effects
+                    (font
+                      (size 1.27 1.27)
+                    )
+                  )
+                )
+              )
+            )
+            (embedded_fonts no)
+          )
+  )
+  (symbol (lib_id "tzdm-minmax:OPA4991IPWR") (at 38.1 38.1 0) (unit 5)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "2e6f202d-a445-5ccd-ad5f-0d9be881d981")
+    (property "Reference" "U1" (at 40.64 29.21 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "OPA4991IPWR" (at 40.64 46.99 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "tzdm-minmax:TSSOP-14_4.4x5mm_P0.65mm" (at 38.1 38.1 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Datasheet" "" (at 38.1 38.1 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "MPN" "OPA4991IPWR" (at 38.1 38.1 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Manufacturer" "Texas Instruments" (at 38.1 38.1 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "LCSC" "C2873620" (at 38.1 38.1 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Role" "cells and output drivers" (at 38.1 38.1 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (pin "4" (uuid "b376c793-aa70-5b09-9979-ae070fa276c0"))
+    (pin "11" (uuid "632ff0d7-d02c-58dd-b5f9-098fb410e575"))
+    (instances
+      (project "tzdm-minmax-3u"
+      )
+      (project "tzdm-minmax-3u-core"
+        (path "/beaeef1a-23bd-5518-a242-1be14a0a3233/854c91c6-eba0-55d7-923b-de124082ed24" (reference "U1") (unit 5))
+      )
+    )
+  )
+  (global_label "VCC" (shape passive) (at 35.56 30.48 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "6c2643a9-8837-5ce8-8795-d557f31f5228"))
+  (global_label "VEE" (shape passive) (at 35.56 45.72 270) (effects (font (size 1.27 1.27)) (justify right)) (uuid "0956a0bb-3e30-54d0-9253-ea9aab60917c"))
+  (symbol (lib_id "tzdm-minmax:C") (at 88.9 38.1 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "1e770560-11ff-5055-985f-18259adf7486")
+    (property "Reference" "C3" (at 91.44 29.21 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "100n 50V X7R" (at 91.44 46.99 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "tzdm-minmax:C_0603_1608Metric" (at 88.9 38.1 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Datasheet" "" (at 88.9 38.1 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "MPN" "CC0603KRX7R9BB104" (at 88.9 38.1 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Manufacturer" "YAGEO" (at 88.9 38.1 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "LCSC" "C14663" (at 88.9 38.1 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Role" "U1 VCC decoupling" (at 88.9 38.1 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (pin "1" (uuid "66999e00-617b-554c-90b7-ec86302b7736"))
+    (pin "2" (uuid "c53c4e7c-7df3-5d45-9f21-296667c60719"))
+    (instances
+      (project "tzdm-minmax-3u"
+      )
+      (project "tzdm-minmax-3u-core"
+        (path "/beaeef1a-23bd-5518-a242-1be14a0a3233/854c91c6-eba0-55d7-923b-de124082ed24" (reference "C3") (unit 1))
+      )
+    )
+  )
+  (global_label "VCC" (shape passive) (at 88.9 34.29 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "0f9f2b9e-672f-5777-a224-3b67e063145c"))
+  (global_label "GND" (shape passive) (at 88.9 41.91 270) (effects (font (size 1.27 1.27)) (justify right)) (uuid "6f768027-d4f8-51e7-b37c-e325794b076c"))
+  (symbol (lib_id "tzdm-minmax:C") (at 139.7 38.1 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "ca682769-ce2f-58d2-9da1-c61330fa1a49")
+    (property "Reference" "C4" (at 142.24 29.21 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "100n 50V X7R" (at 142.24 46.99 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "tzdm-minmax:C_0603_1608Metric" (at 139.7 38.1 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Datasheet" "" (at 139.7 38.1 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "MPN" "CC0603KRX7R9BB104" (at 139.7 38.1 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Manufacturer" "YAGEO" (at 139.7 38.1 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "LCSC" "C14663" (at 139.7 38.1 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Role" "U1 VEE decoupling" (at 139.7 38.1 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (pin "1" (uuid "eaa41f23-f05d-581d-b147-b606bc0cd7b6"))
+    (pin "2" (uuid "d9691f1e-ad6b-5e3b-bc8d-63c150dd7b24"))
+    (instances
+      (project "tzdm-minmax-3u"
+      )
+      (project "tzdm-minmax-3u-core"
+        (path "/beaeef1a-23bd-5518-a242-1be14a0a3233/854c91c6-eba0-55d7-923b-de124082ed24" (reference "C4") (unit 1))
+      )
+    )
+  )
+  (global_label "GND" (shape passive) (at 139.7 34.29 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "97da38e0-440c-52bf-8db0-24c8b66b9950"))
+  (global_label "VEE" (shape passive) (at 139.7 41.91 270) (effects (font (size 1.27 1.27)) (justify right)) (uuid "81dee033-3fbf-5805-b488-571ae92fc092"))
+  (symbol (lib_id "tzdm-minmax:OPA4991IPWR") (at 38.1 83.82 0) (unit 5)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "67efa767-2fd4-57d8-bad7-cc71191b7fbb")
+    (property "Reference" "U2" (at 40.64 74.93 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "OPA4991IPWR" (at 40.64 92.71 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "tzdm-minmax:TSSOP-14_4.4x5mm_P0.65mm" (at 38.1 83.82 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Datasheet" "" (at 38.1 83.82 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "MPN" "OPA4991IPWR" (at 38.1 83.82 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Manufacturer" "Texas Instruments" (at 38.1 83.82 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "LCSC" "C2873620" (at 38.1 83.82 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Role" "cells and output drivers" (at 38.1 83.82 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (pin "4" (uuid "c09ac476-b8d2-5bfb-97d0-5b393d8323d5"))
+    (pin "11" (uuid "e114f03b-f2d9-525d-82b8-adb5cc6514c9"))
+    (instances
+      (project "tzdm-minmax-3u"
+      )
+      (project "tzdm-minmax-3u-core"
+        (path "/beaeef1a-23bd-5518-a242-1be14a0a3233/854c91c6-eba0-55d7-923b-de124082ed24" (reference "U2") (unit 5))
+      )
+    )
+  )
+  (global_label "VCC" (shape passive) (at 35.56 76.2 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "897f6c86-cebc-5b90-8c6f-c5c27817a7ca"))
+  (global_label "VEE" (shape passive) (at 35.56 91.44 270) (effects (font (size 1.27 1.27)) (justify right)) (uuid "8a834c47-c8f3-5175-bcfc-e1365259e52b"))
+  (symbol (lib_id "tzdm-minmax:C") (at 88.9 83.82 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "9e82b94a-b12a-5c3e-ab55-3ab4584a6add")
+    (property "Reference" "C5" (at 91.44 74.93 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "100n 50V X7R" (at 91.44 92.71 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "tzdm-minmax:C_0603_1608Metric" (at 88.9 83.82 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Datasheet" "" (at 88.9 83.82 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "MPN" "CC0603KRX7R9BB104" (at 88.9 83.82 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Manufacturer" "YAGEO" (at 88.9 83.82 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "LCSC" "C14663" (at 88.9 83.82 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Role" "U2 VCC decoupling" (at 88.9 83.82 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (pin "1" (uuid "0bbb16ce-505b-5b58-8532-7211841fa522"))
+    (pin "2" (uuid "8615a819-7ba6-5751-9bc2-449b98116ef3"))
+    (instances
+      (project "tzdm-minmax-3u"
+      )
+      (project "tzdm-minmax-3u-core"
+        (path "/beaeef1a-23bd-5518-a242-1be14a0a3233/854c91c6-eba0-55d7-923b-de124082ed24" (reference "C5") (unit 1))
+      )
+    )
+  )
+  (global_label "VCC" (shape passive) (at 88.9 80.01 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "95090c86-d61f-5629-82d8-00dd1610d13f"))
+  (global_label "GND" (shape passive) (at 88.9 87.63 270) (effects (font (size 1.27 1.27)) (justify right)) (uuid "c7d0180e-076a-51e7-af68-f7d3cb7e0c00"))
+  (symbol (lib_id "tzdm-minmax:C") (at 139.7 83.82 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "1c68c9d4-bacd-5f0a-98b5-4c3f78cec871")
+    (property "Reference" "C6" (at 142.24 74.93 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "100n 50V X7R" (at 142.24 92.71 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "tzdm-minmax:C_0603_1608Metric" (at 139.7 83.82 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Datasheet" "" (at 139.7 83.82 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "MPN" "CC0603KRX7R9BB104" (at 139.7 83.82 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Manufacturer" "YAGEO" (at 139.7 83.82 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "LCSC" "C14663" (at 139.7 83.82 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Role" "U2 VEE decoupling" (at 139.7 83.82 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (pin "1" (uuid "8bfd6679-8235-51f3-9296-b785aed6e176"))
+    (pin "2" (uuid "d3f6bd0f-2d24-5951-a2cd-f7d199864227"))
+    (instances
+      (project "tzdm-minmax-3u"
+      )
+      (project "tzdm-minmax-3u-core"
+        (path "/beaeef1a-23bd-5518-a242-1be14a0a3233/854c91c6-eba0-55d7-923b-de124082ed24" (reference "C6") (unit 1))
+      )
+    )
+  )
+  (global_label "GND" (shape passive) (at 139.7 80.01 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "2895dd8b-bb72-5b85-9e0b-22e5bcf30af0"))
+  (global_label "VEE" (shape passive) (at 139.7 87.63 270) (effects (font (size 1.27 1.27)) (justify right)) (uuid "9cdc9a6d-3a21-5b24-9c1d-2ca7a16e6ea3"))
+  (symbol (lib_id "tzdm-minmax:OPA4991IPWR") (at 38.1 129.54 0) (unit 5)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "22ec4e24-0f16-5733-92ab-ebd1c365922a")
+    (property "Reference" "U3" (at 40.64 120.65 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "OPA4991IPWR" (at 40.64 138.43 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "tzdm-minmax:TSSOP-14_4.4x5mm_P0.65mm" (at 38.1 129.54 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Datasheet" "" (at 38.1 129.54 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "MPN" "OPA4991IPWR" (at 38.1 129.54 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Manufacturer" "Texas Instruments" (at 38.1 129.54 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "LCSC" "C2873620" (at 38.1 129.54 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Role" "cells and output drivers" (at 38.1 129.54 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (pin "4" (uuid "c9dc0866-4bfc-5f49-b1bb-3254a19c0ca1"))
+    (pin "11" (uuid "409dc482-d446-52b3-b7ac-eac9c722c56d"))
+    (instances
+      (project "tzdm-minmax-3u"
+      )
+      (project "tzdm-minmax-3u-core"
+        (path "/beaeef1a-23bd-5518-a242-1be14a0a3233/854c91c6-eba0-55d7-923b-de124082ed24" (reference "U3") (unit 5))
+      )
+    )
+  )
+  (global_label "VCC" (shape passive) (at 35.56 121.92 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "5639ed86-1390-5f3a-a13f-4d1eb9575b4f"))
+  (global_label "VEE" (shape passive) (at 35.56 137.16 270) (effects (font (size 1.27 1.27)) (justify right)) (uuid "d03edd81-7849-5b0b-875e-7c3ffbb8047b"))
+  (symbol (lib_id "tzdm-minmax:C") (at 88.9 129.54 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "288998e2-1181-527c-9be8-b5f05ef82ecc")
+    (property "Reference" "C7" (at 91.44 120.65 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "100n 50V X7R" (at 91.44 138.43 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "tzdm-minmax:C_0603_1608Metric" (at 88.9 129.54 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Datasheet" "" (at 88.9 129.54 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "MPN" "CC0603KRX7R9BB104" (at 88.9 129.54 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Manufacturer" "YAGEO" (at 88.9 129.54 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "LCSC" "C14663" (at 88.9 129.54 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Role" "U3 VCC decoupling" (at 88.9 129.54 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (pin "1" (uuid "a22c5c97-377d-5a6c-9c94-618fb5ffa066"))
+    (pin "2" (uuid "44114aaf-8b68-5bf0-9386-b3259c89c767"))
+    (instances
+      (project "tzdm-minmax-3u"
+      )
+      (project "tzdm-minmax-3u-core"
+        (path "/beaeef1a-23bd-5518-a242-1be14a0a3233/854c91c6-eba0-55d7-923b-de124082ed24" (reference "C7") (unit 1))
+      )
+    )
+  )
+  (global_label "VCC" (shape passive) (at 88.9 125.73 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "65aba4ad-a0bb-5425-beeb-1be4782d5b26"))
+  (global_label "GND" (shape passive) (at 88.9 133.35 270) (effects (font (size 1.27 1.27)) (justify right)) (uuid "f1304257-6f2d-55c5-9d23-5889df088c17"))
+  (symbol (lib_id "tzdm-minmax:C") (at 139.7 129.54 0) (unit 1)
+    (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+    (uuid "92ac0438-9b66-5389-9d37-e317774e11da")
+    (property "Reference" "C8" (at 142.24 120.65 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Value" "100n 50V X7R" (at 142.24 138.43 0) (effects (font (size 1.27 1.27)) (justify left)))
+    (property "Footprint" "tzdm-minmax:C_0603_1608Metric" (at 139.7 129.54 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Datasheet" "" (at 139.7 129.54 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "MPN" "CC0603KRX7R9BB104" (at 139.7 129.54 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Manufacturer" "YAGEO" (at 139.7 129.54 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "LCSC" "C14663" (at 139.7 129.54 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (property "Role" "U3 VEE decoupling" (at 139.7 129.54 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+    (pin "1" (uuid "57ed70b6-8922-5f0e-bed2-6dc1ad3338d2"))
+    (pin "2" (uuid "35757489-dfb7-5208-b881-c218a1cf4495"))
+    (instances
+      (project "tzdm-minmax-3u"
+      )
+      (project "tzdm-minmax-3u-core"
+        (path "/beaeef1a-23bd-5518-a242-1be14a0a3233/854c91c6-eba0-55d7-923b-de124082ed24" (reference "C8") (unit 1))
+      )
+    )
+  )
+  (global_label "GND" (shape passive) (at 139.7 125.73 90) (effects (font (size 1.27 1.27)) (justify left)) (uuid "a22bb92f-ca7b-5ef2-847f-b2633fd605f1"))
+  (global_label "VEE" (shape passive) (at 139.7 133.35 270) (effects (font (size 1.27 1.27)) (justify right)) (uuid "7d83e0e5-6bdc-5800-999a-62233440e9d1"))
+  (embedded_fonts no)
+)

@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "facts": [
+    {
+      "fact_id": "fact-pm254v-11-03-h85-manufacturer",
+      "record_id": "rec-pm254v-11-03-h85",
+      "source_id": "src-pm254v-11-03-h85-drawing",
+      "class": "PROJECT_STATE",
+      "value": "XFCN",
+      "unit": "NONE",
+      "conditions": "Title block of the distributor copy; not read on an XFCN host.",
+      "locator": "Title block row, SHEET 1/1",
+      "provenance": "UNVERIFIED",
+      "verdict": "UNSOURCED",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-pm254v-11-03-h85-exact-identity",
+      "record_id": "rec-pm254v-11-03-h85",
+      "source_id": "src-pm254v-11-03-h85-drawing",
+      "class": "PROJECT_STATE",
+      "value": "PM254V-11-03-H85: single row, 3 positions, 8.5 mm high",
+      "unit": "NONE",
+      "conditions": "Decoded from the ordering code on the series drawing.",
+      "locator": "Title block and ordering code, SHEET 1/1",
+      "provenance": "UNVERIFIED",
+      "verdict": "UNSOURCED",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-pm254v-11-03-h85-ratings",
+      "record_id": "rec-pm254v-11-03-h85",
+      "source_id": "src-pm254v-11-03-h85-drawing",
+      "class": "RECOMMENDED_OPERATION",
+      "value": {
+        "current_A": 3,
+        "temp_C": "-40..+105",
+        "withstand_VAC_1min": 600,
+        "insulation_Mohm_min": 1000,
+        "contact_mohm_max": 20
+      },
+      "unit": "A / V / C",
+      "conditions": "Series specification list; no derating curve.",
+      "locator": "SPECIFICATIONS rows 1-5, SHEET 1/1",
+      "provenance": "UNVERIFIED",
+      "verdict": "NEEDS BENCH",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-pm254v-11-03-h85-body",
+      "record_id": "rec-pm254v-11-03-h85",
+      "source_id": "src-pm254v-11-03-h85-drawing",
+      "class": "PROJECT_STATE",
+      "value": {
+        "length_mm": "8.12 +/-0.40",
+        "width_mm": 2.5,
+        "height_mm": "8.50 +/-0.15",
+        "tails_mm": "3.20 +/-0.20",
+        "pitch_mm": 2.54
+      },
+      "unit": "mm",
+      "conditions": "Dimension table row 03. The +/-0.15 on the height is the general tolerance for two decimals.",
+      "locator": "Dimension table, front and end view, SHEET 1/1",
+      "provenance": "UNVERIFIED",
+      "verdict": "NEEDS BENCH",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-pm254v-11-03-h85-land",
+      "record_id": "rec-pm254v-11-03-h85",
+      "source_id": "src-pm254v-11-03-h85-drawing",
+      "class": "PROJECT_STATE",
+      "value": {
+        "hole_mm": 1.02,
+        "pitch_mm": 2.54
+      },
+      "unit": "mm",
+      "conditions": "PCB layout figure; no tolerance is printed beside it.",
+      "locator": "PCB LAYOUT figure, SHEET 1/1",
+      "provenance": "UNVERIFIED",
+      "verdict": "NEEDS BENCH",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-pm254v-11-03-h85-lcsc-identity",
+      "record_id": "rec-pm254v-11-03-h85",
+      "source_id": "src-pm254v-11-03-h85-jlcpcb",
+      "class": "PROJECT_STATE",
+      "value": {
+        "lcsc": "C541850",
+        "manufacturer": "XFCN",
+        "mpn": "PM254V-11-03-H85",
+        "variant": "listed model PM254V-11-03-H85, brand XFCN, package Plugin,P=2.54mm; JLCPCB library Extended; stock 46416 on 2026-12-24 is a dated observation, not an allocation."
+      },
+      "unit": "NONE",
+      "conditions": "Distributor identity only; not stock allocation or assembly acceptance.",
+      "locator": "Section: public parts search row of C541850",
+      "provenance": "DISTRIBUTOR-IDENTITY",
+      "verdict": "CONFIRMED - distributor identity only",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-pm254v-11-03-h85-application",
+      "record_id": "rec-pm254v-11-03-h85",
+      "source_id": "src-pm254v-11-03-h85-project",
+      "class": "PROJECT_STATE",
+      "value": "P1 to P4 on the front of the core board, soldered from its rear. They meet the plugs of the front board. Placed as core board: P1, P2, P3, P4.",
+      "unit": "NONE",
+      "conditions": "Design choice. The simulated values are in hardware/shared/sim/results.json. No board of this design has been built.",
+      "locator": "Section LINES and sheet functions: every part of this line",
+      "provenance": "PROJECT-CHOICE",
+      "verdict": "NOT APPLICABLE",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-pm254v-11-03-h85-procurement",
+      "record_id": "rec-pm254v-11-03-h85",
+      "source_id": "src-pm254v-11-03-h85-jlcpcb",
+      "class": "PROJECT_STATE",
+      "value": "C541850: 4 per module. No parts are ordered or allocated.",
+      "unit": "NONE",
+      "conditions": "Stock is an observation, not an allocation or order. Read the listing again before an order.",
+      "locator": "Section: procurement of this line; no allocation record exists",
+      "provenance": "UNVERIFIED",
+      "verdict": "UNSOURCED",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-pm254v-11-03-h85-mechanical-fit",
+      "record_id": "rec-pm254v-11-03-h85",
+      "source_id": "src-pm254v-11-03-h85-project",
+      "class": "PROJECT_STATE",
+      "value": "Land pattern, solder joint, placement and board fit are not physically checked.",
+      "unit": "NONE",
+      "conditions": "No assembled board exists.",
+      "locator": "Section: no assembled board exists",
+      "provenance": "PROJECT-CHOICE",
+      "verdict": "NEEDS BENCH",
+      "depends_on": [],
+      "expression": ""
+    }
+  ]
+}

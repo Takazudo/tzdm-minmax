@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "pin_maps": [
+    {
+      "pin_map_id": "pinmap-cc0603krx7r9bb104",
+      "record_id": "rec-cc0603krx7r9bb104",
+      "symbol": "tzdm-minmax:C",
+      "footprint": "tzdm-minmax:C_0603_1608Metric",
+      "pins": [
+        {
+          "symbol_pin": "1",
+          "name": "1",
+          "footprint_pad": "1",
+          "function": "capacitor terminal 1",
+          "net": "core C3/C5/C7: VCC, C4/C6/C8: GND"
+        },
+        {
+          "symbol_pin": "2",
+          "name": "2",
+          "footprint_pad": "2",
+          "function": "capacitor terminal 2",
+          "net": "core C3/C5/C7: GND, C4/C6/C8: VEE"
+        }
+      ],
+      "reviewed_by": "Nets written from hardware/shared/gen/spec.py, which hardware/shared/gen/verify.py compares with kicad-cli netlist exports"
+    }
+  ]
+}

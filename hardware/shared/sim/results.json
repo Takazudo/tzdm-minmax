@@ -1,0 +1,124 @@
+{
+  "circuit_sha256": "3ae7a38a5589cbf0bf70156c3e0cb9f024b2dc1c50df1ae96b3f19e1c010ebc4",
+  "board": "tzdm-minmax-3u-core",
+  "ngspice": "42",
+  "model": {
+    "op amp": "opa4991-fit.lib: a simple model fitted to the data sheet, not a vendor model",
+    "diodes": "diodes.lib: data sheet fits"
+  },
+  "stray capacitance": "from the tracks of the core board, strays.json",
+  "model_note": "Noise, distortion and offset drift of the op amp are not in the model. 25 C, typical op amp except where a line says otherwise.",
+  "gates": {
+    "DC error of MAX and MIN, up to +/-10 V, 100 k load, 12.0 V supply, every op amp offset at its limit": {
+      "limit": "2.0 mV or less",
+      "result": "1.76 mV",
+      "status": "PASS",
+      "worst": "inputs 10 V and -10 V",
+      "without_offsets": "0.10 mV",
+      "note": "The data sheet gives the offset limit for the lower input pair, up to about 2 V below the positive rail. Between about 9.6 V and 10.6 V at a 12 V supply both pairs work and it gives no limit."
+    },
+    "Range at 12.0 V supply": {
+      "limit": "+/-10 V",
+      "result": "+/-10.9 V",
+      "status": "PASS",
+      "at_11_4_volts": "+/-10.3 V"
+    },
+    "MAX while one 5 V gate ends and the other one is on, 1 us edges": {
+      "limit": "never below 3 V",
+      "result": "4.15 V",
+      "status": "PASS",
+      "note": "If the second gate starts in the same microsecond in which the first one ends, the ideal curve itself falls to 2.5 V; simulated 1.98 V, 0.9 us below 4.5 V."
+    },
+    "MIN while only one 5 V gate is high": {
+      "limit": "never above 0.5 V",
+      "result": "0.11 V",
+      "status": "PASS",
+      "both_high": "5.00 V"
+    },
+    "Step of 0.1 V at the bus": {
+      "limit": "overshoot 40 % or less, within 1 mV after 10 us, no lasting oscillation",
+      "result": "37 %, 8.0 us, 0.012 mV left",
+      "status": "PASS",
+      "worst": "MIN at 1 V, up",
+      "at_the_jack": "41 %"
+    },
+    "Every output with 0 to 10 nF of cable": {
+      "limit": "no lasting oscillation",
+      "result": "0.000 mV left",
+      "status": "PASS",
+      "worst_overshoot": "45 %, A MIN with 10 nF",
+      "settled": "71.3 us"
+    },
+    "Loop margin of each amplifier, idle and active, outputs with 0 to 10 nF": {
+      "limit": "30 degrees at the least, 45 wanted",
+      "result": "43 degrees",
+      "status": "PASS",
+      "worst": "A MIN DRV output, 0 nF, crossover 3.89 MHz",
+      "active_cells": "45 degrees",
+      "idle_cells": "46 degrees",
+      "outputs": "43 degrees"
+    },
+    "One cable into a set, 5 V peak, 1 kHz, offsets included": {
+      "limit": "both outputs within 5 mV of the input",
+      "result": "4.21 mV",
+      "status": "PASS"
+    },
+    "One output shorted to GND": {
+      "limit": "others move 1 mV or less; 1 k below 0.25 W",
+      "result": "0.003 mV, 0.141 W",
+      "status": "PASS",
+      "current": "11.9 mA"
+    },
+    "+/-12 V into both inputs of a set, module on and off": {
+      "limit": "clamp 160 mA; op amp inputs 10 mA or less",
+      "result": "clamp 2.24 mA; source 2.24 mA per input in total",
+      "status": "PASS",
+      "on": "source 0.005 mA",
+      "note": "The unpowered op amp has no model. The current from the source flows through the 4.7 k resistor and bounds every input current."
+    },
+    "Supply current, nothing patched, op amps at their data sheet maximum at 25 C": {
+      "limit": "15 mA per rail",
+      "result": "10.3 mA",
+      "status": "PASS",
+      "typical": "8.8 mA",
+      "all_outputs_shorted_at_10_V": "57.2 mA"
+    }
+  },
+  "report": {
+    "audio error below 20 kHz against the ideal curve, MAX / MIN (dB)": {
+      "100 Hz": "-59 / -61",
+      "1000 Hz": "-48 / -50",
+      "5000 Hz": "-41 / -43"
+    }
+  },
+  "comparison with the TI model": {
+    "model": {
+      "title": "TI OPA2991 PSpice model Rev. B, one amplifier of the OPAx991 family",
+      "url": "https://www.ti.com/lit/zip/SBOMB49",
+      "zip_sha256": "52ee8d475ac133a224b4f8a782453aab9c13d9a54c639417df09a453e3ff4674",
+      "file": "opa2991.lib"
+    },
+    "results": {
+      "DC error at 10 V and -10 V, without added offsets (mV)": 0.34,
+      "MAX while one gate ends and the other one is on, lowest (V)": 4.06,
+      "MIN while only one gate is high, highest (V)": 0.12,
+      "step of 0.1 V at the bus, MAX up at 1 V: overshoot (%), settled (us)": [
+        46.0,
+        3.2
+      ],
+      "step of 0.1 V at the bus, MIN down at 1 V: overshoot (%), settled (us)": [
+        44.5,
+        1.5
+      ],
+      "output MAX with 10 nF of cable: overshoot (%), settled (us), left (mV)": [
+        47.59,
+        84.47,
+        0.0
+      ],
+      "one cable into a set, 5 V peak, 1 kHz, without added offsets (mV)": 1.24,
+      "loop margin of an active MAX cell (degrees)": "NOT RUN: longer than 60 s",
+      "loop margin of an idle MAX cell (degrees)": "NOT RUN: longer than 60 s",
+      "loop margin of the output MAX with 0 and 10 nF (degrees)": "NOT RUN: longer than 60 s"
+    }
+  }
+}

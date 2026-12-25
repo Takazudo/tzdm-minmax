@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "interactions": [
+    {
+      "interaction_id": "int-smtso30120ctj-b-joint",
+      "record_ids": [
+        "rec-smtso30120ctj-b"
+      ],
+      "fact_ids": [
+        "fact-smtso30120ctj-b-land",
+        "fact-smtso30120ctj-b-torque"
+      ],
+      "conditions": "The land is 0.2 mm smaller than the maker asks for. Pull and torque the first soldered spacers before a larger order.",
+      "verdict": "NEEDS BENCH"
+    }
+  ]
+}

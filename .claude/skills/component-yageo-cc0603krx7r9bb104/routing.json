@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "routes": [
+    {
+      "route_id": "route-cc0603krx7r9bb104",
+      "record_id": "rec-cc0603krx7r9bb104",
+      "aliases": {
+        "mpn": [
+          "CC0603KRX7R9BB104"
+        ],
+        "lcsc": [
+          "C14663"
+        ],
+        "manufacturer": [
+          "YAGEO"
+        ],
+        "function": [
+          "100 nF supply decoupling capacitor"
+        ]
+      },
+      "positive": [
+        "check CC0603KRX7R9BB104 pinout",
+        "100 nF supply decoupling capacitor CC0603KRX7R9BB104",
+        "audit C14663"
+      ],
+      "negative": [
+        "unrelated part ZZ-753365 outside this project"
+      ]
+    }
+  ]
+}

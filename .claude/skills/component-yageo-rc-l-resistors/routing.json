@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "routes": [
+    {
+      "route_id": "route-rc0603fr-072m49l",
+      "record_id": "rec-rc0603fr-072m49l",
+      "aliases": {
+        "mpn": [
+          "RC0603FR-072M49L"
+        ],
+        "lcsc": [
+          "C482797"
+        ],
+        "manufacturer": [
+          "YAGEO"
+        ],
+        "function": [
+          "input load resistor"
+        ]
+      },
+      "positive": [
+        "check RC0603FR-072M49L pinout",
+        "input load resistor RC0603FR-072M49L",
+        "audit C482797"
+      ],
+      "negative": [
+        "check unrelated part ZZ9999 pinout"
+      ]
+    },
+    {
+      "route_id": "route-rc0603fr-0722kl",
+      "record_id": "rec-rc0603fr-0722kl",
+      "aliases": {
+        "mpn": [
+          "RC0603FR-0722KL"
+        ],
+        "lcsc": [
+          "C114065"
+        ],
+        "manufacturer": [
+          "YAGEO"
+        ],
+        "function": [
+          "cell feedback and bus resistor"
+        ]
+      },
+      "positive": [
+        "check RC0603FR-0722KL pinout",
+        "cell feedback and bus resistor RC0603FR-0722KL",
+        "audit C114065"
+      ],
+      "negative": [
+        "check unrelated part ZZ9999 pinout"
+      ]
+    },
+    {
+      "route_id": "route-rc0603fr-074k7l",
+      "record_id": "rec-rc0603fr-074k7l",
+      "aliases": {
+        "mpn": [
+          "RC0603FR-074K7L"
+        ],
+        "lcsc": [
+          "C99782"
+        ],
+        "manufacturer": [
+          "YAGEO"
+        ],
+        "function": [
+          "input series and output feedback resistor"
+        ]
+      },
+      "positive": [
+        "check RC0603FR-074K7L pinout",
+        "input series and output feedback resistor RC0603FR-074K7L",
+        "audit C99782"
+      ],
+      "negative": [
+        "unrelated part ZZ-241907 outside this project"
+      ]
+    },
+    {
+      "route_id": "route-rc1206fr-071kl",
+      "record_id": "rec-rc1206fr-071kl",
+      "aliases": {
+        "mpn": [
+          "RC1206FR-071KL"
+        ],
+        "lcsc": [
+          "C131398"
+        ],
+        "manufacturer": [
+          "YAGEO"
+        ],
+        "function": [
+          "1 kOhm output series resistor"
+        ]
+      },
+      "positive": [
+        "check RC1206FR-071KL pinout",
+        "1 kOhm output series resistor RC1206FR-071KL",
+        "audit C131398"
+      ],
+      "negative": [
+        "unrelated part ZZ-903548 outside this project"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "skill": "component-ti-opa4991ipwr",
+  "records": [
+    {
+      "record_id": "rec-opa4991ipwr",
+      "line_id": "line-opa4991ipwr",
+      "kind": "standalone",
+      "parent_record_id": null,
+      "mpn": "OPA4991IPWR",
+      "manufacturer": "Texas Instruments",
+      "lcsc": "C2873620",
+      "package": "TSSOP-14 (PW)",
+      "source_ids": [
+        "src-opa4991ipwr-ds",
+        "src-opa4991ipwr-jlcpcb",
+        "src-opa4991ipwr-project"
+      ],
+      "fact_ids": [
+        "fact-opa4991ipwr-manufacturer",
+        "fact-opa4991ipwr-orderable-identity",
+        "fact-opa4991ipwr-pinout",
+        "fact-opa4991ipwr-supply-absolute",
+        "fact-opa4991ipwr-input-absolute",
+        "fact-opa4991ipwr-supply-recommended",
+        "fact-opa4991ipwr-offset-voltage",
+        "fact-opa4991ipwr-bias-current",
+        "fact-opa4991ipwr-common-mode-range",
+        "fact-opa4991ipwr-input-capacitance",
+        "fact-opa4991ipwr-dynamics",
+        "fact-opa4991ipwr-output-swing",
+        "fact-opa4991ipwr-quiescent-current",
+        "fact-opa4991ipwr-thermal-pw",
+        "fact-opa4991ipwr-package-land",
+        "fact-opa4991ipwr-lcsc-identity",
+        "fact-opa4991ipwr-rail-span",
+        "fact-opa4991ipwr-quiescent-power",
+        "fact-opa4991ipwr-application",
+        "fact-opa4991ipwr-procurement",
+        "fact-opa4991ipwr-mechanical-fit"
+      ],
+      "interaction_ids": [
+        "int-opa4991ipwr-rails",
+        "int-opa4991ipwr-cells",
+        "int-opa4991ipwr-input-current"
+      ],
+      "open_domains": [
+        "procurement",
+        "mechanical fit",
+        "project operating point"
+      ]
+    }
+  ]
+}

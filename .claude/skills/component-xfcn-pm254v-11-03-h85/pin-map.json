@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "pin_maps": [
+    {
+      "pin_map_id": "pinmap-pm254v-11-03-h85",
+      "record_id": "rec-pm254v-11-03-h85",
+      "symbol": "Conn_01x03",
+      "footprint": "PinSocket_1x03_P2.54mm_H8.5mm",
+      "pins": [
+        {
+          "symbol_pin": "1",
+          "name": "1",
+          "footprint_pad": "1",
+          "function": "position 1, meets position 1 of the plug",
+          "net": "core P1: /A_IN2, P2: /A_MIN, P3: /B_IN2, P4: /B_MAX"
+        },
+        {
+          "symbol_pin": "2",
+          "name": "2",
+          "footprint_pad": "2",
+          "function": "position 2, meets position 2 of the plug",
+          "net": "core P1: /A_IN1, P2: /A_MAX, P3: /B_IN1, P4: /B_MIN"
+        },
+        {
+          "symbol_pin": "3",
+          "name": "3",
+          "footprint_pad": "3",
+          "function": "position 3, meets position 3 of the plug",
+          "net": "core P1/P2/P3/P4: GND"
+        }
+      ],
+      "reviewed_by": "Nets written from hardware/shared/gen/spec.py, which hardware/shared/gen/verify.py compares with kicad-cli netlist exports"
+    }
+  ]
+}

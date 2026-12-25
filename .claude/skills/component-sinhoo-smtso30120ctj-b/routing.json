@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "routes": [
+    {
+      "route_id": "route-smtso30120ctj-b",
+      "record_id": "rec-smtso30120ctj-b",
+      "aliases": {
+        "mpn": [
+          "SMTSO30120CTJ-B"
+        ],
+        "lcsc": [
+          "C5138292"
+        ],
+        "manufacturer": [
+          "Sinhoo"
+        ],
+        "function": [
+          "board-to-board spacer M3, 12 mm"
+        ]
+      },
+      "positive": [
+        "check SMTSO30120CTJ-B pinout",
+        "board-to-board spacer M3, 12 mm SMTSO30120CTJ-B",
+        "audit C5138292"
+      ],
+      "negative": [
+        "check unrelated part ZZ9999 pinout"
+      ]
+    }
+  ]
+}

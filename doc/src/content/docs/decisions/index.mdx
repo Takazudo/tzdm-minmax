@@ -1,0 +1,32 @@
+---
+title: "Decisions"
+description: "Accepted choices for the MIN/MAX module and their reasons."
+sidebar_position: 1
+---
+
+## The owner's choices, 25 December 2026
+
+| Decision | Reason |
+| --- | --- |
+| Eurorack 3U, 2HP, eight jacks, two independent sets | Two complete MIN/MAX in the narrowest width |
+| Two stacked boards | Eight jacks leave no room for a circuit on one 2HP board. The stack is known from tzdm-b-mult 3U |
+| Jack names under the jacks | The owner's wish for this module. The [panel style](https://tzdm.zudolab.dev/docs/architecture/panels/) keeps them above everywhere else |
+| JLCPCB solders every part | [Rule for all modules](https://tzdm.zudolab.dev/docs/architecture/rules/#jlcpcb-assembles-everything) |
+
+## Choices of the design
+
+| Decision | Reason |
+| --- | --- |
+| **An empty input repeats the other input of its set, it is not 0 V** | Against a 0 V input, MAX would lose the lower half of a signal and MIN the upper half. One cable now gives two copies. This breaks the common rule on purpose |
+| A second diode in every cell | Without it, MAX drops to about −0.4 V when one gate hands over to another. A capacitor on the bus made the loop oscillate |
+| OPA4991 instead of the OPA4197 of the other modules | Its inputs stand a large difference, its output does not turn round, and it is cheaper and better in stock. The price is a larger offset, 0.83 mV at the most by the data sheet. So the module is not for exact pitch |
+| **47 pF in the cells, not the 22 pF of the plan** | The tracks add a few picofarads to the bus. With 22 pF a small step then overshoots by 43 %, with 47 pF by 37 %. The limit is 40 % (all simulated) |
+| **4.7 kΩ and 560 pF at the outputs, not the 10 kΩ and 1 nF of the plan** | With 10 kΩ and 1 nF, one cable of 5 V peak and 1 kHz differed by 6.7 mV between input and outputs. The limit is 5 mV; now it is 4.2 mV (simulated) |
+| 2.49 MΩ at each input | With one cable both inputs hang on it, and the load is still 1.25 MΩ |
+| 4.7 kΩ before the clamp | ±12 V at an input drives 2.2 mA into the clamp (simulated). The op amp stands 10 mA by its data sheet |
+| Parts on both sides of the core board | In a trial 12 of the small parts did not fit on one side. This needs JLCPCB's Standard assembly |
+| Four copper layers on the core board | With two layers the ground would be cut by the tracks of 47 nets. Now one whole layer is ground |
+| Jacks turned by 180 degrees against tzdm-b-mult | The names under the jacks need the first jack 15.4 mm from the top. Turned the other way, its sleeve pad would lie outside the board |
+| Rails of 0.4 mm width | Wider ones found no way between the parts. 0.4 mm carries far more than the 57 mA with all outputs shorted |
+| Shroud on the power header | It stops a shifted cable |
+| Tracks made by a program | The router of tzdm-osc finds them again after a change, and the board test compares them with the layout |

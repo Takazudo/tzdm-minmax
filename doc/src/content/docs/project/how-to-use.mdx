@@ -1,0 +1,90 @@
+---
+title: "How to use it"
+description: "Which jack is what, empty inputs, patches, accuracy, the power cable, assembly order and the first power-up."
+sidebar_position: 2
+---
+
+## Two inputs on top, MAX and MIN below them
+
+From top to bottom: `A1`, `A2`, `MAX`, `MIN`, then the same for set B. The name of each jack stands **below** the jack. Black nuts are inputs, red nuts are outputs.
+
+## An empty input repeats the other one
+
+- **One cable in a set:** MAX and MIN both give a copy of it. So one input never wins or loses against an input that is empty.
+- **No cable:** both outputs stay at 0 V.
+- **You want a fixed 0 V on one side:** put any plug into that input and leave the other end of the cable free. The plug opens the switch in the jack, and a resistor holds the input at 0 V.
+- The sets do not affect each other.
+
+## Patches
+
+| Patch | Do this | Take |
+| --- | --- | --- |
+| OR of two gates or clocks | Gates into both inputs | MAX |
+| AND of two gates | Gates into both inputs | MIN |
+| Two envelopes for one VCA | Envelopes into both inputs | MAX. The louder one wins, and the sum never gets too loud |
+| CV that never falls below a voltage | CV and an offset voltage | MAX |
+| CV that never rises above a voltage | CV and an offset voltage | MIN |
+| Rectifier, half wave | Signal into one input, a free cable into the other | MAX for the upper half, MIN for the lower half |
+| Buffered copies | One signal into one input | MAX and MIN |
+| New waveform from two oscillators | Oscillators into both inputs | MAX or MIN |
+| Highest of three signals | MAX of set A into set B, the third signal into the other input | MAX of set B |
+
+**Two gates that overlap leave no gap.** When one 5 V gate ends while the other one is high, MAX dips to 4.15 V for a moment (simulated). A gate input does not see that. If one gate ends in the very same microsecond in which the other one begins, both stand at half height for a moment, and MAX follows them: 2.0 V, back above 4.5 V within 1 µs (simulated).
+
+## How exact it is
+
+All numbers are simulated.
+
+| Signal | Error |
+| --- | --- |
+| CV, gates | 1.8 mV at the most |
+| One 5 V peak sine of 1 kHz through a set | 4.2 mV at the most |
+| Two audio signals that cross, compared with ideal curves | About −60 dB at 100 Hz, −50 dB at 1 kHz, −41 dB at 5 kHz |
+
+The audio error sits in the moment when the signals cross. It makes the corner of the waveform a little rounder. **For exact pitch the module is not suitable:** 1.8 mV are 2 cents.
+
+An input loads its source with 2.49 MΩ. With one cable in a set it is 1.25 MΩ, because both inputs then hang on it.
+
+## Never connect an external source to an output
+
+The module is protected against a short to ground, not against a hard external voltage. A supply rail of +12 V or −12 V on an output can put about 0.5 W into a 0.25 W resistor (calculated).
+
+Two outputs joined by a stackable cable drive each other. The current stays small, but the voltage is then wrong.
+
+## Fit the power cable with the power off
+
+- The red stripe goes to the **−12 V** side: pins 1 and 2, at the bottom of the installed module. The board says `RED WIRE THIS END` there.
+- The shroud of the header takes the socket in one position only.
+- A reversed supply is also blocked by a diode in each rail.
+
+## JLCPCB assembles the boards, the panel comes last
+
+Nobody has built a board yet, and the [holds](/docs/project/next-actions/#holds-before-any-prototype-order) come first.
+
+Goal: [JLCPCB assembles everything](https://tzdm.zudolab.dev/docs/architecture/rules/#jlcpcb-assembles-everything). Parts that it cannot get are on the [list in tzdm-central](https://tzdm.zudolab.dev/docs/project/hand-parts/#parts-that-do-not-fit-the-rule-yet).
+
+1. Look along the boards: every part must lie flat. Correct one that does not.
+2. Check the power header: pin 1 is at the end marked `RED WIRE THIS END`.
+3. [Put the two boards together](/docs/project/tzdm-minmax-3u/#put-the-two-boards-together).
+4. Put the panel over the threads. It lies on the steps of the jacks, 10.0 mm in front of the board. Centre the jacks in their holes, put the [washers](https://tzdm.zudolab.dev/docs/architecture/panels/#jack-holes-and-washers) on, and tighten the jack nuts.
+5. The holes are 1 mm wider than the threads: pushed fully to one side, a jack body or the board can touch a rail lip. Check that the board does not show beside the panel.
+
+## Test a new board outside the case first
+
+Use a bench supply with a current limit. Stop at the first step that fails.
+
+| Step | Do | Expect |
+| --- | --- | --- |
+| 1. Shorts, no power | Measure pins 1 and 9 of the power header P5 to ground, and VCC to VEE at the two 10 µF capacitors | No short |
+| 2. Rails | Set ±12 V, limit 50 mA. Measure VCC and VEE at the 10 µF capacitors | At least 11.4 V each way |
+| 3. Current | Read both rails with nothing patched | 11 mA or less |
+| 4. Zero | Leave all inputs empty and measure the four outputs | Within 2 mV of 0 V |
+| 5. One cable | Feed +5 V and −5 V into A1, then A2. Compare with MAX and MIN | Both within 2 mV |
+| 6. Two voltages | Put +5 V into A1 and −3 V into A2, then swap | MAX +5 V, MIN −3 V, both within 2 mV |
+| 7. Sets apart | Repeat steps 5 and 6 with set B. Watch set A | Set A stays at 0 V |
+| 8. Short | Short one output to ground while the others carry 5 V | The others stay within 1 mV |
+| 9. Handover | Two overlapping 5 V gates: one ends while the other is high. Watch MAX on an oscilloscope | Never below 3 V |
+| 10. Stability | Watch each output with a long cable attached, also with 10 nF to ground | Ringing dies out, no lasting oscillation |
+| 11. Rectifier | 1 kHz sine into A1, a free cable in A2 | Clean half waves, no spikes at the crossing |
+
+Steps 4 to 8 need a meter that resolves 0.1 mV.

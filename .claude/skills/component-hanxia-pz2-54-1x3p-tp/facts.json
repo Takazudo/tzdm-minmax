@@ -1,0 +1,170 @@
+{
+  "schema_version": 1,
+  "facts": [
+    {
+      "fact_id": "fact-hx-pz2-54-1x3p-tp-yq-manufacturer",
+      "record_id": "rec-hx-pz2-54-1x3p-tp-yq",
+      "source_id": "src-hx-pz2-54-1x3p-tp-yq-drawing",
+      "class": "PROJECT_STATE",
+      "value": "hanxia",
+      "unit": "NONE",
+      "conditions": "Logo in the title block of the distributor copy; not read on a hanxia host.",
+      "locator": "Title block row, PAGE 1/1",
+      "provenance": "UNVERIFIED",
+      "verdict": "UNSOURCED",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-hx-pz2-54-1x3p-tp-yq-exact-identity",
+      "record_id": "rec-hx-pz2-54-1x3p-tp-yq",
+      "source_id": "src-hx-pz2-54-1x3p-tp-yq-drawing",
+      "class": "PROJECT_STATE",
+      "value": "HX PZ2.54-1x3P TP-YQ: 3 positions, type A feet",
+      "unit": "NONE",
+      "conditions": "The drawing names the exact part and frames type A and the row for 3 positions.",
+      "locator": "Title block and dimension table row 3, PAGE 1/1",
+      "provenance": "UNVERIFIED",
+      "verdict": "UNSOURCED",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-hx-pz2-54-1x3p-tp-yq-ratings",
+      "record_id": "rec-hx-pz2-54-1x3p-tp-yq",
+      "source_id": "src-hx-pz2-54-1x3p-tp-yq-drawing",
+      "class": "RECOMMENDED_OPERATION",
+      "value": {
+        "current_A": 3,
+        "temp_C": "-40..+105",
+        "withstand_VAC": 1000,
+        "insulation_Mohm_min": 1000,
+        "contact_mohm_max": 20,
+        "solder": "240 C for 30-60 s; 260 C for 5 s"
+      },
+      "unit": "A / V / C",
+      "conditions": "Specification list; no derating curve.",
+      "locator": "SPECIFICATIONS rows, PAGE 1/1",
+      "provenance": "UNVERIFIED",
+      "verdict": "NEEDS BENCH",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-hx-pz2-54-1x3p-tp-yq-body",
+      "record_id": "rec-hx-pz2-54-1x3p-tp-yq",
+      "source_id": "src-hx-pz2-54-1x3p-tp-yq-drawing",
+      "class": "PROJECT_STATE",
+      "value": {
+        "length_mm": 7.62,
+        "width_mm": 2.5,
+        "insulator_mm": 2.5,
+        "top_of_insulator_mm": "3.20 +/-0.2",
+        "pins_above_insulator_mm": "6.00 +/-0.2",
+        "over_feet_mm": "5.00 +/-0.25",
+        "contact_square_mm": 0.64
+      },
+      "unit": "mm",
+      "conditions": "The insulator does not lie on the board: its feet hold it about 0.7 above. Take 3.20, not 2.50, for the height of a stack.",
+      "locator": "Side and front view figures, PAGE 1/1",
+      "provenance": "UNVERIFIED",
+      "verdict": "NEEDS BENCH",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-hx-pz2-54-1x3p-tp-yq-land",
+      "record_id": "rec-hx-pz2-54-1x3p-tp-yq",
+      "source_id": "src-hx-pz2-54-1x3p-tp-yq-drawing",
+      "class": "PROJECT_STATE",
+      "value": {
+        "pad_mm": "1.02 x 3.20",
+        "over_rows_mm": 6.4,
+        "pitch_mm": 2.54,
+        "rows": "pins 1 and 3 on one side, pin 2 on the other"
+      },
+      "unit": "mm",
+      "conditions": "Recommended layout of type A, top view, tolerance +/-0.05. The header has no pin mark; a part turned by 180 degrees fits the same land.",
+      "locator": "RECOMMEND P.C.B LAYOUT figure of type A, PAGE 1/1",
+      "provenance": "UNVERIFIED",
+      "verdict": "NEEDS BENCH",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-hx-pz2-54-1x3p-tp-yq-stack-height",
+      "record_id": "rec-hx-pz2-54-1x3p-tp-yq",
+      "source_id": "src-hx-pz2-54-1x3p-tp-yq-drawing",
+      "class": "PROJECT_STATE",
+      "value": "3.20 + 8.50 = 11.70 with the socket PM254V-11-03-H85, so spacers of 12.0 leave 0.30. An 11.0 spacer would be too short.",
+      "unit": "NONE",
+      "conditions": "Sum of two drawings of different makers. Tolerances +/-0.13, +/-0.20 and +/-0.15 leave 0.02 as root sum of squares and take 0.18 too much at the worst case.",
+      "locator": "Side view figure, PAGE 1/1",
+      "provenance": "UNVERIFIED",
+      "verdict": "NEEDS BENCH",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-hx-pz2-54-1x3p-tp-yq-lcsc-identity",
+      "record_id": "rec-hx-pz2-54-1x3p-tp-yq",
+      "source_id": "src-hx-pz2-54-1x3p-tp-yq-jlcpcb",
+      "class": "PROJECT_STATE",
+      "value": {
+        "lcsc": "C41417360",
+        "manufacturer": "hanxia",
+        "mpn": "HX PZ2.54-1x3P TP-YQ",
+        "variant": "listed model HX PZ2.54-1x3P TP-YQ, brand hanxia, package SMD,P=2.54mm(Staggered pins); JLCPCB library Extended; stock 35790 on 2026-12-24 is a dated observation, not an allocation."
+      },
+      "unit": "NONE",
+      "conditions": "Distributor identity only; not stock allocation or assembly acceptance.",
+      "locator": "Section: public parts search row of C41417360",
+      "provenance": "DISTRIBUTOR-IDENTITY",
+      "verdict": "CONFIRMED - distributor identity only",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-hx-pz2-54-1x3p-tp-yq-application",
+      "record_id": "rec-hx-pz2-54-1x3p-tp-yq",
+      "source_id": "src-hx-pz2-54-1x3p-tp-yq-project",
+      "class": "PROJECT_STATE",
+      "value": "P1 to P4 on the rear of the front board carry the 8 jack tips and ground to the core board. Placed as front board: P1, P2, P3, P4.",
+      "unit": "NONE",
+      "conditions": "Design choice. The simulated values are in hardware/shared/sim/results.json. No board of this design has been built.",
+      "locator": "Section LINES and sheet functions: every part of this line",
+      "provenance": "PROJECT-CHOICE",
+      "verdict": "NOT APPLICABLE",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-hx-pz2-54-1x3p-tp-yq-procurement",
+      "record_id": "rec-hx-pz2-54-1x3p-tp-yq",
+      "source_id": "src-hx-pz2-54-1x3p-tp-yq-jlcpcb",
+      "class": "PROJECT_STATE",
+      "value": "C41417360: 4 per module. No parts are ordered or allocated.",
+      "unit": "NONE",
+      "conditions": "Stock is an observation, not an allocation or order. Read the listing again before an order.",
+      "locator": "Section: procurement of this line; no allocation record exists",
+      "provenance": "UNVERIFIED",
+      "verdict": "UNSOURCED",
+      "depends_on": [],
+      "expression": ""
+    },
+    {
+      "fact_id": "fact-hx-pz2-54-1x3p-tp-yq-mechanical-fit",
+      "record_id": "rec-hx-pz2-54-1x3p-tp-yq",
+      "source_id": "src-hx-pz2-54-1x3p-tp-yq-project",
+      "class": "PROJECT_STATE",
+      "value": "Land pattern, solder joint, placement and board fit are not physically checked.",
+      "unit": "NONE",
+      "conditions": "No assembled board exists.",
+      "locator": "Section: no assembled board exists",
+      "provenance": "PROJECT-CHOICE",
+      "verdict": "NEEDS BENCH",
+      "depends_on": [],
+      "expression": ""
+    }
+  ]
+}

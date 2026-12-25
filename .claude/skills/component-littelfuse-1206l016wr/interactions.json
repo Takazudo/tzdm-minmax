@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "interactions": [
+    {
+      "interaction_id": "int-1206l016wr-rail",
+      "record_ids": [
+        "rec-littelfuse-1206l016wr"
+      ],
+      "fact_ids": [
+        "fact-1206l016wr-current",
+        "fact-1206l016wr-resistance",
+        "fact-1206l016wr-limits"
+      ],
+      "conditions": "One fuse per rail after the Schottky diode. The simulation gives 10.3 mA per rail with the op amps at their data sheet maximum, which drops at most 46 mV, and 57 mA with all four outputs shorted at 10 V (hardware/shared/sim/results.json): below the 0.12 A hold current at 50 C. The fuse acts on faults after it, not on a shifted power cable.",
+      "verdict": "NEEDS BENCH"
+    }
+  ]
+}

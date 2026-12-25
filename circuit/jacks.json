@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "module": "tzdm-minmax",
+  "jacks": {
+    "A1": {"direction": "in", "kinds": ["audio", "cv", "gate"], "ohm": 1230000.0, "safe_v": [-12, 12], "clean_v": 10, "sheet": "", "settings": {}},
+    "A2": {"direction": "in", "kinds": ["audio", "cv", "gate"], "ohm": 1230000.0, "safe_v": [-12, 12], "clean_v": 10, "sheet": "", "settings": {}},
+    "A MAX": {"direction": "out", "kinds": ["audio", "cv", "gate"], "ohm": 7, "volts": [-10, 10], "sheet": "", "settings": {}},
+    "A MIN": {"direction": "out", "kinds": ["audio", "cv", "gate"], "ohm": 7, "volts": [-10, 10], "sheet": "", "settings": {}},
+    "B1": {"direction": "in", "kinds": ["audio", "cv", "gate"], "ohm": 1230000.0, "safe_v": [-12, 12], "clean_v": 10, "sheet": "", "settings": {}},
+    "B2": {"direction": "in", "kinds": ["audio", "cv", "gate"], "ohm": 1230000.0, "safe_v": [-12, 12], "clean_v": 10, "sheet": "", "settings": {}},
+    "B MAX": {"direction": "out", "kinds": ["audio", "cv", "gate"], "ohm": 7, "volts": [-10, 10], "sheet": "", "settings": {}},
+    "B MIN": {"direction": "out", "kinds": ["audio", "cv", "gate"], "ohm": 7, "volts": [-10, 10], "sheet": "", "settings": {}}
+  }
+}

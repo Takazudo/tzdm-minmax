@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "pin_maps": [
+    {
+      "pin_map_id": "pinmap-opa4991ipwr",
+      "record_id": "rec-opa4991ipwr",
+      "symbol": "OPA4991IPWR",
+      "footprint": "TSSOP-14_4.4x5mm_P0.65mm",
+      "pins": [
+        {
+          "symbol_pin": "1",
+          "name": "OUT1",
+          "footprint_pad": "1",
+          "function": "OUT1 (TI PW pin 1)",
+          "net": "core U1: /A/MIN1_O, U2: /A/MIN_DRV, U3: /B/MAX1_O"
+        },
+        {
+          "symbol_pin": "2",
+          "name": "IN1-",
+          "footprint_pad": "2",
+          "function": "IN1- (TI PW pin 2)",
+          "net": "core U1: /A/MIN1_FB, U2: /A/MIN_SNS, U3: /B/MAX1_FB"
+        },
+        {
+          "symbol_pin": "3",
+          "name": "IN1+",
+          "footprint_pad": "3",
+          "function": "IN1+ (TI PW pin 3)",
+          "net": "core U1: /A/N1, U2: /A/MIN_BUS, U3: /B/N1"
+        },
+        {
+          "symbol_pin": "4",
+          "name": "V+",
+          "footprint_pad": "4",
+          "function": "V+ (TI PW pin 4)",
+          "net": "core U1/U2/U3: VCC"
+        },
+        {
+          "symbol_pin": "5",
+          "name": "IN2+",
+          "footprint_pad": "5",
+          "function": "IN2+ (TI PW pin 5)",
+          "net": "core U1: /A/N2, U2: /B/MAX_BUS, U3: /B/N2"
+        },
+        {
+          "symbol_pin": "6",
+          "name": "IN2-",
+          "footprint_pad": "6",
+          "function": "IN2- (TI PW pin 6)",
+          "net": "core U1: /A/MIN2_FB, U2: /B/MAX_SNS, U3: /B/MAX2_FB"
+        },
+        {
+          "symbol_pin": "7",
+          "name": "OUT2",
+          "footprint_pad": "7",
+          "function": "OUT2 (TI PW pin 7)",
+          "net": "core U1: /A/MIN2_O, U2: /B/MAX_DRV, U3: /B/MAX2_O"
+        },
+        {
+          "symbol_pin": "8",
+          "name": "OUT3",
+          "footprint_pad": "8",
+          "function": "OUT3 (TI PW pin 8)",
+          "net": "core U1: /A/MAX1_O, U2: /B/MIN_DRV, U3: /B/MIN1_O"
+        },
+        {
+          "symbol_pin": "9",
+          "name": "IN3-",
+          "footprint_pad": "9",
+          "function": "IN3- (TI PW pin 9)",
+          "net": "core U1: /A/MAX1_FB, U2: /B/MIN_SNS, U3: /B/MIN1_FB"
+        },
+        {
+          "symbol_pin": "10",
+          "name": "IN3+",
+          "footprint_pad": "10",
+          "function": "IN3+ (TI PW pin 10)",
+          "net": "core U1: /A/N1, U2: /B/MIN_BUS, U3: /B/N1"
+        },
+        {
+          "symbol_pin": "11",
+          "name": "V-",
+          "footprint_pad": "11",
+          "function": "V- (TI PW pin 11)",
+          "net": "core U1/U2/U3: VEE"
+        },
+        {
+          "symbol_pin": "12",
+          "name": "IN4+",
+          "footprint_pad": "12",
+          "function": "IN4+ (TI PW pin 12)",
+          "net": "core U1: /A/N2, U2: /A/MAX_BUS, U3: /B/N2"
+        },
+        {
+          "symbol_pin": "13",
+          "name": "IN4-",
+          "footprint_pad": "13",
+          "function": "IN4- (TI PW pin 13)",
+          "net": "core U1: /A/MAX2_FB, U2: /A/MAX_SNS, U3: /B/MIN2_FB"
+        },
+        {
+          "symbol_pin": "14",
+          "name": "OUT4",
+          "footprint_pad": "14",
+          "function": "OUT4 (TI PW pin 14)",
+          "net": "core U1: /A/MAX2_O, U2: /A/MAX_DRV, U3: /B/MIN2_O"
+        }
+      ],
+      "reviewed_by": "Nets written from hardware/shared/gen/spec.py, which hardware/shared/gen/verify.py compares with kicad-cli netlist exports"
+    }
+  ]
+}

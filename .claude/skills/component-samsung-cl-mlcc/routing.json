@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "routes": [
+    {
+      "route_id": "route-cl31a106kbhnnne",
+      "record_id": "rec-cl31a106kbhnnne",
+      "aliases": {
+        "mpn": [
+          "CL31A106KBHNNNE"
+        ],
+        "lcsc": [
+          "C13585"
+        ],
+        "manufacturer": [
+          "Samsung Electro-Mechanics"
+        ],
+        "function": [
+          "10 uF rail bulk capacitor"
+        ]
+      },
+      "positive": [
+        "check CL31A106KBHNNNE pinout",
+        "10 uF rail bulk capacitor CL31A106KBHNNNE",
+        "audit C13585"
+      ],
+      "negative": [
+        "unrelated part ZZ-395555 outside this project"
+      ]
+    }
+  ]
+}

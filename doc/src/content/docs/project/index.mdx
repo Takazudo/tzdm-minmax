@@ -1,0 +1,44 @@
+---
+title: "Two sets of MIN and MAX"
+description: "Eurorack 3U, 2HP: each set gives the higher and the lower of two voltages at every moment. Digital design complete, on physical hold."
+sidebar_position: 1
+---
+
+Takazudo Modular (tzdm) MIN/MAX. Each set has two inputs. **MAX** gives the higher voltage of the two at every moment, **MIN** the lower one. Two sets fit into 2HP and share only the power.
+
+**The [tzdm hub](https://tzdm.zudolab.dev/docs/project/) comes first:** it has all modules, their [shared parts](https://tzdm.zudolab.dev/docs/project/catalog/), [shared circuits](https://tzdm.zudolab.dev/docs/architecture/shared-circuits/) and [common rules](https://tzdm.zudolab.dev/docs/architecture/rules/). This site covers only tzdm-minmax.
+
+The digital design is complete. **Physical hold:** nothing is ordered, built or measured.
+
+## What it does with two signals
+
+| You patch | MAX gives | MIN gives |
+| --- | --- | --- |
+| Two gates | OR: high while either gate is high | AND: high only while both are high |
+| Two envelopes or CVs | the higher one | the lower one |
+| One CV and a fixed voltage | the CV, never below the fixed voltage | the CV, never above it |
+| One audio signal and 0 V | its upper half | its lower half |
+| One cable only | a copy | a copy |
+
+Read [how to use it](/docs/project/how-to-use/) for the patches.
+
+## One module at a glance
+
+| | [tzdm-minmax-3u](/docs/project/tzdm-minmax-3u/) |
+| --- | --- |
+| Format and width | Eurorack 3U, 2HP |
+| Set A | IN J1 and J2, MAX J3, MIN J4 |
+| Set B | IN J5 and J6, MAX J7, MIN J8 |
+| Panel | 9.80 × 128.50 mm |
+| Boards | Two behind each other, 9.4 × 109.8 mm. Front board 2 layers, core board 4 layers |
+| Depth behind the panel, with a power cable | About 53 mm (calculated) |
+| Power | 10-pin Eurorack header with a shroud, ±12 V |
+| Current per rail, nothing patched | 8.8 mA typical, 10.3 mA at the most (simulated) |
+| Range | ±10 V. The simulated limit is ±10.9 V at a 12.0 V supply and ±10.3 V at 11.4 V |
+| Parts | [14](/docs/project/tzdm-minmax-3u/bom/) on the front board, [72](/docs/project/tzdm-minmax-3u/core-bom/) on the core board |
+
+## Not for exact pitch
+
+An output may differ from its input by 1.8 mV (simulated, with every op amp offset at its data sheet limit). At 1 V per octave that is 2 cents. For copies of a pitch CV take [tzdm-b-mult](https://github.com/Takazudo/tzdm-b-mult).
+
+Read [next actions](/docs/project/next-actions/) before you order anything.

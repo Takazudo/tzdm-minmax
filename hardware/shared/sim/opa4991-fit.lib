@@ -1,0 +1,26 @@
+* OPA4991: a simple model fitted to the TI data sheet SBOS969F (typical values at 25 C). Not a vendor model.
+* Bandwidth 4.5 MHz, slew rate 21 V/us, phase margin 60 degrees at gain 1 (second pole T2), recovery from saturation 0.4 us,
+* small-signal output impedance 525 ohm, limit at the pin 25 ohm from the rail (0.25 V at 2 k and 40 V supply),
+* input capacitance 9 pF between the inputs and 1 pF from each to ground, supply current IQ per amplifier.
+* Not in it: noise, distortion of the amplifier itself, the change of offset near the positive rail, temperature.
+.subckt OPA4991_FIT p m vcc vee o PARAMS: GBW=4.5Meg SR=21 ZO=525 TOR=0.4 T2=20n IQ=560u
+B1 0 c I={SR*1u}*tanh(6.2832*{GBW}*V(p,m)*1p/({SR}*1u))
+CC c 0 1p
+RC c 0 5e11
+D1 c h DLIM
+D2 l c DLIM
+BH h 0 V=V(vcc)+{SR*TOR}
+BL l 0 V=V(vee)-{SR*TOR}
+B2 a 0 V=min(max(V(c),V(vee)+0.05+V(d,s)*(1-25/{ZO})),V(vcc)-0.05+V(d,s)*(1-25/{ZO}))
+RA a b 1k
+CA b 0 {T2/1k}
+E1 d 0 b 0 1
+RO d s {ZO}
+VS s o DC 0
+BP vcc 0 I={IQ}+max(i(VS),0)
+BN 0 vee I={IQ}+max(-i(VS),0)
+CD p m 9p
+CP p 0 1p
+CM m 0 1p
+.model DLIM D(IS=1e-14 N=0.05)
+.ends

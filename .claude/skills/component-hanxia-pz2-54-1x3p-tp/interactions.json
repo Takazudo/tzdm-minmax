@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "interactions": [
+    {
+      "interaction_id": "int-hx-pz2-54-1x3p-tp-yq-mated-pair",
+      "record_ids": [
+        "rec-hx-pz2-54-1x3p-tp-yq"
+      ],
+      "fact_ids": [
+        "fact-hx-pz2-54-1x3p-tp-yq-body",
+        "fact-hx-pz2-54-1x3p-tp-yq-stack-height"
+      ],
+      "conditions": "Plug and socket come from different makers. Measure the first mated pair: the insulators must not touch before the spacers are tight.",
+      "verdict": "NEEDS BENCH"
+    }
+  ]
+}

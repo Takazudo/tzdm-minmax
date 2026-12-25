@@ -1,0 +1,32 @@
+---
+title: "Next actions"
+description: "What is done, what is open, and what holds a prototype order."
+sidebar_position: 5
+---
+
+## The digital design is complete
+
+Circuit, simulation, two boards, panel, 3D model, parts lists and checks are in the repository. The [build epic](https://github.com/Takazudo/tzdm-minmax/issues/1) has the record.
+
+**This site is not live yet.** The owner has to set up the Worker, its domain, the GitHub environment and one variable: [the table](https://github.com/Takazudo/tzdm-minmax/blob/main/circuit/WORKFLOW.md#deployment).
+
+## Holds before any prototype order
+
+The [holds of all modules](https://tzdm.zudolab.dev/docs/verification/holds/) are combined on the tzdm hub, because one measurement often settles several modules.
+
+| Hold | Settled by |
+| --- | --- |
+| Jack holes come from a drawing only | Try one real jack in the holes |
+| Only 0.43 mm between a spacer and the solder joint of a jack | Solder one board and look at the joints |
+| Plug and socket between the boards come from different makers, and only 0.30 mm of air is planned between their bodies | Push one pair together and measure it before the boards are ordered |
+| The land of the soldered spacers is 6.0 mm wide, the maker asks for 6.2 mm | Tighten and pull the first soldered spacers |
+| **Both boards are only 9.4 mm wide, and the core board has parts on both sides.** By JLCPCB's page, two-sided boards need its Standard assembly, and a board or panel of at least 70 × 70 mm with edge rails | Make a panel of several boards. Its part pages say that jacks, sockets and header are soldered by hand; ask whether that works beside the small parts on the rear |
+| The pin numbers of the input clamp BAV199-7-F are not printed in its data sheet | Check one part with a meter |
+| The op amp model is fitted to the data sheet. TI's own model shows more overshoot, and three of its loop runs did not finish | Test steps 9 and 10 on the first board |
+| Plug and screw head sizes have no source; the checks use trial values | Measure the supplied hardware |
+| The mated height of the power cable is estimated | Measure a cable on the header |
+| The fuse data sheet was read from a distributor copy only | Read the Littelfuse original |
+| Rotations in the placement files are KiCad's | Compare with the assembly house's preview |
+| Panel: 0.90 mm of metal beside the screw slots, print and tolerances are not confirmed | [Settle with a panel maker](https://tzdm.zudolab.dev/docs/architecture/panels/#open-before-a-panel-is-ordered) |
+
+The [stock snapshot](/docs/project/parts-stock/) shows that every line was available. The [first power-up](/docs/project/how-to-use/#test-a-new-board-outside-the-case-first) lists the bench tests.

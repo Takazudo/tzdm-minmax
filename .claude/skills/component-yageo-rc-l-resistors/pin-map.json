@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "pin_maps": [
+    {
+      "pin_map_id": "pinmap-rc0603fr-072m49l",
+      "record_id": "rec-rc0603fr-072m49l",
+      "symbol": "R",
+      "footprint": "R_0603_1608Metric",
+      "pins": [
+        {
+          "symbol_pin": "1",
+          "name": "1",
+          "footprint_pad": "1",
+          "function": "terminal, no polarity",
+          "net": "core R1: /A_IN1, R2: /A_IN2, R15: /B_IN1, R16: /B_IN2"
+        },
+        {
+          "symbol_pin": "2",
+          "name": "2",
+          "footprint_pad": "2",
+          "function": "terminal, no polarity",
+          "net": "core R1/R2/R15/R16: GND"
+        }
+      ],
+      "reviewed_by": "Nets written from hardware/shared/gen/spec.py, which hardware/shared/gen/verify.py compares with kicad-cli netlist exports"
+    },
+    {
+      "pin_map_id": "pinmap-rc0603fr-0722kl",
+      "record_id": "rec-rc0603fr-0722kl",
+      "symbol": "R",
+      "footprint": "R_0603_1608Metric",
+      "pins": [
+        {
+          "symbol_pin": "1",
+          "name": "1",
+          "footprint_pad": "1",
+          "function": "terminal, no polarity",
+          "net": "core R5/R6/R9: /A/MAX_BUS, R7/R8/R10: /A/MIN_BUS, R19/R20/R23: /B/MAX_BUS, R21/R22/R24: /B/MIN_BUS"
+        },
+        {
+          "symbol_pin": "2",
+          "name": "2",
+          "footprint_pad": "2",
+          "function": "terminal, no polarity",
+          "net": "core R5: /A/MAX1_FB, R6: /A/MAX2_FB, R7: /A/MIN1_FB, R8: /A/MIN2_FB, R9/R23: VEE, R10/R24: VCC, R19: /B/MAX1_FB, R20: /B/MAX2_FB, R21: /B/MIN1_FB, R22: /B/MIN2_FB"
+        }
+      ],
+      "reviewed_by": "Nets written from hardware/shared/gen/spec.py, which hardware/shared/gen/verify.py compares with kicad-cli netlist exports"
+    },
+    {
+      "pin_map_id": "pinmap-rc0603fr-074k7l",
+      "record_id": "rec-rc0603fr-074k7l",
+      "symbol": "tzdm-minmax:R",
+      "footprint": "tzdm-minmax:R_0603_1608Metric",
+      "pins": [
+        {
+          "symbol_pin": "1",
+          "name": "1",
+          "footprint_pad": "1",
+          "function": "resistor terminal 1",
+          "net": "core R3: /A_IN1, R4: /A_IN2, R13: /A_MAX, R14: /A_MIN, R17: /B_IN1, R18: /B_IN2, R27: /B_MAX, R28: /B_MIN"
+        },
+        {
+          "symbol_pin": "2",
+          "name": "2",
+          "footprint_pad": "2",
+          "function": "resistor terminal 2",
+          "net": "core R3: /A/N1, R4: /A/N2, R13: /A/MAX_SNS, R14: /A/MIN_SNS, R17: /B/N1, R18: /B/N2, R27: /B/MAX_SNS, R28: /B/MIN_SNS"
+        }
+      ],
+      "reviewed_by": "Nets written from hardware/shared/gen/spec.py, which hardware/shared/gen/verify.py compares with kicad-cli netlist exports"
+    },
+    {
+      "pin_map_id": "pinmap-rc1206fr-071kl",
+      "record_id": "rec-rc1206fr-071kl",
+      "symbol": "tzdm-minmax:R",
+      "footprint": "tzdm-minmax:R_1206_3216Metric",
+      "pins": [
+        {
+          "symbol_pin": "1",
+          "name": "1",
+          "footprint_pad": "1",
+          "function": "resistor terminal 1",
+          "net": "core R11: /A/MAX_DRV, R12: /A/MIN_DRV, R25: /B/MAX_DRV, R26: /B/MIN_DRV"
+        },
+        {
+          "symbol_pin": "2",
+          "name": "2",
+          "footprint_pad": "2",
+          "function": "resistor terminal 2",
+          "net": "core R11: /A_MAX, R12: /A_MIN, R25: /B_MAX, R26: /B_MIN"
+        }
+      ],
+      "reviewed_by": "Nets written from hardware/shared/gen/spec.py, which hardware/shared/gen/verify.py compares with kicad-cli netlist exports"
+    }
+  ]
+}

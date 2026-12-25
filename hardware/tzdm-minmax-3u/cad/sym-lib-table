@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "tzdm-minmax") (type "KiCad") (uri "${KIPRJMOD}/../../shared/lib/tzdm-minmax.kicad_sym") (options "") (descr "Shared library"))
+)

@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="496" height="1102.4" viewBox="0 0 62 137.8">
+<style>text{font:1.8px sans-serif;fill:#111}.note{font-size:1.4px}.ref{font-size:2px;font-weight:bold;text-anchor:middle;paint-order:stroke;stroke:#fff;stroke-width:.35}.small{font-size:1px;stroke-width:.25}rect,circle{fill:none;stroke:#111;stroke-width:.1}.edge{stroke-width:.25}.hidden{stroke-dasharray:.6 .4;stroke:#777}.pad{fill:#fff}.mark{fill:#111}</style>
+<rect width="100%" height="100%" style="fill:#fff;stroke:none"/>
+<text x="6" y="10">Front</text>
+<rect x="6" y="12" width="9.4" height="109.8" class="edge"/>
+<rect x="6.2" y="12.35" width="9" height="10.5" class="body"/>
+<circle cx="10.7" cy="18.05" r="3" class="body"/>
+<rect x="9.75" y="23.45" width="1.9" height="1.7" class="pad"/>
+<circle cx="10.7" cy="21.55" r="1" class="pad"/>
+<circle cx="10.7" cy="13.55" r="1" class="pad mark"/>
+<rect x="6.2" y="26.03" width="9" height="10.5" class="body"/>
+<circle cx="10.7" cy="31.73" r="3" class="body"/>
+<rect x="9.75" y="37.13" width="1.9" height="1.7" class="pad"/>
+<circle cx="10.7" cy="35.23" r="1" class="pad"/>
+<circle cx="10.7" cy="27.23" r="1" class="pad mark"/>
+<rect x="6.2" y="39.71" width="9" height="10.5" class="body"/>
+<circle cx="10.7" cy="45.41" r="3" class="body"/>
+<rect x="9.75" y="50.81" width="1.9" height="1.7" class="pad"/>
+<circle cx="10.7" cy="48.91" r="1" class="pad"/>
+<circle cx="10.7" cy="40.91" r="1" class="pad mark"/>
+<rect x="6.2" y="53.39" width="9" height="10.5" class="body"/>
+<circle cx="10.7" cy="59.09" r="3" class="body"/>
+<rect x="9.75" y="64.49" width="1.9" height="1.7" class="pad"/>
+<circle cx="10.7" cy="62.59" r="1" class="pad"/>
+<circle cx="10.7" cy="54.59" r="1" class="pad mark"/>
+<rect x="6.2" y="67.07" width="9" height="10.5" class="body"/>
+<circle cx="10.7" cy="72.77" r="3" class="body"/>
+<rect x="9.75" y="78.17" width="1.9" height="1.7" class="pad"/>
+<circle cx="10.7" cy="76.27" r="1" class="pad"/>
+<circle cx="10.7" cy="68.27" r="1" class="pad mark"/>
+<rect x="6.2" y="80.75" width="9" height="10.5" class="body"/>
+<circle cx="10.7" cy="86.45" r="3" class="body"/>
+<rect x="9.75" y="91.85" width="1.9" height="1.7" class="pad"/>
+<circle cx="10.7" cy="89.95" r="1" class="pad"/>
+<circle cx="10.7" cy="81.95" r="1" class="pad mark"/>
+<rect x="6.2" y="94.43" width="9" height="10.5" class="body"/>
+<circle cx="10.7" cy="100.13" r="3" class="body"/>
+<rect x="9.75" y="105.53" width="1.9" height="1.7" class="pad"/>
+<circle cx="10.7" cy="103.63" r="1" class="pad"/>
+<circle cx="10.7" cy="95.63" r="1" class="pad mark"/>
+<rect x="6.2" y="108.11" width="9" height="10.5" class="body"/>
+<circle cx="10.7" cy="113.81" r="3" class="body"/>
+<rect x="9.75" y="119.21" width="1.9" height="1.7" class="pad"/>
+<circle cx="10.7" cy="117.31" r="1" class="pad"/>
+<circle cx="10.7" cy="109.31" r="1" class="pad mark"/>
+<circle cx="12" cy="31.23" r="2.78" class="hidden"/>
+<circle cx="12" cy="31.23" r="3" class="pad mark"/>
+<circle cx="12" cy="85.95" r="2.78" class="hidden"/>
+<circle cx="12" cy="85.95" r="3" class="pad mark"/>
+<text x="10.7" y="18.3" class="ref">J1</text>
+<text x="10.7" y="31.98" class="ref">J2</text>
+<text x="10.7" y="45.66" class="ref">J3</text>
+<text x="10.7" y="59.34" class="ref">J4</text>
+<text x="10.7" y="73.02" class="ref">J5</text>
+<text x="10.7" y="86.7" class="ref">J6</text>
+<text x="10.7" y="100.38" class="ref">J7</text>
+<text x="10.7" y="114.06" class="ref">J8</text>
+<text x="29.4" y="10">Rear</text>
+<rect x="29.4" y="12" width="9.4" height="109.8" class="edge"/>
+<rect x="29.6" y="12.35" width="9" height="10.5" class="hidden"/>
+<rect x="33.15" y="23.45" width="1.9" height="1.7" class="pad"/>
+<circle cx="34.1" cy="21.55" r="1" class="pad"/>
+<circle cx="34.1" cy="13.55" r="1" class="pad mark"/>
+<rect x="29.6" y="26.03" width="9" height="10.5" class="hidden"/>
+<rect x="33.15" y="37.13" width="1.9" height="1.7" class="pad"/>
+<circle cx="34.1" cy="35.23" r="1" class="pad"/>
+<circle cx="34.1" cy="27.23" r="1" class="pad mark"/>
+<rect x="29.6" y="39.71" width="9" height="10.5" class="hidden"/>
+<rect x="33.15" y="50.81" width="1.9" height="1.7" class="pad"/>
+<circle cx="34.1" cy="48.91" r="1" class="pad"/>
+<circle cx="34.1" cy="40.91" r="1" class="pad mark"/>
+<rect x="29.6" y="53.39" width="9" height="10.5" class="hidden"/>
+<rect x="33.15" y="64.49" width="1.9" height="1.7" class="pad"/>
+<circle cx="34.1" cy="62.59" r="1" class="pad"/>
+<circle cx="34.1" cy="54.59" r="1" class="pad mark"/>
+<rect x="29.6" y="67.07" width="9" height="10.5" class="hidden"/>
+<rect x="33.15" y="78.17" width="1.9" height="1.7" class="pad"/>
+<circle cx="34.1" cy="76.27" r="1" class="pad"/>
+<circle cx="34.1" cy="68.27" r="1" class="pad mark"/>
+<rect x="29.6" y="80.75" width="9" height="10.5" class="hidden"/>
+<rect x="33.15" y="91.85" width="1.9" height="1.7" class="pad"/>
+<circle cx="34.1" cy="89.95" r="1" class="pad"/>
+<circle cx="34.1" cy="81.95" r="1" class="pad mark"/>
+<rect x="29.6" y="94.43" width="9" height="10.5" class="hidden"/>
+<rect x="33.15" y="105.53" width="1.9" height="1.7" class="pad"/>
+<circle cx="34.1" cy="103.63" r="1" class="pad"/>
+<circle cx="34.1" cy="95.63" r="1" class="pad mark"/>
+<rect x="29.6" y="108.11" width="9" height="10.5" class="hidden"/>
+<rect x="33.15" y="119.21" width="1.9" height="1.7" class="pad"/>
+<circle cx="34.1" cy="117.31" r="1" class="pad"/>
+<circle cx="34.1" cy="109.31" r="1" class="pad mark"/>
+<circle cx="32.8" cy="31.23" r="2.78" class="body"/>
+<circle cx="32.8" cy="31.23" r="3" class="pad mark"/>
+<circle cx="32.8" cy="85.95" r="2.78" class="body"/>
+<circle cx="32.8" cy="85.95" r="3" class="pad mark"/>
+<rect x="30.29" y="16.53" width="7.62" height="2.5" class="body"/>
+<rect x="36.13" y="17.78" width="1.02" height="3.2" class="pad mark"/>
+<rect x="33.59" y="14.58" width="1.02" height="3.2" class="pad"/>
+<rect x="31.05" y="17.78" width="1.02" height="3.2" class="pad"/>
+<rect x="30.29" y="43.89" width="7.62" height="2.5" class="body"/>
+<rect x="36.13" y="45.14" width="1.02" height="3.2" class="pad mark"/>
+<rect x="33.59" y="41.94" width="1.02" height="3.2" class="pad"/>
+<rect x="31.05" y="45.14" width="1.02" height="3.2" class="pad"/>
+<rect x="30.29" y="71.25" width="7.62" height="2.5" class="body"/>
+<rect x="36.13" y="72.5" width="1.02" height="3.2" class="pad mark"/>
+<rect x="33.59" y="69.3" width="1.02" height="3.2" class="pad"/>
+<rect x="31.05" y="72.5" width="1.02" height="3.2" class="pad"/>
+<rect x="30.29" y="112.29" width="7.62" height="2.5" class="body"/>
+<rect x="36.13" y="113.54" width="1.02" height="3.2" class="pad mark"/>
+<rect x="33.59" y="110.34" width="1.02" height="3.2" class="pad"/>
+<rect x="31.05" y="113.54" width="1.02" height="3.2" class="pad"/>
+<text x="32.8" y="31.93" class="ref">M1</text>
+<text x="32.8" y="86.65" class="ref">M2</text>
+<text x="34.1" y="18.13" class="ref small">P1</text>
+<text x="34.1" y="45.49" class="ref small">P2</text>
+<text x="34.1" y="72.85" class="ref small">P3</text>
+<text x="34.1" y="113.89" class="ref small">P4</text>
+<text x="6" y="126.8" class="note">tzdm-minmax-3u</text>
+<text x="6" y="129.4" class="note">Filled pads: jack tip, pin 1, diode cathode.</text>
+<text x="6" y="132" class="note">1. Rear surface-mount plugs and spacers. 2. Jacks from the front.</text>
+<text x="6" y="134.6" class="note">3. The core board goes onto the plugs, two M3 x 6 screws from its rear.</text>
+<path d="M16.90 13.05h1.5v51.04h-1.5" style="fill:none;stroke:#111;stroke-width:.25"/>
+<text x="19.50" y="33.37"><tspan style="font-weight:bold">Set A</tspan></text>
+<text x="19.50" y="35.97">J1 IN 1</text>
+<text x="19.50" y="38.57">J2 IN 2</text>
+<text x="19.50" y="41.17">J3 MAX</text>
+<text x="19.50" y="43.77">J4 MIN</text>
+<path d="M16.90 67.77h1.5v51.04h-1.5" style="fill:none;stroke:#111;stroke-width:.25"/>
+<text x="19.50" y="88.09"><tspan style="font-weight:bold">Set B</tspan></text>
+<text x="19.50" y="90.69">J5 IN 1</text>
+<text x="19.50" y="93.29">J6 IN 2</text>
+<text x="19.50" y="95.89">J7 MAX</text>
+<text x="19.50" y="98.49">J8 MIN</text>
+</svg>

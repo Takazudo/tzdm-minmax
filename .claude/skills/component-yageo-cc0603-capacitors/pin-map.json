@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "pin_maps": [
+    {
+      "pin_map_id": "pinmap-cc0603jrnpo9bn470",
+      "record_id": "rec-cc0603jrnpo9bn470",
+      "symbol": "C",
+      "footprint": "C_0603_1608Metric",
+      "pins": [
+        {
+          "symbol_pin": "1",
+          "name": "1",
+          "footprint_pad": "1",
+          "function": "terminal, no polarity",
+          "net": "core C9: /A/MAX1_O, C10: /A/MAX2_O, C11: /A/MIN1_O, C12: /A/MIN2_O, C15: /B/MAX1_O, C16: /B/MAX2_O, C17: /B/MIN1_O, C18: /B/MIN2_O"
+        },
+        {
+          "symbol_pin": "2",
+          "name": "2",
+          "footprint_pad": "2",
+          "function": "terminal, no polarity",
+          "net": "core C9: /A/MAX1_FB, C10: /A/MAX2_FB, C11: /A/MIN1_FB, C12: /A/MIN2_FB, C15: /B/MAX1_FB, C16: /B/MAX2_FB, C17: /B/MIN1_FB, C18: /B/MIN2_FB"
+        }
+      ],
+      "reviewed_by": "Nets written from hardware/shared/gen/spec.py, which hardware/shared/gen/verify.py compares with kicad-cli netlist exports"
+    },
+    {
+      "pin_map_id": "pinmap-cc0603jrnpo9bn561",
+      "record_id": "rec-cc0603jrnpo9bn561",
+      "symbol": "C",
+      "footprint": "C_0603_1608Metric",
+      "pins": [
+        {
+          "symbol_pin": "1",
+          "name": "1",
+          "footprint_pad": "1",
+          "function": "terminal, no polarity",
+          "net": "core C13: /A/MAX_DRV, C14: /A/MIN_DRV, C19: /B/MAX_DRV, C20: /B/MIN_DRV"
+        },
+        {
+          "symbol_pin": "2",
+          "name": "2",
+          "footprint_pad": "2",
+          "function": "terminal, no polarity",
+          "net": "core C13: /A/MAX_SNS, C14: /A/MIN_SNS, C19: /B/MAX_SNS, C20: /B/MIN_SNS"
+        }
+      ],
+      "reviewed_by": "Nets written from hardware/shared/gen/spec.py, which hardware/shared/gen/verify.py compares with kicad-cli netlist exports"
+    }
+  ]
+}

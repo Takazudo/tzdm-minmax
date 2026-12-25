@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "interactions": [
+    {
+      "interaction_id": "int-bav99-215-idle-cell",
+      "record_ids": [
+        "rec-bav99-215"
+      ],
+      "fact_ids": [
+        "fact-bav99-215-reverse",
+        "fact-bav99-215-forward-curve"
+      ],
+      "conditions": "While a cell is idle its bus diode blocks up to the difference of the two inputs plus the drop of the standby diode, at most about 21 V of the 100 V rating. At most 30 nA of leakage flows into the bus. The standby diode carries the current through the 22 k feedback resistor, below 1 mA.",
+      "verdict": "NEEDS BENCH"
+    }
+  ]
+}
