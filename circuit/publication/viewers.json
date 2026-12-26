@@ -5,11 +5,11 @@
   "variants": [
     {
       "id": "tzdm-minmax-3u",
-      "sha256": "b47bfb7adef489085d9da490be47fd2d2c1352c33a6060397b0302ee6af4d3e7",
-      "bytes": 3546948,
+      "sha256": "6fc8b1caf0ccb5ab95849651dec5618f339e3487e4b679ac8bd03db39a25b3af",
+      "bytes": 3528728,
       "sources": {
         "hardware/tzdm-minmax-3u/cad/tzdm-minmax-3u.kicad_pcb": "098bfcda2d21cce5ee2e28eba7cf1bfe81eab64327481729c5e82b02dc606a27",
-        "hardware/tzdm-minmax-3u/cad/tzdm-minmax-3u-panel.kicad_pcb": "bb162e655970a0302f7cada9c029dfb73d91d387b8de7d70f2acd3830b064635",
+        "hardware/tzdm-minmax-3u/cad/tzdm-minmax-3u-panel.kicad_pcb": "d3981e23110c51aaf8d6672dd48c4bc45caa0638cd1ec06aa2bf30e763930880",
         "hardware/tzdm-minmax-3u-core/cad/tzdm-minmax-3u-core.kicad_pcb": "b76756b268e6c062642515ff2b787260cfac22ca379f0f280d41370541025598",
         "hardware/shared/gen/model_geometry.py": "62b32629be74f6737fdd81773470c21427f86a24f51e917b6d4121d90f0cd81e"
       }
